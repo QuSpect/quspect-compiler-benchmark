@@ -1,0 +1,17 @@
+basis,circuit,topology,compiler,seed,n_2q_recorded,n_2q_recompiled,same_as_recorded,status,seconds
+ibm,qiskit_graph_state_gnp_80,ibm_eagle_127,quspect_O3,0,1402,1402,True,equivalent,20.2
+ibm,qiskit_graph_state_gnp_80,ibm_heron_156,quspect_O3,0,1295,1295,True,equivalent,18.0
+ibm,qiskit_hidden_linear_function_60,ibm_eagle_127,quspect_O3,0,5084,5084,True,equivalent,10.5
+ibm,qiskit_hidden_linear_function_60,ibm_heron_156,quspect_O3,0,5028,5028,True,equivalent,10.6
+ibm,xl_bv_120,ibm_eagle_127,quspect_O3,0,118,118,True,equivalent,1.3
+ibm,xl_bv_120,ibm_heron_156,quspect_O3,0,105,105,True,equivalent,1.2
+ibm,xl_bv_140,ibm_heron_156,quspect_O3,0,207,207,True,equivalent,1.7
+ibm,xl_bv_156,ibm_heron_156,quspect_O3,0,215,215,True,equivalent,2.0
+ibm,xl_clifford_120,ibm_eagle_127,quspect_O3,0,9690,9690,True,equivalent,13.8
+ibm,xl_clifford_120,ibm_heron_156,quspect_O3,0,10061,10061,True,equivalent,11.3
+ibm,xl_clifford_140,ibm_heron_156,quspect_O3,0,12634,12634,True,equivalent,14.7
+ibm,xl_clifford_156,ibm_heron_156,quspect_O3,0,15477,15477,True,equivalent,16.9
+ibm,xl_ghz_120,ibm_eagle_127,quspect_O3,0,176,176,True,equivalent,2.6
+ibm,xl_ghz_120,ibm_heron_156,quspect_O3,0,119,119,True,equivalent,0.2
+ibm,xl_ghz_140,ibm_heron_156,quspect_O3,0,196,196,True,equivalent,1.9
+ibm,xl_ghz_156,ibm_heron_156,quspect_O3,0,307,307,True,equivalent,5.4

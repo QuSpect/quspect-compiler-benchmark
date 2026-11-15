@@ -1,0 +1,488 @@
+{
+  "arxiv": {
+    "label": "arXiv evaluation set (55 circuits, 5 topologies x 3 seeds)",
+    "basis": "cz",
+    "runs": [
+      {
+        "tag": "final-arxiv-cz",
+        "dir": "20261108-014003_final-arxiv-cz",
+        "complete": true,
+        "compilers": [
+          "quspect_O1",
+          "quspect_O3"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-11-08T01:41:52",
+        "benchmark_commit": "e7a1150",
+        "quspect_commit": "be4ecda",
+        "argv": [
+          "--suite",
+          "arxiv",
+          "--basis",
+          "cz",
+          "--compilers",
+          "quspect_O1,quspect_O3",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "final-arxiv-cz"
+        ]
+      },
+      {
+        "tag": "previous-arxiv-cz",
+        "dir": "20261030-013909_previous-arxiv-cz",
+        "complete": true,
+        "compilers": [
+          "bqskit_O2",
+          "cirq",
+          "qiskit_O1",
+          "qiskit_O3",
+          "qmap",
+          "tket_O2"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-30T01:51:46",
+        "benchmark_commit": "fe983b5",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "arxiv",
+          "--basis",
+          "cz",
+          "--compilers",
+          "quspect_O1,quspect_O3,qiskit_O1,qiskit_O3,tket_O2,cirq,qmap,bqskit_O2",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-arxiv-cz"
+        ]
+      },
+      {
+        "tag": "previous-arxiv-qmapexact",
+        "dir": "20261030-015147_previous-arxiv-qmapexact",
+        "complete": true,
+        "compilers": [
+          "qmap_exact"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-30T01:57:57",
+        "benchmark_commit": "fe983b5",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "arxiv",
+          "--basis",
+          "cz",
+          "--compilers",
+          "qmap_exact",
+          "--seeds",
+          "0",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-arxiv-qmapexact"
+        ]
+      }
+    ],
+    "missing_compilers": []
+  },
+  "qasm_cz": {
+    "label": "Standard-42, CZ basis",
+    "basis": "cz",
+    "runs": [
+      {
+        "tag": "final-std-cz",
+        "dir": "20261108-010033_final-std-cz",
+        "complete": true,
+        "compilers": [
+          "quspect_O0",
+          "quspect_O1",
+          "quspect_O3"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-11-08T01:09:56",
+        "benchmark_commit": "e7a1150",
+        "quspect_commit": "be4ecda",
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "cz",
+          "--compilers",
+          "quspect_O0,quspect_O1,quspect_O3",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "final-std-cz"
+        ]
+      },
+      {
+        "tag": "previous-std-cz",
+        "dir": "20261029-231157_previous-std-cz",
+        "complete": true,
+        "compilers": [
+          "qiskit_O1",
+          "qiskit_O3",
+          "tket_O2"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-29T23:27:34",
+        "benchmark_commit": "1e06b2c",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "cz",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-std-cz"
+        ]
+      },
+      {
+        "tag": "previous-qasm-cz-ext",
+        "dir": "20261030-031712_previous-qasm-cz-ext",
+        "complete": true,
+        "compilers": [
+          "bqskit_O2",
+          "cirq",
+          "qmap"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-30T04:26:57",
+        "benchmark_commit": "95b2bfa",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "cz",
+          "--compilers",
+          "cirq,qmap,bqskit_O2",
+          "--timeout",
+          "1200",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-qasm-cz-ext"
+        ]
+      }
+    ],
+    "missing_compilers": []
+  },
+  "qasm_cx": {
+    "label": "Standard-42, CX basis",
+    "basis": "cx",
+    "runs": [
+      {
+        "tag": "final-std-cx",
+        "dir": "20261108-010958_final-std-cx",
+        "complete": true,
+        "compilers": [
+          "quspect_O0",
+          "quspect_O1",
+          "quspect_O3"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-11-08T01:18:47",
+        "benchmark_commit": "e7a1150",
+        "quspect_commit": "be4ecda",
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "cx",
+          "--compilers",
+          "quspect_O0,quspect_O1,quspect_O3",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "final-std-cx"
+        ]
+      },
+      {
+        "tag": "previous-std-cx",
+        "dir": "20261029-224823_previous-std-cx",
+        "complete": true,
+        "compilers": [
+          "qiskit_O1",
+          "qiskit_O3",
+          "tket_O2"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-29T23:00:04",
+        "benchmark_commit": "1e06b2c",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "cx",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-std-cx"
+        ]
+      }
+    ],
+    "missing_compilers": []
+  },
+  "qasm_ibm": {
+    "label": "Standard-42, IBM basis {cx,rz,sx,x}",
+    "basis": "ibm",
+    "runs": [
+      {
+        "tag": "final-std-ibm",
+        "dir": "20261108-011850_final-std-ibm",
+        "complete": true,
+        "compilers": [
+          "quspect_O0",
+          "quspect_O1",
+          "quspect_O3"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-11-08T01:27:54",
+        "benchmark_commit": "e7a1150",
+        "quspect_commit": "be4ecda",
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "ibm",
+          "--compilers",
+          "quspect_O0,quspect_O1,quspect_O3",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "final-std-ibm"
+        ]
+      },
+      {
+        "tag": "previous-std-ibm",
+        "dir": "20261029-230009_previous-std-ibm",
+        "complete": true,
+        "compilers": [
+          "qiskit_O1",
+          "qiskit_O3",
+          "tket_O2"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-29T23:11:55",
+        "benchmark_commit": "1e06b2c",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "ibm",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-std-ibm"
+        ]
+      },
+      {
+        "tag": "previous-qasm-ibm-ext",
+        "dir": "20261030-174739_previous-qasm-ibm-ext",
+        "complete": true,
+        "compilers": [
+          "cirq",
+          "qmap"
+        ],
+        "machine": "unknown ×16 / Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+        "timestamp": "2026-10-30T19:20:52",
+        "benchmark_commit": "unknown",
+        "quspect_commit": null,
+        "argv": [
+          "--suite",
+          "qasm",
+          "--basis",
+          "ibm",
+          "--compilers",
+          "cirq,qmap",
+          "--jobs",
+          "12",
+          "--no-report",
+          "--tag",
+          "previous-qasm-ibm-ext"
+        ]
+      }
+    ],
+    "missing_compilers": []
+  },
+  "full": {
+    "label": "Synthetic suite (6-50 qubits), CZ basis",
+    "basis": "cz",
+    "runs": [
+      {
+        "tag": "final-full",
+        "dir": "20261108-012755_final-full",
+        "complete": true,
+        "compilers": [
+          "quspect_O0",
+          "quspect_O1",
+          "quspect_O3"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-11-08T01:35:39",
+        "benchmark_commit": "e7a1150",
+        "quspect_commit": "be4ecda",
+        "argv": [
+          "--suite",
+          "full",
+          "--basis",
+          "cz",
+          "--compilers",
+          "quspect_O0,quspect_O1,quspect_O3",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "final-full"
+        ]
+      },
+      {
+        "tag": "previous-full",
+        "dir": "20261029-232736_previous-full",
+        "complete": true,
+        "compilers": [
+          "qiskit_O1",
+          "qiskit_O3",
+          "tket_O2"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-29T23:40:00",
+        "benchmark_commit": "1e06b2c",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "full",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-full"
+        ]
+      },
+      {
+        "tag": "previous-full-ext",
+        "dir": "20261030-024700_previous-full-ext",
+        "complete": true,
+        "compilers": [
+          "bqskit_O2",
+          "cirq",
+          "qmap"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-30T03:16:33",
+        "benchmark_commit": "9cedcca",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "full",
+          "--compilers",
+          "cirq,qmap,bqskit_O2",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-full-ext"
+        ]
+      }
+    ],
+    "missing_compilers": []
+  },
+  "large_std": {
+    "label": "Large-20 (40-100 qubits), CZ basis",
+    "basis": "cz",
+    "runs": [
+      {
+        "tag": "final-large",
+        "dir": "20261108-013547_final-large",
+        "complete": true,
+        "compilers": [
+          "quspect_O0",
+          "quspect_O1",
+          "quspect_O3"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-11-08T01:40:01",
+        "benchmark_commit": "e7a1150",
+        "quspect_commit": "be4ecda",
+        "argv": [
+          "--suite",
+          "large_std",
+          "--basis",
+          "cz",
+          "--compilers",
+          "quspect_O0,quspect_O1,quspect_O3",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "final-large"
+        ]
+      },
+      {
+        "tag": "previous-large",
+        "dir": "20261029-234009_previous-large",
+        "complete": true,
+        "compilers": [
+          "qiskit_O1",
+          "qiskit_O3",
+          "tket_O2"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-29T23:56:15",
+        "benchmark_commit": "1e06b2c",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "large_std",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-large"
+        ]
+      },
+      {
+        "tag": "previous-large-ext",
+        "dir": "20261030-015806_previous-large-ext",
+        "complete": true,
+        "compilers": [
+          "bqskit_O2",
+          "cirq",
+          "qmap"
+        ],
+        "machine": "Apple M3 Ultra ×32 / macOS-26.5-arm64-arm-64bit-Mach-O",
+        "timestamp": "2026-10-30T02:45:59",
+        "benchmark_commit": "fe983b5",
+        "quspect_commit": "8ec73d8",
+        "argv": [
+          "--suite",
+          "large_std",
+          "--compilers",
+          "cirq,qmap,bqskit_O2",
+          "--jobs",
+          "24",
+          "--no-report",
+          "--tag",
+          "previous-large-ext"
+        ]
+      }
+    ],
+    "missing_compilers": []
+  }
+}

@@ -1,0 +1,332 @@
+{
+ "default": {
+  "per": {
+   "q20": 5019,
+   "willow": 26864,
+   "heron_fez": 39986,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 71869,
+  "delta": 0.0,
+  "wtl": [
+   0,
+   72,
+   0
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 999.97
+ },
+ "w1": {
+  "per": {
+   "q20": 17612,
+   "willow": 34296,
+   "heron_fez": 55890,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 107798,
+  "delta": 0.4999234718724346,
+  "wtl": [
+   0,
+   21,
+   51
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 21.04
+ },
+ "w8": {
+  "per": {
+   "q20": 8106,
+   "willow": 29308,
+   "heron_fez": 45687,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 83101,
+  "delta": 0.15628435069362312,
+  "wtl": [
+   2,
+   23,
+   47
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 71.35
+ },
+ "w32": {
+  "per": {
+   "q20": 5936,
+   "willow": 27718,
+   "heron_fez": 41126,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 74780,
+  "delta": 0.04050425078963116,
+  "wtl": [
+   1,
+   26,
+   45
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 263.15
+ },
+ "nodedup": {
+  "per": {
+   "q20": 12922,
+   "willow": 34107,
+   "heron_fez": 52542,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 99571,
+  "delta": 0.3854513072395609,
+  "wtl": [
+   1,
+   23,
+   48
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 1214.16
+ },
+ "novalve": {
+  "per": {
+   "q20": 5019,
+   "willow": 26864,
+   "heron_fez": 39986,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 71869,
+  "delta": 0.0,
+  "wtl": [
+   0,
+   72,
+   0
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 876.88
+ },
+ "noiter": {
+  "per": {
+   "q20": 5271,
+   "willow": 26934,
+   "heron_fez": 40313,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 72518,
+  "delta": 0.009030319052721003,
+  "wtl": [
+   0,
+   31,
+   41
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 203.1
+ },
+ "ident": {
+  "per": {
+   "q20": 5391,
+   "willow": 26985,
+   "heron_fez": 41853,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 74229,
+  "delta": 0.03283752382807603,
+  "wtl": [
+   5,
+   21,
+   46
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 260.79
+ },
+ "ident_noiter": {
+  "per": {
+   "q20": 6067,
+   "willow": 27388,
+   "heron_fez": 44359,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 77814,
+  "delta": 0.08271994879572553,
+  "wtl": [
+   0,
+   3,
+   69
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 63.77
+ },
+ "nodecay": {
+  "per": {
+   "q20": 4943,
+   "willow": 26818,
+   "heron_fez": 39873,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 71634,
+  "delta": -0.003269838177795692,
+  "wtl": [
+   26,
+   29,
+   17
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 778.48
+ },
+ "novalve_nodecay": {
+  "per": {
+   "q20": 4943,
+   "willow": 26818,
+   "heron_fez": 39873,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 71634,
+  "delta": -0.003269838177795692,
+  "wtl": [
+   26,
+   29,
+   17
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 840.14
+ },
+ "nodedup_nodecay": {
+  "per": {
+   "q20": 14229,
+   "willow": 34023,
+   "heron_fez": 53327,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 101579,
+  "delta": 0.4133910309034494,
+  "wtl": [
+   0,
+   26,
+   46
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 1209.32
+ },
+ "nolook": {
+  "per": {
+   "q20": 5182,
+   "willow": 27115,
+   "heron_fez": 40425,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 72722,
+  "delta": 0.011868816875147736,
+  "wtl": [
+   8,
+   25,
+   39
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 1033.51
+ },
+ "roll_w8": {
+  "per": {
+   "q20": 7039,
+   "willow": 28729,
+   "heron_fez": 43352,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 79120,
+  "delta": 0.10089190054126251,
+  "wtl": [
+   1,
+   22,
+   49
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 705.48
+ },
+ "qiu": {
+  "per": {
+   "q20": 10223,
+   "willow": 30390,
+   "heron_fez": 50855,
+   "line20": 0,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 91468,
+  "delta": 0.2727045040281624,
+  "wtl": [
+   0,
+   3,
+   69
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 41.41
+ }
+}

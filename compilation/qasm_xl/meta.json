@@ -1,0 +1,170 @@
+{
+ "xl_aqft_120": {
+  "depth": 240,
+  "desc": "QFT(120, approximation_degree=110, do_swaps=True) (keeps controlled rotations with k<=10)",
+  "n2q": 1095,
+  "qubits": 120
+ },
+ "xl_aqft_140": {
+  "depth": 280,
+  "desc": "QFT(140, approximation_degree=130, do_swaps=True) (keeps controlled rotations with k<=10)",
+  "n2q": 1285,
+  "qubits": 140
+ },
+ "xl_aqft_156": {
+  "depth": 312,
+  "desc": "QFT(156, approximation_degree=146, do_swaps=True) (keeps controlled rotations with k<=10)",
+  "n2q": 1437,
+  "qubits": 156
+ },
+ "xl_bv_120": {
+  "depth": 58,
+  "desc": "Bernstein-Vazirani n=120 (secret numpy seed=220)",
+  "n2q": 55,
+  "qubits": 120
+ },
+ "xl_bv_140": {
+  "depth": 75,
+  "desc": "Bernstein-Vazirani n=140 (secret numpy seed=240)",
+  "n2q": 72,
+  "qubits": 140
+ },
+ "xl_bv_156": {
+  "depth": 72,
+  "desc": "Bernstein-Vazirani n=156 (secret numpy seed=256)",
+  "n2q": 69,
+  "qubits": 156
+ },
+ "xl_clifford_120": {
+  "depth": 20,
+  "desc": "random Clifford n=120, 10 layers of random {h,s,sdg,x} + CX on a random perfect matching, numpy seed=320",
+  "n2q": 600,
+  "qubits": 120
+ },
+ "xl_clifford_140": {
+  "depth": 20,
+  "desc": "random Clifford n=140, 10 layers of random {h,s,sdg,x} + CX on a random perfect matching, numpy seed=340",
+  "n2q": 700,
+  "qubits": 140
+ },
+ "xl_clifford_156": {
+  "depth": 20,
+  "desc": "random Clifford n=156, 10 layers of random {h,s,sdg,x} + CX on a random perfect matching, numpy seed=356",
+  "n2q": 780,
+  "qubits": 156
+ },
+ "xl_clifford_t_120": {
+  "depth": 40,
+  "desc": "random Clifford+T n=120, 20 layers of random {h,s,t,sdg,tdg} + CX on a random perfect matching, numpy seed=420",
+  "n2q": 1200,
+  "qubits": 120
+ },
+ "xl_clifford_t_140": {
+  "depth": 40,
+  "desc": "random Clifford+T n=140, 20 layers of random {h,s,t,sdg,tdg} + CX on a random perfect matching, numpy seed=440",
+  "n2q": 1400,
+  "qubits": 140
+ },
+ "xl_clifford_t_156": {
+  "depth": 40,
+  "desc": "random Clifford+T n=156, 20 layers of random {h,s,t,sdg,tdg} + CX on a random perfect matching, numpy seed=456",
+  "n2q": 1560,
+  "qubits": 156
+ },
+ "xl_ghz_120": {
+  "depth": 120,
+  "desc": "GHZ chain, n=120",
+  "n2q": 119,
+  "qubits": 120
+ },
+ "xl_ghz_140": {
+  "depth": 140,
+  "desc": "GHZ chain, n=140",
+  "n2q": 139,
+  "qubits": 140
+ },
+ "xl_ghz_156": {
+  "depth": 156,
+  "desc": "GHZ chain, n=156",
+  "n2q": 155,
+  "qubits": 156
+ },
+ "xl_heisenberg_1d_120": {
+  "depth": 1476,
+  "desc": "PauliEvolutionGate(1D Heisenberg chain n=120, XX+YY+ZZ, t=0.3, LieTrotter(reps=3))",
+  "n2q": 1785,
+  "qubits": 120
+ },
+ "xl_heisenberg_1d_140": {
+  "depth": 1716,
+  "desc": "PauliEvolutionGate(1D Heisenberg chain n=140, XX+YY+ZZ, t=0.3, LieTrotter(reps=3))",
+  "n2q": 2085,
+  "qubits": 140
+ },
+ "xl_heisenberg_1d_156": {
+  "depth": 1908,
+  "desc": "PauliEvolutionGate(1D Heisenberg chain n=156, XX+YY+ZZ, t=0.3, LieTrotter(reps=3))",
+  "n2q": 2325,
+  "qubits": 156
+ },
+ "xl_qaoa_3reg_120": {
+  "depth": 20,
+  "desc": "qaoa_ansatz(MaxCut on random 3-regular graph n=120, configuration model numpy seed=520, reps=1), params seed=520",
+  "n2q": 180,
+  "qubits": 120
+ },
+ "xl_qaoa_3reg_140": {
+  "depth": 26,
+  "desc": "qaoa_ansatz(MaxCut on random 3-regular graph n=140, configuration model numpy seed=540, reps=1), params seed=540",
+  "n2q": 210,
+  "qubits": 140
+ },
+ "xl_qaoa_3reg_156": {
+  "depth": 22,
+  "desc": "qaoa_ansatz(MaxCut on random 3-regular graph n=156, configuration model numpy seed=556, reps=1), params seed=556",
+  "n2q": 234,
+  "qubits": 156
+ },
+ "xl_qft_120": {
+  "depth": 240,
+  "desc": "QFT(120, do_swaps=True) (full, no approximation)",
+  "n2q": 7200,
+  "qubits": 120
+ },
+ "xl_qv_120": {
+  "depth": 35,
+  "desc": "QuantumVolume(120, depth=5, seed=620)",
+  "n2q": 900,
+  "qubits": 120
+ },
+ "xl_qv_140": {
+  "depth": 35,
+  "desc": "QuantumVolume(140, depth=5, seed=640)",
+  "n2q": 1050,
+  "qubits": 140
+ },
+ "xl_qv_156": {
+  "depth": 35,
+  "desc": "QuantumVolume(156, depth=5, seed=656)",
+  "n2q": 1170,
+  "qubits": 156
+ },
+ "xl_tfim_2d_120": {
+  "depth": 308,
+  "desc": "PauliEvolutionGate(2D TFIM 10x12 grid J=1 h=0.7, t=0.5, SuzukiTrotter(order=2, reps=2))",
+  "n2q": 872,
+  "qubits": 120
+ },
+ "xl_tfim_2d_140": {
+  "depth": 324,
+  "desc": "PauliEvolutionGate(2D TFIM 10x14 grid J=1 h=0.7, t=0.5, SuzukiTrotter(order=2, reps=2))",
+  "n2q": 1024,
+  "qubits": 140
+ },
+ "xl_tfim_2d_156": {
+  "depth": 364,
+  "desc": "PauliEvolutionGate(2D TFIM 12x13 grid J=1 h=0.7, t=0.5, SuzukiTrotter(order=2, reps=2))",
+  "n2q": 1148,
+  "qubits": 156
+ }
+}

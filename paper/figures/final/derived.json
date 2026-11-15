@@ -1,0 +1,308 @@
+{
+ "arxiv_bootstrap_ci": {
+  "quspect_O3__2q": [
+   0.6164,
+   0.5547,
+   0.6791,
+   275
+  ],
+  "quspect_O1__2q": [
+   0.8046,
+   0.7394,
+   0.8612,
+   275
+  ],
+  "bqskit_O2__2q": [
+   0.8533,
+   0.8004,
+   0.9041,
+   274
+  ],
+  "tket_O2__2q": [
+   0.9305,
+   0.8593,
+   0.9844,
+   275
+  ],
+  "qiskit_O3__2q": [
+   1.0,
+   1.0,
+   1.0,
+   275
+  ],
+  "qmap_exact__2q": [
+   1.0131,
+   0.9838,
+   1.0554,
+   231
+  ],
+  "qiskit_O1__2q": [
+   1.0364,
+   1.0136,
+   1.0703,
+   275
+  ],
+  "cirq__2q": [
+   1.1185,
+   1.0735,
+   1.169,
+   275
+  ],
+  "qmap__2q": [
+   1.2836,
+   1.2205,
+   1.3704,
+   275
+  ],
+  "quspect_O3__depth": [
+   0.5918,
+   0.5068,
+   0.6757,
+   275
+  ],
+  "quspect_O1__depth": [
+   0.6766,
+   0.5889,
+   0.7521,
+   275
+  ],
+  "bqskit_O2__depth": [
+   1.5521,
+   1.3783,
+   1.7508,
+   274
+  ],
+  "tket_O2__depth": [
+   1.0031,
+   0.8689,
+   1.1033,
+   275
+  ],
+  "qiskit_O3__depth": [
+   1.0,
+   1.0,
+   1.0,
+   275
+  ],
+  "qmap_exact__depth": [
+   1.4474,
+   1.3461,
+   1.5642,
+   231
+  ],
+  "qiskit_O1__depth": [
+   1.0607,
+   1.0256,
+   1.1005,
+   275
+  ],
+  "cirq__depth": [
+   2.0176,
+   1.7925,
+   2.2758,
+   275
+  ],
+  "qmap__depth": [
+   1.7978,
+   1.6188,
+   2.027,
+   275
+  ],
+  "quspect_O3__depth2q": [
+   0.6012,
+   0.5412,
+   0.6622,
+   275
+  ],
+  "quspect_O1__depth2q": [
+   0.7782,
+   0.7152,
+   0.8366,
+   275
+  ],
+  "bqskit_O2__depth2q": [
+   0.8543,
+   0.7977,
+   0.9098,
+   274
+  ],
+  "tket_O2__depth2q": [
+   0.946,
+   0.8708,
+   1.006,
+   275
+  ],
+  "qiskit_O3__depth2q": [
+   1.0,
+   1.0,
+   1.0,
+   275
+  ],
+  "qmap_exact__depth2q": [
+   1.0169,
+   0.9863,
+   1.0602,
+   231
+  ],
+  "qiskit_O1__depth2q": [
+   1.0352,
+   1.0127,
+   1.0692,
+   275
+  ],
+  "cirq__depth2q": [
+   1.1394,
+   1.0778,
+   1.2113,
+   275
+  ],
+  "qmap__depth2q": [
+   1.2535,
+   1.1772,
+   1.3593,
+   275
+  ]
+ },
+ "arxiv_fraction_fewer_more_than_qiskitO3": {
+  "quspect_O3": [
+   0.8291,
+   0.0036,
+   275
+  ],
+  "quspect_O1": [
+   0.6618,
+   0.0473,
+   275
+  ],
+  "bqskit_O2": [
+   0.6131,
+   0.1168,
+   274
+  ],
+  "tket_O2": [
+   0.4545,
+   0.1636,
+   275
+  ],
+  "qmap_exact": [
+   0.2165,
+   0.1429,
+   231
+  ],
+  "qiskit_O1": [
+   0.0036,
+   0.28,
+   275
+  ],
+  "cirq": [
+   0.2073,
+   0.4873,
+   275
+  ],
+  "qmap": [
+   0.0218,
+   0.6436,
+   275
+  ]
+ },
+ "best_opponent_wtl_by_suite": {
+  "arxiv": [
+   195,
+   71,
+   9
+  ],
+  "qasm_cz": [
+   169,
+   36,
+   5
+  ],
+  "qasm_cx": [
+   175,
+   35,
+   0
+  ],
+  "qasm_ibm": [
+   175,
+   35,
+   0
+  ],
+  "full": [
+   121,
+   71,
+   4
+  ],
+  "large_std": [
+   66,
+   11,
+   3
+  ]
+ },
+ "hw_correlation": {
+  "pearson_logp_depth": -0.726,
+  "pearson_logp_cz": -0.616,
+  "spearman_p_depth": -0.8,
+  "spearman_p_cz": -0.636,
+  "p_over_esp_min": 0.063,
+  "p_over_esp_max": 0.824
+ },
+ "arxiv_losses_vs_bqskit": {
+  "n_cases": 8,
+  "n_circuits": 4,
+  "by_topology": {
+   "full": 2,
+   "grid": 1,
+   "heavy_hex": 2,
+   "line": 1,
+   "ring": 2
+  },
+  "qubits_of_lost_cases": {
+   "4": 6,
+   "5": 1,
+   "9": 1
+  },
+  "cz_saved_by_bqskit_median": 1.0,
+  "cz_saved_by_bqskit_max": 10.0,
+  "depth_ratio_bqskit_over_quspect_on_lost_cases_geo": 1.874
+ },
+ "arxiv_geo_2q_by_topology": {
+  "full": {
+   "quspect_O3": 0.686,
+   "bqskit_O2": 0.891,
+   "tket_O2": 0.921
+  },
+  "grid": {
+   "quspect_O3": 0.603,
+   "bqskit_O2": 0.879,
+   "tket_O2": 0.932
+  },
+  "heavy_hex": {
+   "quspect_O3": 0.6,
+   "bqskit_O2": 0.876,
+   "tket_O2": 0.921
+  },
+  "line": {
+   "quspect_O3": 0.585,
+   "bqskit_O2": 0.799,
+   "tket_O2": 0.941
+  },
+  "ring": {
+   "quspect_O3": 0.613,
+   "bqskit_O2": 0.826,
+   "tket_O2": 0.937
+  }
+ },
+ "arxiv_bootstrap_ci_variants_quspect_O3_2q": {
+  "paper_cluster": [
+   0.6164,
+   0.5476,
+   0.6866,
+   41
+  ],
+  "independent_cases": [
+   0.6164,
+   0.5867,
+   0.6454,
+   275
+  ]
+ }
+}

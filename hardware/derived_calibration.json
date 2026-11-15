@@ -1,0 +1,112 @@
+{
+ "note": "Values derived from calibration snapshots of the device that are not published. Only the results are provided; they cannot be recomputed from the files of this package.",
+ "definitions": {
+  "device_averages": "averages over the qubits / couplers of each backend in the calibration data returned with the device description",
+  "runs_2026_11_08_share_calibration": "whether the calibration metrics in all snapshots of results/20261108_final-main, results/20261108_final-main-control and results/20261108_final-extended-subset are identical"
+ },
+ "device_averages": {
+  "devices.json": {
+   "queried_at": "2026-10-30T06:42:47.366105+00:00",
+   "backends": {
+    "QZ01-surface_code": {
+     "cz_fidelity_mean": 0.9944973542469228,
+     "t1_mean_us": 35.460914548810536,
+     "t2_mean_us": 9.309656750638426,
+     "t2_star_mean_us": 3.1494477318729985
+    },
+    "QZ01-repetition_code": {
+     "cz_fidelity_mean": 0.994130378997771,
+     "t1_mean_us": 36.642629492599625,
+     "t2_mean_us": 9.316806919584613,
+     "t2_star_mean_us": 3.1433977282291656
+    }
+   }
+  },
+  "results/20261107_extended-qz01/devices.json": {
+   "queried_at": "2026-11-07T09:30:49.051989+00:00",
+   "backends": {
+    "QZ01-surface_code": {
+     "cz_fidelity_mean": 0.9943340002254674,
+     "t1_mean_us": 36.086937880357524,
+     "t2_mean_us": 9.421635060639929,
+     "t2_star_mean_us": 2.9311294255505635
+    },
+    "QZ01-repetition_code": {
+     "cz_fidelity_mean": 0.9942852903003936,
+     "t1_mean_us": 37.737504497926295,
+     "t2_mean_us": 9.35308510249544,
+     "t2_star_mean_us": 2.902983025086177
+    }
+   }
+  },
+  "results/20261108_final-extended-subset/devices_ext_compile.json": {
+   "queried_at": "2026-11-07T09:30:49.051989+00:00",
+   "backends": {
+    "QZ01-surface_code": {
+     "cz_fidelity_mean": 0.9943340002254674,
+     "t1_mean_us": 36.086937880357524,
+     "t2_mean_us": 9.421635060639929,
+     "t2_star_mean_us": 2.9311294255505635
+    },
+    "QZ01-repetition_code": {
+     "cz_fidelity_mean": 0.9942852903003936,
+     "t1_mean_us": 37.737504497926295,
+     "t2_mean_us": 9.35308510249544,
+     "t2_star_mean_us": 2.902983025086177
+    }
+   }
+  },
+  "results/20261108_final-main/devices.json": {
+   "queried_at": "2026-11-08T10:10:31.076748+00:00",
+   "backends": {
+    "QZ01-surface_code": {
+     "cz_fidelity_mean": 0.9943340002254674,
+     "t1_mean_us": 36.997582565937016,
+     "t2_mean_us": 9.394703836314594,
+     "t2_star_mean_us": 2.9061467443541416
+    },
+    "QZ01-repetition_code": {
+     "cz_fidelity_mean": 0.9942852903003936,
+     "t1_mean_us": 34.87170848734909,
+     "t2_mean_us": 9.375324639670678,
+     "t2_star_mean_us": 2.873743164238209
+    }
+   }
+  },
+  "results/20261108_final-main/devices_v0.6.0_compile.json": {
+   "queried_at": "2026-11-02T02:38:02.307349+00:00",
+   "backends": {
+    "QZ01-surface_code": {
+     "cz_fidelity_mean": 0.9942392687637979,
+     "t1_mean_us": 36.62025007851521,
+     "t2_mean_us": 9.420299340363243,
+     "t2_star_mean_us": 2.853915241384919
+    },
+    "QZ01-repetition_code": {
+     "cz_fidelity_mean": 0.9940323272990076,
+     "t1_mean_us": 36.60341112300782,
+     "t2_mean_us": 9.354935087665696,
+     "t2_star_mean_us": 2.8868222410278426
+    }
+   }
+  },
+  "results/v0.6.0/devices.json": {
+   "queried_at": "2026-11-02T02:38:02.307349+00:00",
+   "backends": {
+    "QZ01-surface_code": {
+     "cz_fidelity_mean": 0.9942392687637979,
+     "t1_mean_us": 36.62025007851521,
+     "t2_mean_us": 9.420299340363243,
+     "t2_star_mean_us": 2.853915241384919
+    },
+    "QZ01-repetition_code": {
+     "cz_fidelity_mean": 0.9940323272990076,
+     "t1_mean_us": 36.60341112300782,
+     "t2_mean_us": 9.354935087665696,
+     "t2_star_mean_us": 2.8868222410278426
+    }
+   }
+  }
+ },
+ "runs_2026_11_08_share_calibration": true
+}

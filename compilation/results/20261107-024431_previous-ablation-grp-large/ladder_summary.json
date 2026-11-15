@@ -1,0 +1,638 @@
+{
+ "result_dir": "20261107-024431_previous-ablation-grp-large",
+ "qiskit_dir": "20261029-234009_previous-large",
+ "cases": 80,
+ "status": {
+  "quspect_O3": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_allext": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_allext_kak": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_allext_sabre2": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_ladA_route": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_ladA_synth": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_ladB_route": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_ladC_route": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_ladC_select": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_naive": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_naive_gauge": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_post": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_route": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_select": {
+   "ok_unverified": 80
+  },
+  "quspect_O3_grp_synth": {
+   "ok_unverified": 80
+  }
+ },
+ "configs": {
+  "quspect_O3": {
+   "n_2q": {
+    "vs_base": 1.0,
+    "vs_qiskit": 0.7981202464198776,
+    "better": 0,
+    "same": 80,
+    "worse": 0
+   },
+   "depth": {
+    "vs_base": 1.0,
+    "vs_qiskit": 0.6296997747638358,
+    "better": 0,
+    "same": 80,
+    "worse": 0
+   }
+  },
+  "allext": {
+   "n_2q": {
+    "vs_base": 1.269635940654466,
+    "vs_qiskit": 1.0133221498186753,
+    "better": 1,
+    "same": 16,
+    "worse": 63
+   },
+   "depth": {
+    "vs_base": 1.5059008543525436,
+    "vs_qiskit": 0.9482654288024647,
+    "better": 9,
+    "same": 0,
+    "worse": 71
+   }
+  },
+  "allext_kak": {
+   "n_2q": {
+    "vs_base": 1.3936657341430214,
+    "vs_qiskit": 1.1123128391611679,
+    "better": 1,
+    "same": 8,
+    "worse": 71
+   },
+   "depth": {
+    "vs_base": 1.6288230986083099,
+    "vs_qiskit": 1.025669538323786,
+    "better": 6,
+    "same": 0,
+    "worse": 74
+   }
+  },
+  "allext_sabre2": {
+   "n_2q": {
+    "vs_base": 1.299709587798359,
+    "vs_qiskit": 1.0373245364879038,
+    "better": 1,
+    "same": 12,
+    "worse": 67
+   },
+   "depth": {
+    "vs_base": 1.522283253534879,
+    "vs_qiskit": 0.9585814218776725,
+    "better": 9,
+    "same": 0,
+    "worse": 71
+   }
+  },
+  "ladA_route": {
+   "n_2q": {
+    "vs_base": 1.0628698684004851,
+    "vs_qiskit": 0.8482979612800579,
+    "better": 1,
+    "same": 31,
+    "worse": 48
+   },
+   "depth": {
+    "vs_base": 1.148138409008893,
+    "vs_qiskit": 0.7229824975506087,
+    "better": 9,
+    "same": 0,
+    "worse": 71
+   }
+  },
+  "ladA_synth": {
+   "n_2q": {
+    "vs_base": 1.1575171137598619,
+    "vs_qiskit": 0.9238378440692463,
+    "better": 0,
+    "same": 24,
+    "worse": 56
+   },
+   "depth": {
+    "vs_base": 1.263117680197871,
+    "vs_qiskit": 0.7953849187208182,
+    "better": 8,
+    "same": 0,
+    "worse": 72
+   }
+  },
+  "ladB_route": {
+   "n_2q": {
+    "vs_base": 1.157157931062727,
+    "vs_qiskit": 0.9235511730864991,
+    "better": 3,
+    "same": 20,
+    "worse": 57
+   },
+   "depth": {
+    "vs_base": 1.378307009323842,
+    "vs_qiskit": 0.8679196133266396,
+    "better": 10,
+    "same": 0,
+    "worse": 70
+   }
+  },
+  "ladC_route": {
+   "n_2q": {
+    "vs_base": 1.0705759070852003,
+    "vs_qiskit": 0.854448306774024,
+    "better": 8,
+    "same": 32,
+    "worse": 40
+   },
+   "depth": {
+    "vs_base": 1.3540765937784407,
+    "vs_qiskit": 0.8526617261152661,
+    "better": 5,
+    "same": 0,
+    "worse": 75
+   }
+  },
+  "ladC_select": {
+   "n_2q": {
+    "vs_base": 1.2240730550309191,
+    "vs_qiskit": 0.9769574883172094,
+    "better": 2,
+    "same": 16,
+    "worse": 62
+   },
+   "depth": {
+    "vs_base": 1.4755388927597906,
+    "vs_qiskit": 0.9291465084261198,
+    "better": 9,
+    "same": 0,
+    "worse": 71
+   }
+  },
+  "naive": {
+   "n_2q": {
+    "vs_base": 1.4755624206513702,
+    "vs_qiskit": 1.1776762427781824,
+    "better": 0,
+    "same": 8,
+    "worse": 72
+   },
+   "depth": {
+    "vs_base": 1.6814903063733115,
+    "vs_qiskit": 1.0588340671908476,
+    "better": 6,
+    "same": 0,
+    "worse": 74
+   }
+  },
+  "naive_gauge": {
+   "n_2q": {
+    "vs_base": 1.4755624206513702,
+    "vs_qiskit": 1.1776762427781824,
+    "better": 0,
+    "same": 8,
+    "worse": 72
+   },
+   "depth": {
+    "vs_base": 1.6858382137632444,
+    "vs_qiskit": 1.0615719434949824,
+    "better": 6,
+    "same": 2,
+    "worse": 72
+   }
+  },
+  "post": {
+   "n_2q": {
+    "vs_base": 1.0,
+    "vs_qiskit": 0.7981202464198776,
+    "better": 0,
+    "same": 80,
+    "worse": 0
+   },
+   "depth": {
+    "vs_base": 1.1291773895349153,
+    "vs_qiskit": 0.7110427478585523,
+    "better": 0,
+    "same": 0,
+    "worse": 80
+   }
+  },
+  "route": {
+   "n_2q": {
+    "vs_base": 1.1186377584988765,
+    "vs_qiskit": 0.8928074434677027,
+    "better": 2,
+    "same": 24,
+    "worse": 54
+   },
+   "depth": {
+    "vs_base": 1.0773806901818073,
+    "vs_qiskit": 0.6784263779423901,
+    "better": 16,
+    "same": 23,
+    "worse": 41
+   }
+  },
+  "select": {
+   "n_2q": {
+    "vs_base": 1.0628698684004851,
+    "vs_qiskit": 0.8482979612800579,
+    "better": 1,
+    "same": 31,
+    "worse": 48
+   },
+   "depth": {
+    "vs_base": 1.0273694582986403,
+    "vs_qiskit": 0.6469343164898979,
+    "better": 16,
+    "same": 28,
+    "worse": 36
+   }
+  },
+  "synth": {
+   "n_2q": {
+    "vs_base": 1.0705759070852003,
+    "vs_qiskit": 0.854448306774024,
+    "better": 8,
+    "same": 32,
+    "worse": 40
+   },
+   "depth": {
+    "vs_base": 1.2173860509697019,
+    "vs_qiskit": 0.7665877220962569,
+    "better": 12,
+    "same": 10,
+    "worse": 58
+   }
+  }
+ },
+ "ladders": {
+  "A": [
+   {
+    "metric": "n_2q",
+    "step": "naive",
+    "config": "naive",
+    "vs_qiskit": 1.1776762427781824,
+    "step_ratio": NaN,
+    "share": NaN
+   },
+   {
+    "metric": "n_2q",
+    "step": "+KAK (reference)",
+    "config": "allext_sabre2",
+    "vs_qiskit": 1.0373245364879038,
+    "step_ratio": 0.8808231828136537,
+    "share": 0.32618401297771543
+   },
+   {
+    "metric": "n_2q",
+    "step": "+SABRE ext.",
+    "config": "allext",
+    "vs_qiskit": 1.0133221498186753,
+    "step_ratio": 0.9768612562173705,
+    "share": 0.06017554497904354
+   },
+   {
+    "metric": "n_2q",
+    "step": "+synthesis",
+    "config": "ladA_synth",
+    "vs_qiskit": 0.9238378440692463,
+    "step_ratio": 0.9116921447286617,
+    "share": 0.2376441806476886
+   },
+   {
+    "metric": "n_2q",
+    "step": "+routing",
+    "config": "ladA_route",
+    "vs_qiskit": 0.8482979612800579,
+    "step_ratio": 0.9182325304444593,
+    "share": 0.2192699735091366
+   },
+   {
+    "metric": "n_2q",
+    "step": "+selection",
+    "config": "post",
+    "vs_qiskit": 0.7981202464198776,
+    "step_ratio": 0.9408489503093187,
+    "share": 0.15672628788641585
+   },
+   {
+    "metric": "n_2q",
+    "step": "+post (full)",
+    "config": "quspect_O3",
+    "vs_qiskit": 0.7981202464198776,
+    "step_ratio": 1.0,
+    "share": 0.0
+   },
+   {
+    "metric": "depth",
+    "step": "naive",
+    "config": "naive",
+    "vs_qiskit": 1.0588340671908476,
+    "step_ratio": NaN,
+    "share": NaN
+   },
+   {
+    "metric": "depth",
+    "step": "+KAK (reference)",
+    "config": "allext_sabre2",
+    "vs_qiskit": 0.9585814218776725,
+    "step_ratio": 0.9053178884023333,
+    "share": 0.19140441383516227
+   },
+   {
+    "metric": "depth",
+    "step": "+SABRE ext.",
+    "config": "allext",
+    "vs_qiskit": 0.9482654288024647,
+    "step_ratio": 0.9892382714292535,
+    "share": 0.020820590870801334
+   },
+   {
+    "metric": "depth",
+    "step": "+synthesis",
+    "config": "ladA_synth",
+    "vs_qiskit": 0.7953849187208182,
+    "step_ratio": 0.8387787791919035,
+    "share": 0.3383007127931069
+   },
+   {
+    "metric": "depth",
+    "step": "+routing",
+    "config": "ladA_route",
+    "vs_qiskit": 0.7229824975506087,
+    "step_ratio": 0.9089718456233102,
+    "share": 0.18365353428887835
+   },
+   {
+    "metric": "depth",
+    "step": "+selection",
+    "config": "post",
+    "vs_qiskit": 0.7110427478585523,
+    "step_ratio": 0.9834854235994549,
+    "share": 0.032043654929428296
+   },
+   {
+    "metric": "depth",
+    "step": "+post (full)",
+    "config": "quspect_O3",
+    "vs_qiskit": 0.6296997747638358,
+    "step_ratio": 0.8856004461901944,
+    "share": 0.2337770932826229
+   }
+  ],
+  "B": [
+   {
+    "metric": "n_2q",
+    "step": "naive",
+    "config": "naive",
+    "vs_qiskit": 1.1776762427781824,
+    "step_ratio": NaN,
+    "share": NaN
+   },
+   {
+    "metric": "n_2q",
+    "step": "+SABRE ext.",
+    "config": "allext_kak",
+    "vs_qiskit": 1.1123128391611679,
+    "step_ratio": 0.944497985742822,
+    "share": 0.14677626787913833
+   },
+   {
+    "metric": "n_2q",
+    "step": "+KAK",
+    "config": "allext",
+    "vs_qiskit": 1.0133221498186753,
+    "step_ratio": 0.9110046329977233,
+    "share": 0.2395832900776206
+   },
+   {
+    "metric": "n_2q",
+    "step": "+routing",
+    "config": "ladB_route",
+    "vs_qiskit": 0.9235511730864991,
+    "step_ratio": 0.9114092426103191,
+    "share": 0.2384419217923991
+   },
+   {
+    "metric": "n_2q",
+    "step": "+synthesis",
+    "config": "ladA_route",
+    "vs_qiskit": 0.8482979612800579,
+    "step_ratio": 0.9185175505165071,
+    "share": 0.21847223236442612
+   },
+   {
+    "metric": "n_2q",
+    "step": "+selection",
+    "config": "post",
+    "vs_qiskit": 0.7981202464198776,
+    "step_ratio": 0.9408489503093187,
+    "share": 0.15672628788641585
+   },
+   {
+    "metric": "n_2q",
+    "step": "+post (full)",
+    "config": "quspect_O3",
+    "vs_qiskit": 0.7981202464198776,
+    "step_ratio": 1.0,
+    "share": 0.0
+   },
+   {
+    "metric": "depth",
+    "step": "naive",
+    "config": "naive",
+    "vs_qiskit": 1.0588340671908476,
+    "step_ratio": NaN,
+    "share": NaN
+   },
+   {
+    "metric": "depth",
+    "step": "+SABRE ext.",
+    "config": "allext_kak",
+    "vs_qiskit": 1.025669538323786,
+    "step_ratio": 0.9686782566837415,
+    "share": 0.06123523867195748
+   },
+   {
+    "metric": "depth",
+    "step": "+KAK",
+    "config": "allext",
+    "vs_qiskit": 0.9482654288024647,
+    "step_ratio": 0.924533091186641,
+    "share": 0.15098976603400613
+   },
+   {
+    "metric": "depth",
+    "step": "+routing",
+    "config": "ladB_route",
+    "vs_qiskit": 0.8679196133266396,
+    "step_ratio": 0.9152707532770742,
+    "share": 0.1703649731296909
+   },
+   {
+    "metric": "depth",
+    "step": "+synthesis",
+    "config": "ladA_route",
+    "vs_qiskit": 0.7229824975506087,
+    "step_ratio": 0.8330062905013714,
+    "share": 0.35158927395229433
+   },
+   {
+    "metric": "depth",
+    "step": "+selection",
+    "config": "post",
+    "vs_qiskit": 0.7110427478585523,
+    "step_ratio": 0.9834854235994549,
+    "share": 0.032043654929428296
+   },
+   {
+    "metric": "depth",
+    "step": "+post (full)",
+    "config": "quspect_O3",
+    "vs_qiskit": 0.6296997747638358,
+    "step_ratio": 0.8856004461901944,
+    "share": 0.2337770932826229
+   }
+  ],
+  "C": [
+   {
+    "metric": "n_2q",
+    "step": "naive",
+    "config": "naive",
+    "vs_qiskit": 1.1776762427781824,
+    "step_ratio": NaN,
+    "share": NaN
+   },
+   {
+    "metric": "n_2q",
+    "step": "+KAK (reference)",
+    "config": "allext_sabre2",
+    "vs_qiskit": 1.0373245364879038,
+    "step_ratio": 0.8808231828136537,
+    "share": 0.32618401297771543
+   },
+   {
+    "metric": "n_2q",
+    "step": "+SABRE ext.",
+    "config": "allext",
+    "vs_qiskit": 1.0133221498186753,
+    "step_ratio": 0.9768612562173705,
+    "share": 0.06017554497904354
+   },
+   {
+    "metric": "n_2q",
+    "step": "+selection",
+    "config": "ladC_select",
+    "vs_qiskit": 0.9769574883172094,
+    "step_ratio": 0.9641134248294355,
+    "share": 0.0939399651067582
+   },
+   {
+    "metric": "n_2q",
+    "step": "+routing",
+    "config": "ladC_route",
+    "vs_qiskit": 0.854448306774024,
+    "step_ratio": 0.874601317858564,
+    "share": 0.3444052079105766
+   },
+   {
+    "metric": "n_2q",
+    "step": "+synthesis",
+    "config": "post",
+    "vs_qiskit": 0.7981202464198776,
+    "step_ratio": 0.9340766902952697,
+    "share": 0.17529526902590623
+   },
+   {
+    "metric": "n_2q",
+    "step": "+post (full)",
+    "config": "quspect_O3",
+    "vs_qiskit": 0.7981202464198776,
+    "step_ratio": 1.0,
+    "share": 0.0
+   },
+   {
+    "metric": "depth",
+    "step": "naive",
+    "config": "naive",
+    "vs_qiskit": 1.0588340671908476,
+    "step_ratio": NaN,
+    "share": NaN
+   },
+   {
+    "metric": "depth",
+    "step": "+KAK (reference)",
+    "config": "allext_sabre2",
+    "vs_qiskit": 0.9585814218776725,
+    "step_ratio": 0.9053178884023333,
+    "share": 0.19140441383516227
+   },
+   {
+    "metric": "depth",
+    "step": "+SABRE ext.",
+    "config": "allext",
+    "vs_qiskit": 0.9482654288024647,
+    "step_ratio": 0.9892382714292535,
+    "share": 0.020820590870801334
+   },
+   {
+    "metric": "depth",
+    "step": "+selection",
+    "config": "ladC_select",
+    "vs_qiskit": 0.9291465084261198,
+    "step_ratio": 0.979838007591936,
+    "share": 0.03919335024813819
+   },
+   {
+    "metric": "depth",
+    "step": "+routing",
+    "config": "ladC_route",
+    "vs_qiskit": 0.8526617261152661,
+    "step_ratio": 0.9176827533470355,
+    "share": 0.16530066988512335
+   },
+   {
+    "metric": "depth",
+    "step": "+synthesis",
+    "config": "post",
+    "vs_qiskit": 0.7110427478585523,
+    "step_ratio": 0.8339095400682154,
+    "share": 0.349503881878152
+   },
+   {
+    "metric": "depth",
+    "step": "+post (full)",
+    "config": "quspect_O3",
+    "vs_qiskit": 0.6296997747638358,
+    "step_ratio": 0.8856004461901944,
+    "share": 0.2337770932826229
+   }
+  ]
+ }
+}

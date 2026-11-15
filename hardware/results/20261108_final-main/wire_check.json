@@ -1,0 +1,254 @@
+{
+ "n": 18,
+ "max_tvd": 1.4432899320127035e-15,
+ "all_gate_counts_equal": true,
+ "items": [
+  {
+   "device": "QZ01-repetition_code",
+   "label": "bv_ones_10|quspect_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 16,
+    "measure": 10,
+    "reset": 13,
+    "su2": 21
+   },
+   "wire_vs_logical_tvd": 1.3322676295501878e-15,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "bv_ones_10|qiskit_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 30,
+    "measure": 10,
+    "reset": 10,
+    "su2": 61
+   },
+   "wire_vs_logical_tvd": 1.1102230246251565e-15,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "bv_ones_10|tket_O2",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 25,
+    "measure": 10,
+    "reset": 14,
+    "rz": 8,
+    "su2": 38
+   },
+   "wire_vs_logical_tvd": 1.2212453270876722e-15,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "iqft_6|quspect_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 39,
+    "measure": 6,
+    "reset": 6,
+    "rz": 5,
+    "su2": 72
+   },
+   "wire_vs_logical_tvd": 3.3306690738754696e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "iqft_6|qiskit_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 57,
+    "measure": 6,
+    "reset": 6,
+    "rz": 3,
+    "su2": 90
+   },
+   "wire_vs_logical_tvd": 4.440892098500626e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "iqft_6|tket_O2",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 45,
+    "measure": 6,
+    "reset": 9,
+    "rz": 1,
+    "su2": 80
+   },
+   "wire_vs_logical_tvd": 5.551115123125783e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "adder_8|quspect_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 45,
+    "measure": 8,
+    "reset": 8,
+    "rz": 4,
+    "su2": 81
+   },
+   "wire_vs_logical_tvd": 2.220446049250313e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "adder_8|qiskit_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 82,
+    "measure": 8,
+    "reset": 8,
+    "rz": 6,
+    "su2": 123
+   },
+   "wire_vs_logical_tvd": 4.440892098500626e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "label": "adder_8|tket_O2",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 71,
+    "measure": 8,
+    "reset": 10,
+    "rz": 3,
+    "su2": 120
+   },
+   "wire_vs_logical_tvd": 1.2212453270876722e-15,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "bv_ones_10|quspect_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 11,
+    "measure": 10,
+    "reset": 13,
+    "su2": 23
+   },
+   "wire_vs_logical_tvd": 1.4432899320127035e-15,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "bv_ones_10|qiskit_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 18,
+    "measure": 10,
+    "reset": 17,
+    "su2": 37
+   },
+   "wire_vs_logical_tvd": 1.3322676295501878e-15,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "bv_ones_10|tket_O2",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 24,
+    "measure": 10,
+    "reset": 17,
+    "rz": 4,
+    "su2": 40
+   },
+   "wire_vs_logical_tvd": 8.881784197001252e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "iqft_6|quspect_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 32,
+    "measure": 6,
+    "reset": 13,
+    "rz": 4,
+    "su2": 51
+   },
+   "wire_vs_logical_tvd": 8.881784197001252e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "iqft_6|qiskit_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 45,
+    "measure": 6,
+    "reset": 17,
+    "rz": 4,
+    "su2": 63
+   },
+   "wire_vs_logical_tvd": 6.661338147750939e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "iqft_6|tket_O2",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 51,
+    "measure": 6,
+    "reset": 15,
+    "su2": 72
+   },
+   "wire_vs_logical_tvd": 8.881784197001252e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "adder_8|quspect_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 43,
+    "measure": 8,
+    "reset": 15,
+    "rz": 2,
+    "su2": 85
+   },
+   "wire_vs_logical_tvd": 5.551115123125783e-16,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "adder_8|qiskit_O3",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 73,
+    "measure": 8,
+    "reset": 16,
+    "rz": 7,
+    "su2": 102
+   },
+   "wire_vs_logical_tvd": 1.1102230246251565e-15,
+   "gate_counts_equal": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "label": "adder_8|tket_O2",
+   "wire_counts": {
+    "barrier": 1,
+    "cz": 72,
+    "measure": 8,
+    "reset": 17,
+    "rz": 2,
+    "su2": 113
+   },
+   "wire_vs_logical_tvd": 1.2212453270876722e-15,
+   "gate_counts_equal": true
+  }
+ ]
+}

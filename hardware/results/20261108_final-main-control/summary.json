@@ -1,0 +1,524 @@
+{
+ "bit_order": "reversed",
+ "n_jobs": 55,
+ "calibration_summary": {
+  "n_snapshots": 6,
+  "distinct_calibration_updates_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  },
+  "distinct_calibration_updates": 1,
+  "distinct_metric_sets_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  }
+ },
+ "cells": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "version": "quspect_O3",
+   "p": 0.5680833333333334,
+   "wilson": [
+    0.5592001257774697,
+    0.5769229633509307
+   ],
+   "rep_p": [
+    0.502,
+    0.60325,
+    0.599
+   ],
+   "n_cz": 16,
+   "depth": 22
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "version": "quspect_v060",
+   "p": 0.561,
+   "wilson": [
+    0.5521025692188049,
+    0.5698583870137399
+   ],
+   "rep_p": [
+    0.507,
+    0.589,
+    0.587
+   ],
+   "n_cz": 16,
+   "depth": 22
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "version": "qiskit_O3",
+   "p": 0.0295,
+   "wilson": [
+    0.026619885367197265,
+    0.03268126369161737
+   ],
+   "rep_p": [
+    0.02625,
+    0.03975,
+    0.0225
+   ],
+   "n_cz": 30,
+   "depth": 60
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "version": "quspect_O3",
+   "p": 0.4275833333333333,
+   "wilson": [
+    0.4187560874552181,
+    0.43645693035068167
+   ],
+   "rep_p": [
+    0.39675,
+    0.4395,
+    0.4465
+   ],
+   "n_cz": 39,
+   "depth": 48
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "version": "quspect_v060",
+   "p": 0.4801666666666667,
+   "wilson": [
+    0.4712353479876074,
+    0.489110679903997
+   ],
+   "rep_p": [
+    0.497,
+    0.5035,
+    0.44
+   ],
+   "n_cz": 40,
+   "depth": 48
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "version": "qiskit_O3",
+   "p": 0.19166666666666668,
+   "wilson": [
+    0.18472316285547444,
+    0.1988075228543403
+   ],
+   "rep_p": [
+    0.181,
+    0.219,
+    0.175
+   ],
+   "n_cz": 57,
+   "depth": 69
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "version": "quspect_O3",
+   "p": 0.23216666666666666,
+   "wilson": [
+    0.2246987235632527,
+    0.23980603964521874
+   ],
+   "rep_p": [
+    0.15175,
+    0.2695,
+    0.27525
+   ],
+   "n_cz": 45,
+   "depth": 72
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "version": "quspect_v060",
+   "p": 0.14066666666666666,
+   "wilson": [
+    0.1345608594080992,
+    0.14700246945155515
+   ],
+   "rep_p": [
+    0.098,
+    0.165,
+    0.159
+   ],
+   "n_cz": 65,
+   "depth": 115
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "version": "qiskit_O3",
+   "p": 0.08,
+   "wilson": [
+    0.07527927757820663,
+    0.08498954836164915
+   ],
+   "rep_p": [
+    0.03425,
+    0.096,
+    0.10975
+   ],
+   "n_cz": 82,
+   "depth": 139
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "version": "quspect_O3",
+   "p": 0.43766666666666665,
+   "wilson": [
+    0.42881166985368774,
+    0.4465615606627829
+   ],
+   "rep_p": [
+    0.45675,
+    0.434,
+    0.42225
+   ],
+   "n_cz": 11,
+   "depth": 19
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "version": "quspect_v060",
+   "p": 0.3854166666666667,
+   "wilson": [
+    0.3767465997925772,
+    0.3941600739509351
+   ],
+   "rep_p": [
+    0.3985,
+    0.4145,
+    0.34325
+   ],
+   "n_cz": 13,
+   "depth": 21
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "version": "qiskit_O3",
+   "p": 0.32908333333333334,
+   "wilson": [
+    0.32073197414059795,
+    0.33754408974881556
+   ],
+   "rep_p": [
+    0.33825,
+    0.33425,
+    0.31475
+   ],
+   "n_cz": 18,
+   "depth": 30
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "version": "quspect_O3",
+   "p": 0.2645,
+   "wilson": [
+    0.2566845873512051,
+    0.27246614719364265
+   ],
+   "rep_p": [
+    0.25175,
+    0.27175,
+    0.27
+   ],
+   "n_cz": 32,
+   "depth": 52
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "version": "quspect_v060",
+   "p": 0.32408333333333333,
+   "wilson": [
+    0.3157666398900371,
+    0.33251262430818423
+   ],
+   "rep_p": [
+    0.3335,
+    0.319,
+    0.31975
+   ],
+   "n_cz": 35,
+   "depth": 49
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "version": "qiskit_O3",
+   "p": 0.25758333333333333,
+   "wilson": [
+    0.24983743312728282,
+    0.2654843951780824
+   ],
+   "rep_p": [
+    0.292,
+    0.25775,
+    0.223
+   ],
+   "n_cz": 45,
+   "depth": 70
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "version": "quspect_O3",
+   "p": 0.109,
+   "wilson": [
+    0.10354868722604497,
+    0.11470157692272552
+   ],
+   "rep_p": [
+    0.1,
+    0.10425,
+    0.12275
+   ],
+   "n_cz": 43,
+   "depth": 79
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "version": "quspect_v060",
+   "p": 0.09366666666666666,
+   "wilson": [
+    0.08858274741596814,
+    0.09901066434647962
+   ],
+   "rep_p": [
+    0.08475,
+    0.09775,
+    0.0985
+   ],
+   "n_cz": 58,
+   "depth": 103
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "version": "qiskit_O3",
+   "p": 0.146,
+   "wilson": [
+    0.1397954142968431,
+    0.15243116756674957
+   ],
+   "rep_p": [
+    0.15425,
+    0.14975,
+    0.134
+   ],
+   "n_cz": 73,
+   "depth": 121
+  }
+ ],
+ "pairs": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "a": "quspect_O3",
+   "b": "quspect_v060",
+   "delta": 0.00708333333333333,
+   "lo": -0.009333333333333305,
+   "hi": 0.02241666666666664,
+   "p_boot": 0.1915,
+   "verdict": "0"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "a": "quspect_O3",
+   "b": "qiskit_O3",
+   "delta": 0.5385833333333334,
+   "lo": 0.47833124999999993,
+   "hi": 0.5785,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "a": "quspect_v060",
+   "b": "qiskit_O3",
+   "delta": 0.5315000000000001,
+   "lo": 0.48274999999999996,
+   "hi": 0.56575,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "a": "quspect_O3",
+   "b": "quspect_v060",
+   "delta": -0.05258333333333337,
+   "lo": -0.09966666666666668,
+   "hi": 0.003750000000000031,
+   "p_boot": 0.9677,
+   "verdict": "0"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "a": "quspect_O3",
+   "b": "qiskit_O3",
+   "delta": 0.23591666666666664,
+   "lo": 0.21,
+   "hi": 0.269420833333333,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "a": "quspect_v060",
+   "b": "qiskit_O3",
+   "delta": 0.2885,
+   "lo": 0.26366666666666666,
+   "hi": 0.31533333333333335,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "a": "quspect_O3",
+   "b": "quspect_v060",
+   "delta": 0.0915,
+   "lo": 0.05633333333333333,
+   "hi": 0.11900000000000002,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "a": "quspect_O3",
+   "b": "qiskit_O3",
+   "delta": 0.15216666666666667,
+   "lo": 0.11908333333333333,
+   "hi": 0.17708333333333334,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "a": "quspect_v060",
+   "b": "qiskit_O3",
+   "delta": 0.06066666666666666,
+   "lo": 0.04775,
+   "hi": 0.07225000000000001,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "a": "quspect_O3",
+   "b": "quspect_v060",
+   "delta": 0.05224999999999996,
+   "lo": 0.021083333333333343,
+   "hi": 0.08083333333333337,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "a": "quspect_O3",
+   "b": "qiskit_O3",
+   "delta": 0.10858333333333331,
+   "lo": 0.09375,
+   "hi": 0.12383333333333335,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "a": "quspect_v060",
+   "b": "qiskit_O3",
+   "delta": 0.056333333333333346,
+   "lo": 0.028916666666666646,
+   "hi": 0.08200000000000002,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "a": "quspect_O3",
+   "b": "quspect_v060",
+   "delta": -0.05958333333333332,
+   "lo": -0.0819166666666667,
+   "hi": -0.04025000000000001,
+   "p_boot": 1.0,
+   "verdict": "−"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "a": "quspect_O3",
+   "b": "qiskit_O3",
+   "delta": 0.006916666666666682,
+   "lo": -0.038504166666666666,
+   "hi": 0.04583333333333331,
+   "p_boot": 0.36145,
+   "verdict": "0"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "a": "quspect_v060",
+   "b": "qiskit_O3",
+   "delta": 0.0665,
+   "lo": 0.04033125,
+   "hi": 0.09558333333333333,
+   "p_boot": 0.0,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "a": "quspect_O3",
+   "b": "quspect_v060",
+   "delta": 0.015333333333333338,
+   "lo": 0.004333333333333328,
+   "hi": 0.026499999999999996,
+   "p_boot": 0.0032,
+   "verdict": "+"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "a": "quspect_O3",
+   "b": "qiskit_O3",
+   "delta": -0.03699999999999999,
+   "lo": -0.05683333333333333,
+   "hi": -0.01291666666666666,
+   "p_boot": 0.99985,
+   "verdict": "−"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "a": "quspect_v060",
+   "b": "qiskit_O3",
+   "delta": -0.05233333333333333,
+   "lo": -0.06975,
+   "hi": -0.034666666666666665,
+   "p_boot": 1.0,
+   "verdict": "−"
+  }
+ ]
+}

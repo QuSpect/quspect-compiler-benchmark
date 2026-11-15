@@ -1,0 +1,16 @@
+# Base environment of the benchmark (Python 3.13).
+# The paper's runs used qiskit 2.6.1, pytket 2.18.5, pytket-qiskit 0.79.0, numpy 2.5.4, scipy 1.18.1,
+# networkx 3.7 (recorded in the meta.json of every result directory).
+#
+# quspect: the PyPI release is used unless a source checkout is put first on PYTHONPATH
+# (the previous version is commit 8ec73d8, see README.md; commit be4ecda for the final version, first released in v0.6.3).
+quspect
+qiskit>=2
+pytket
+pytket-qiskit
+networkx
+numpy
+scipy
+pandas
+matplotlib
+tabulate

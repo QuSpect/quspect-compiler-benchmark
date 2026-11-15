@@ -1,0 +1,21 @@
+# Further compilers of the comparison (BQSKit, MQT QMAP, Cirq); install on top of requirements.txt.
+# Versions are pinned to the ones used for the paper; qiskit==2.6.1 / pytket==2.18.5 stay unchanged.
+#
+#   pip install -r requirements-opponents.txt
+#   pip install --no-deps cirq-core==1.7.0
+#
+# cirq-core 1.7.0 declares pandas<3.1 while the benchmark environment has pandas 3.1.0; to avoid downgrading
+# pandas, cirq-core is installed with --no-deps (its other dependencies are listed below). Cirq's
+# compilation / routing path does not use pandas; `pip check` reports this one declared conflict, as expected.
+#
+# GUOQ, QUESO, Quartz and the Qiskit AI transpiler passes are not pip-installable into this environment;
+# see analysis/competitors/build/ and compilation/README.md.
+bqskit==1.2.1
+bqskitrs==0.4.1
+mqt.qmap==3.11.0
+mqt.core==3.11.0
+duet==0.2.9
+attrs==26.1.0
+tqdm==4.70.1
+# cirq.contrib.qasm_import needs ply
+ply==3.11

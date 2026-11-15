@@ -1,0 +1,1265 @@
+{
+ "versions": {
+  "quspect_commit": "be4ecdaa9b45471e4d4fbc84aed52bbeb50f4fbe",
+  "quspect_describe": "v0.6.2-4-gbe4ecda",
+  "qiskit": "2.6.1",
+  "pytket": "2.18.5",
+  "lqcloud": null
+ },
+ "baseline_versions": {
+  "quspect_commit": "3b849e14e42baf762f8b89309b4b0ab6036ccc4c",
+  "quspect_describe": "v0.6.0",
+  "qiskit": "2.6.1",
+  "pytket": "2.18.5",
+  "lqcloud": "0.4.2"
+ },
+ "compilers": [
+  "quspect_O3",
+  "qiskit_O3",
+  "tket_O2"
+ ],
+ "devices": [
+  "QZ01-repetition_code",
+  "QZ01-surface_code"
+ ],
+ "workloads": [
+  "bv_ones_10",
+  "iqft_6",
+  "adder_8"
+ ],
+ "entries": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "seed": 0,
+   "n_logical": 10,
+   "metrics": {
+    "n_2q": 16,
+    "n_1q": 21,
+    "n_1q_runs": 21,
+    "n_total": 37,
+    "depth": 22,
+    "depth_2q": 11,
+    "seconds": 0.1703277500346303
+   },
+   "native": {
+    "n_cz": 16,
+    "n_su2": 21,
+    "n_rz_virtual": 0,
+    "depth": 22,
+    "depth_pulse": 22,
+    "depth_cz": 11,
+    "physical_qubits_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "equiv_fidelity": 0.999999999999994,
+   "initial_layout": [
+    12,
+    10,
+    6,
+    9,
+    8,
+    4,
+    5,
+    3,
+    7,
+    11
+   ],
+   "final_layout": [
+    12,
+    11,
+    7,
+    10,
+    9,
+    5,
+    6,
+    3,
+    8,
+    4
+   ],
+   "target": "1111111111",
+   "ideal": {
+    "1111111111": 0.9999999999999969
+   },
+   "ideal_tvd_hw_vs_logical": 1.3322676295501878e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[10];\nu3(pi/2,0,-pi) q[3];\nu3(pi,-pi,0) q[11];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[11];\nu3(pi/2,0,-pi) q[11];\ncz q[10],q[11];\nu3(pi/2,0,-pi) q[10];\ncz q[9],q[10];\nu3(pi/2,0,-pi) q[9];\ncz q[8],q[9];\nu3(pi/2,0,-pi) q[8];\ncz q[7],q[8];\nu3(pi/2,0,-pi) q[7];\ncz q[6],q[7];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[11];\ncz q[10],q[11];\nu3(pi/2,0,-pi) q[10];\ncz q[9],q[10];\nu3(pi/2,0,-pi) q[9];\ncz q[8],q[9];\nu3(pi/2,0,-pi) q[8];\ncz q[7],q[8];\nu3(pi/2,0,-pi) q[7];\ncz q[6],q[7];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[12];\nbarrier q[12],q[11],q[7],q[10],q[9],q[5],q[6],q[3],q[8],q[4];\nmeasure q[12] -> c[0];\nmeasure q[11] -> c[1];\nmeasure q[7] -> c[2];\nmeasure q[10] -> c[3];\nmeasure q[9] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[3] -> c[7];\nmeasure q[8] -> c[8];\nmeasure q[4] -> c[9];",
+   "source": "recompiled with the final compiler",
+   "same_as_v0.6.0": true,
+   "v0.6.0_native": {
+    "n_cz": 16,
+    "n_su2": 21,
+    "n_rz_virtual": 0,
+    "depth": 22,
+    "depth_pulse": 22,
+    "depth_cz": 11,
+    "physical_qubits_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "seed": 0,
+   "n_logical": 10,
+   "metrics": {
+    "n_2q": 30,
+    "n_1q": 61,
+    "n_1q_runs": 61,
+    "n_total": 91,
+    "depth": 60,
+    "depth_2q": 30,
+    "seconds": 0.008284624898806214
+   },
+   "native": {
+    "n_cz": 30,
+    "n_su2": 61,
+    "n_rz_virtual": 0,
+    "depth": 60,
+    "depth_pulse": 60,
+    "depth_cz": 30,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999858,
+   "initial_layout": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    1
+   ],
+   "final_layout": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    8
+   ],
+   "target": "1111111111",
+   "ideal": {
+    "1111111111": 0.9999999999999969
+   },
+   "ideal_tvd_hw_vs_logical": 1.1102230246251565e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[10];\nu3(pi/2,0,-pi) q[0];\nu3(pi,-pi,0) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[7],q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[7],q[6];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[6],q[7];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[7],q[6];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[8];\ncz q[8],q[7];\nu3(pi/2,0,-pi) q[8];\ncz q[8],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[8];\ncz q[7],q[8];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[8];\ncz q[8],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[8];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[8];\nu3(pi/2,0,-pi) q[9];\nbarrier q[0],q[1],q[2],q[3],q[4],q[5],q[6],q[7],q[9],q[8];\nmeasure q[0] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];\nmeasure q[9] -> c[8];\nmeasure q[8] -> c[9];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "seed": 0,
+   "n_logical": 10,
+   "metrics": {
+    "n_2q": 25,
+    "n_1q": 75,
+    "n_1q_runs": 46,
+    "n_total": 100,
+    "depth": 60,
+    "depth_2q": 24,
+    "seconds": 0.7273006250616163
+   },
+   "native": {
+    "n_cz": 25,
+    "n_su2": 38,
+    "n_rz_virtual": 8,
+    "depth": 48,
+    "depth_pulse": 44,
+    "depth_cz": 24,
+    "physical_qubits_used": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999907,
+   "initial_layout": [
+    9,
+    12,
+    10,
+    13,
+    8,
+    7,
+    6,
+    5,
+    4,
+    11
+   ],
+   "final_layout": [
+    10,
+    13,
+    11,
+    12,
+    9,
+    8,
+    7,
+    6,
+    4,
+    5
+   ],
+   "target": "1111111111",
+   "ideal": {
+    "1111111111": 0.9999999999999969
+   },
+   "ideal_tvd_hw_vs_logical": 1.3322676295501878e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[10];\nu3(pi/2,pi/2,-pi) q[4];\nu3(0,0,pi/2) q[5];\nu3(pi,-3*pi/4,-pi/4) q[6];\nu3(0,0,pi/2) q[7];\nu3(pi,-3*pi/4,-pi/4) q[8];\nu3(pi/2,pi/2,-pi) q[9];\nu3(pi/2,-pi/2,pi/2) q[10];\ncz q[9],q[10];\nu3(pi/2,0,-pi) q[10];\nu3(pi,-pi/2,pi/2) q[11];\ncz q[10],q[11];\nu3(pi/2,0,-pi) q[10];\ncz q[9],q[10];\nu3(0,0,-pi/2) q[9];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[11];\nu3(pi/2,pi/2,-pi) q[12];\ncz q[12],q[11];\ncz q[10],q[11];\nu3(0,0,-pi/2) q[10];\nu3(0,0,-pi/2) q[12];\nu3(pi/2,pi/2,-pi) q[13];\ncz q[13],q[12];\nu3(pi/2,0,-pi) q[12];\nu3(pi/2,0,-pi) q[13];\ncz q[12],q[13];\nu3(pi/2,0,-pi) q[12];\nu3(pi/2,0,-pi) q[13];\ncz q[13],q[12];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[11];\nu3(pi/2,0,-pi) q[11];\ncz q[11],q[10];\nu3(pi/2,0,-pi) q[10];\nu3(pi/2,0,-pi) q[11];\ncz q[10],q[11];\nu3(pi/2,0,-pi) q[10];\nu3(pi/2,0,-pi) q[11];\ncz q[11],q[10];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[9];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,0,-pi) q[10];\ncz q[9],q[10];\nu3(pi/2,pi/2,-pi) q[9];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[9];\nu3(pi/2,-pi/2,pi/2) q[9];\ncz q[8],q[9];\nu3(pi/2,0,pi/2) q[8];\nu3(pi/2,0,pi/2) q[9];\ncz q[8],q[9];\nu3(0,0,-pi/2) q[8];\ncz q[7],q[8];\nu3(pi/2,0,pi/2) q[7];\nu3(pi/2,0,pi/2) q[8];\ncz q[7],q[8];\nu3(0,0,-pi/2) q[7];\ncz q[6],q[7];\nu3(pi/2,0,pi/2) q[6];\nu3(pi/2,0,pi/2) q[7];\ncz q[6],q[7];\nu3(0,0,-pi/2) q[6];\ncz q[5],q[6];\nu3(pi/2,0,pi/2) q[5];\nu3(pi/2,0,pi/2) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,pi/2) q[4];\nu3(pi/2,0,pi/2) q[12];\nbarrier q[10],q[13],q[11],q[12],q[9],q[8],q[7],q[6],q[4],q[5];\nmeasure q[10] -> c[0];\nmeasure q[13] -> c[1];\nmeasure q[11] -> c[2];\nmeasure q[12] -> c[3];\nmeasure q[9] -> c[4];\nmeasure q[8] -> c[5];\nmeasure q[7] -> c[6];\nmeasure q[6] -> c[7];\nmeasure q[4] -> c[8];\nmeasure q[5] -> c[9];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "seed": 0,
+   "n_logical": 6,
+   "metrics": {
+    "n_2q": 39,
+    "n_1q": 123,
+    "n_1q_runs": 77,
+    "n_total": 162,
+    "depth": 65,
+    "depth_2q": 24,
+    "seconds": 1.7146885842084885
+   },
+   "native": {
+    "n_cz": 39,
+    "n_su2": 72,
+    "n_rz_virtual": 5,
+    "depth": 48,
+    "depth_pulse": 48,
+    "depth_cz": 24,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999851,
+   "initial_layout": [
+    1,
+    2,
+    3,
+    4,
+    0,
+    5
+   ],
+   "final_layout": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "target": "101101",
+   "ideal": {
+    "101101": 0.9999999999999982
+   },
+   "ideal_tvd_hw_vs_logical": 2.220446049250313e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[6];\nu3(21*pi/32,pi/2,-pi/2) q[0];\nu3(pi,-1.2327778919741077,-1.9088147616156854) q[1];\ncz q[0],q[1];\nu3(pi/32,-pi/2,pi/2) q[0];\nu3(pi/2,0,-pi) q[1];\nu3(pi/4,-pi,pi/2) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(3*pi/4,pi/2,0) q[1];\ncz q[0],q[1];\nu3(15*pi/16,-pi/2,pi/2) q[0];\nu3(pi/2,0,-pi/2) q[1];\nu3(pi/2,0,-pi) q[2];\nu3(pi,-pi,0) q[3];\ncz q[2],q[3];\nu3(0,0,1.3885120551947612) q[2];\ncz q[1],q[2];\nu3(pi/2,0,0) q[1];\ncz q[1],q[0];\nu3(0,0,17*pi/32) q[1];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,pi/8,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,7*pi/8) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-3*pi/4) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[0];\nu3(pi/8,pi/2,-pi/2) q[0];\nu3(0,0,0.641014753678463) q[1];\ncz q[1],q[0];\nu3(pi/2,0,0) q[2];\nu3(pi/2,0,0) q[3];\nu3(pi,-pi/2,-pi/2) q[4];\ncz q[3],q[4];\nu3(pi/2,0,pi/2) q[3];\nu3(pi/2,pi/16,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,0) q[3];\ncz q[2],q[3];\nu3(pi/2,0,0) q[2];\nu3(pi/2,pi/8,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-3*pi/16) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,0) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-3*pi/4) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[0];\nu3(pi/4,pi/2,-pi/2) q[0];\nu3(0,0,-3*pi/8) q[1];\ncz q[1],q[0];\nu3(0,0,3*pi/4) q[0];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,0) q[3];\nu3(pi/2,0,0) q[4];\nu3(pi,-pi,0) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-2.015461539623999) q[4];\nu3(pi/2,pi/64,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-5*pi/64) q[4];\ncz q[3],q[4];\nu3(pi/2,0,pi/2) q[3];\nu3(pi/2,pi/32,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,0) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-15*pi/16) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-7*pi/8) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\ncz q[0],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,-2.015461539623999,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,-pi,-pi) q[5];\nbarrier q[1],q[0],q[2],q[3],q[4],q[5];\nmeasure q[1] -> c[0];\nmeasure q[0] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];",
+   "source": "recompiled with the final compiler",
+   "same_as_v0.6.0": false,
+   "v0.6.0_native": {
+    "n_cz": 40,
+    "n_su2": 68,
+    "n_rz_virtual": 4,
+    "depth": 48,
+    "depth_pulse": 48,
+    "depth_cz": 25,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "seed": 0,
+   "n_logical": 6,
+   "metrics": {
+    "n_2q": 57,
+    "n_1q": 162,
+    "n_1q_runs": 93,
+    "n_total": 219,
+    "depth": 100,
+    "depth_2q": 39,
+    "seconds": 0.016091249883174896
+   },
+   "native": {
+    "n_cz": 57,
+    "n_su2": 90,
+    "n_rz_virtual": 3,
+    "depth": 69,
+    "depth_pulse": 68,
+    "depth_cz": 39,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999769,
+   "initial_layout": [
+    1,
+    2,
+    0,
+    4,
+    3,
+    5
+   ],
+   "final_layout": [
+    2,
+    1,
+    0,
+    3,
+    4,
+    5
+   ],
+   "target": "101101",
+   "ideal": {
+    "101101": 0.9999999999999982
+   },
+   "ideal_tvd_hw_vs_logical": 2.220446049250313e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[6];\nu3(3*pi/4,pi/2,-pi/2) q[0];\nu3(pi,-7*pi/8,pi/2) q[1];\nu3(pi/2,-pi/2,pi/2) q[2];\ncz q[1],q[2];\nu3(pi/4,-pi/2,pi/2) q[2];\ncz q[1],q[2];\ncz q[1],q[0];\nu3(pi/8,-pi/2,pi/2) q[0];\ncz q[1],q[0];\nu3(pi/8,pi/2,-pi/2) q[0];\nu3(pi/2,-pi/4,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(0,0,-pi/4) q[1];\ncz q[1],q[0];\nu3(pi/4,-pi/2,pi/2) q[0];\ncz q[1],q[0];\nu3(pi/2,-pi/4,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,13*pi/16,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-31*pi/32) q[2];\nu3(pi/2,-3*pi/32,-pi) q[3];\nu3(3*pi/8,pi/2,-pi/2) q[4];\ncz q[3],q[4];\nu3(pi/16,-pi/2,pi/2) q[4];\ncz q[3],q[4];\ncz q[3],q[2];\nu3(pi/2,-pi/32,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-15*pi/16) q[1];\nu3(pi/2,-3*pi/16,-pi) q[2];\nu3(pi/16,pi/2,-pi/2) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/8,-pi/2,pi/2) q[3];\ncz q[2],q[3];\ncz q[2],q[1];\nu3(pi/2,-pi/16,-pi) q[1];\ncz q[1],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-7*pi/8) q[0];\nu3(pi/2,-3*pi/8,-pi) q[1];\nu3(pi/8,pi/2,-pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/4,-pi/2,pi/2) q[2];\ncz q[1],q[2];\ncz q[1],q[0];\nu3(pi/8,pi/2,-pi/2) q[0];\nu3(pi/2,-pi/4,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(0,0,-3*pi/8) q[1];\ncz q[1],q[0];\nu3(pi/4,-pi/2,pi/2) q[0];\ncz q[1],q[0];\nu3(pi/2,-pi/4,-pi) q[0];\nu3(pi/2,-pi/16,-pi) q[2];\nu3(pi/2,-pi/32,-pi) q[3];\nu3(pi/2,-pi/64,-pi) q[4];\nu3(19*pi/32,pi/2,-pi/2) q[5];\ncz q[4],q[5];\nu3(pi/64,-pi/2,pi/2) q[5];\ncz q[4],q[5];\nu3(pi/64,pi/2,-pi/2) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/32,-pi/2,pi/2) q[4];\ncz q[3],q[4];\nu3(pi/32,pi/2,-pi/2) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/16,-pi/2,pi/2) q[3];\ncz q[2],q[3];\nu3(pi/16,pi/2,-pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/8,-pi/2,pi/2) q[2];\ncz q[1],q[2];\ncz q[1],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(0,0,-pi/4) q[1];\nu3(pi/8,pi/2,-pi/2) q[2];\ncz q[1],q[2];\nu3(pi/4,-pi/2,pi/2) q[2];\ncz q[1],q[2];\nu3(pi/4,pi/2,-pi/2) q[2];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\nbarrier q[2],q[1],q[0],q[3],q[4],q[5];\nmeasure q[2] -> c[0];\nmeasure q[1] -> c[1];\nmeasure q[0] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "seed": 0,
+   "n_logical": 6,
+   "metrics": {
+    "n_2q": 45,
+    "n_1q": 247,
+    "n_1q_runs": 81,
+    "n_total": 292,
+    "depth": 109,
+    "depth_2q": 28,
+    "seconds": 0.21441000001505017
+   },
+   "native": {
+    "n_cz": 45,
+    "n_su2": 80,
+    "n_rz_virtual": 1,
+    "depth": 53,
+    "depth_pulse": 53,
+    "depth_cz": 28,
+    "physical_qubits_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999725,
+   "initial_layout": [
+    8,
+    7,
+    6,
+    5,
+    4,
+    3
+   ],
+   "final_layout": [
+    7,
+    6,
+    8,
+    5,
+    4,
+    3
+   ],
+   "target": "101101",
+   "ideal": {
+    "101101": 0.9999999999999982
+   },
+   "ideal_tvd_hw_vs_logical": 8.881784197001252e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[6];\nu3(19*pi/32,-pi,-pi/2) q[3];\nu3(5*pi/16,-pi,pi/2) q[4];\nu3(pi/8,-pi,pi/2) q[5];\nu3(3*pi/4,-pi,-pi/2) q[6];\nu3(0,0,-pi/2) q[7];\nu3(pi/2,-pi,-33*pi/64) q[8];\ncz q[8],q[7];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/2,-pi/2,pi/2) q[8];\ncz q[8],q[7];\nu3(3*pi/4,pi/2,pi/2) q[7];\nu3(pi/2,0,pi/2) q[8];\ncz q[8],q[7];\ncz q[7],q[6];\nu3(pi/2,-pi/2,pi/2) q[6];\nu3(pi/2,-pi/2,pi/2) q[7];\ncz q[7],q[6];\nu3(5*pi/8,pi/2,pi/2) q[6];\nu3(pi/2,0,pi/2) q[7];\ncz q[7],q[6];\ncz q[6],q[5];\nu3(pi/2,-pi/2,pi/2) q[5];\nu3(pi/2,-pi/2,pi/2) q[6];\ncz q[6],q[5];\nu3(7*pi/16,-pi,-pi/2) q[5];\nu3(pi/2,0,pi/2) q[6];\ncz q[6],q[5];\nu3(pi/2,pi/2,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,-pi/2,pi/2) q[4];\nu3(pi/2,-pi/2,pi/2) q[5];\ncz q[5],q[4];\nu3(17*pi/32,pi/2,pi/2) q[4];\nu3(pi/2,0,pi/2) q[5];\ncz q[5],q[4];\ncz q[4],q[3];\nu3(pi/2,-pi/2,pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[4];\ncz q[4],q[3];\nu3(33*pi/64,pi/2,pi/2) q[3];\nu3(pi/2,0,pi/2) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,pi/2,33*pi/64) q[4];\nu3(pi/2,-pi/2,31*pi/32) q[5];\nu3(pi/2,pi/2,7*pi/16) q[6];\nu3(pi/2,-pi/2,-7*pi/8) q[7];\nu3(31*pi/32,-pi/2,3*pi/4) q[8];\ncz q[8],q[7];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/2,-pi/2,pi/2) q[8];\ncz q[8],q[7];\nu3(pi/4,-pi,-pi/2) q[7];\nu3(pi/2,0,pi/2) q[8];\ncz q[8],q[7];\nu3(pi/2,pi/2,-pi) q[7];\ncz q[7],q[6];\nu3(pi/2,-pi/2,pi/2) q[6];\nu3(pi/2,-pi/2,pi/2) q[7];\ncz q[7],q[6];\nu3(5*pi/8,pi/2,pi/2) q[6];\nu3(pi/2,0,pi/2) q[7];\ncz q[7],q[6];\ncz q[6],q[5];\nu3(pi/2,-pi/2,pi/2) q[5];\nu3(pi/2,-pi/2,pi/2) q[6];\ncz q[6],q[5];\nu3(7*pi/16,-pi,-pi/2) q[5];\nu3(pi/2,0,pi/2) q[6];\ncz q[6],q[5];\nu3(pi/2,pi/2,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,-pi/2,pi/2) q[4];\nu3(pi/2,-pi/2,pi/2) q[5];\ncz q[5],q[4];\nu3(17*pi/32,-pi/2,pi/2) q[4];\nu3(pi/2,0,pi/2) q[5];\ncz q[5],q[4];\nu3(pi/2,pi/2,-pi) q[4];\nu3(pi/2,-pi/2,-pi/32) q[5];\nu3(pi/2,pi/2,7*pi/16) q[6];\nu3(pi/2,pi/2,5*pi/8) q[7];\nu3(9*pi/16,-pi/2,-pi/4) q[8];\ncz q[8],q[7];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/2,-pi/2,pi/2) q[8];\ncz q[8],q[7];\nu3(3*pi/4,pi/2,pi/2) q[7];\nu3(pi/2,0,pi/2) q[8];\ncz q[8],q[7];\ncz q[7],q[6];\nu3(pi/2,-pi/2,pi/2) q[6];\nu3(pi/2,-pi/2,pi/2) q[7];\ncz q[7],q[6];\nu3(5*pi/8,pi/2,pi/2) q[6];\nu3(pi/2,0,pi/2) q[7];\ncz q[7],q[6];\ncz q[6],q[5];\nu3(pi/2,-pi/2,pi/2) q[5];\nu3(pi/2,-pi/2,pi/2) q[6];\ncz q[6],q[5];\nu3(9*pi/16,-pi/2,pi/2) q[5];\nu3(pi/2,-9*pi/16,pi/2) q[6];\ncz q[6],q[5];\nu3(pi/2,pi/2,-pi) q[5];\nu3(pi/2,-pi,pi/8) q[7];\nu3(pi/2,-3*pi/8,pi/4) q[8];\ncz q[8],q[7];\nu3(pi/4,-pi/2,pi/2) q[7];\ncz q[8],q[7];\nu3(pi/3,-0.6154797086703878,2.5261129449194053) q[7];\ncz q[6],q[7];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[7],q[6];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[6],q[7];\ncz q[8],q[7];\nu3(pi/8,-pi/2,pi/2) q[7];\ncz q[8],q[7];\nu3(pi/8,pi/2,-pi/2) q[7];\ncz q[6],q[7];\nu3(pi/4,-pi/2,pi/2) q[7];\ncz q[6],q[7];\nu3(pi/4,pi/2,-pi/2) q[7];\nbarrier q[7],q[6],q[8],q[5],q[4],q[3];\nmeasure q[7] -> c[0];\nmeasure q[6] -> c[1];\nmeasure q[8] -> c[2];\nmeasure q[5] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[3] -> c[5];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "seed": 0,
+   "n_logical": 8,
+   "metrics": {
+    "n_2q": 45,
+    "n_1q": 150,
+    "n_1q_runs": 85,
+    "n_total": 195,
+    "depth": 106,
+    "depth_2q": 37,
+    "seconds": 1.4507532082498074
+   },
+   "native": {
+    "n_cz": 45,
+    "n_su2": 81,
+    "n_rz_virtual": 4,
+    "depth": 72,
+    "depth_pulse": 72,
+    "depth_cz": 37,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999836,
+   "initial_layout": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "final_layout": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "target": "10000010",
+   "ideal": {
+    "10000010": 1.0
+   },
+   "ideal_tvd_hw_vs_logical": 1.1102230246251565e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[8];\nu3(pi/2,0,-pi/2) q[0];\nu3(pi,-pi,0) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\ncz q[1],q[0];\nu3(pi/2,-pi/4,-pi) q[0];\nu3(pi/4,pi/2,-pi) q[1];\nu3(pi/2,0,0) q[2];\ncz q[2],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,3*pi/4) q[1];\nu3(pi/2,3*pi/4,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[0];\nu3(pi/2,-pi/2,-pi) q[0];\nu3(pi/2,0,-pi/2) q[1];\nu3(pi/2,0,-pi) q[2];\nu3(0,0,pi/2) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\ncz q[3],q[2];\nu3(pi/2,3*pi/4,-pi/2) q[2];\nu3(pi/4,pi/2,-pi/2) q[3];\nu3(pi/2,0,0) q[4];\ncz q[4],q[3];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,3*pi/4) q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\ncz q[5],q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(2.303882539790987,pi/2,-pi/2) q[2];\nu3(0,0,pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,0,0) q[2];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-3*pi/4) q[4];\nu3(pi/4,-pi/2,pi/2) q[5];\nu3(pi/2,pi/2,0) q[6];\ncz q[6],q[5];\nu3(pi/4,pi/2,-pi/2) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-3*pi/4) q[5];\nu3(pi/2,-pi/4,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[7],q[6];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/4,-pi/2,pi/2) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,3*pi/4) q[6];\ncz q[5],q[6];\nu3(pi/2,0,3*pi/4) q[5];\nu3(pi/2,-pi/2,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/4,-pi/2,pi/2) q[4];\nu3(pi/2,-pi/2,pi/2) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[2],q[3];\nu3(pi,-pi/8,-7*pi/8) q[2];\nu3(1.3729775833083682,pi/2,-2.939785487748212) q[3];\nu3(pi/2,0,-3*pi/4) q[4];\ncz q[3],q[4];\nu3(pi/2,0,2.3361009556000987) q[3];\nu3(pi/2,-2.283940690212323,-pi) q[4];\ncz q[3],q[4];\ncz q[2],q[3];\nu3(pi/2,-pi/2,-pi) q[2];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,-pi/4,-pi) q[1];\nu3(pi/2,0,pi/2) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[0];\nu3(pi/4,pi/2,-pi/2) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[0];\nu3(pi/2,pi/4,-pi) q[0];\nu3(pi/2,0,-3*pi/4) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[0];\ncz q[2],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(1.3837210496577392,2.9298069238535644,-pi/2) q[4];\ncz q[3],q[4];\nu3(0,0,pi/2) q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(0,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\nbarrier q[1],q[0],q[2],q[3],q[4],q[5],q[6],q[7];\nmeasure q[1] -> c[0];\nmeasure q[0] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];",
+   "source": "recompiled with the final compiler",
+   "same_as_v0.6.0": false,
+   "v0.6.0_native": {
+    "n_cz": 65,
+    "n_su2": 105,
+    "n_rz_virtual": 3,
+    "depth": 115,
+    "depth_pulse": 115,
+    "depth_cz": 59,
+    "physical_qubits_used": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "seed": 0,
+   "n_logical": 8,
+   "metrics": {
+    "n_2q": 82,
+    "n_1q": 192,
+    "n_1q_runs": 129,
+    "n_total": 274,
+    "depth": 190,
+    "depth_2q": 75,
+    "seconds": 0.009267916902899742
+   },
+   "native": {
+    "n_cz": 82,
+    "n_su2": 123,
+    "n_rz_virtual": 6,
+    "depth": 139,
+    "depth_pulse": 139,
+    "depth_cz": 75,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999702,
+   "initial_layout": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "final_layout": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "target": "10000010",
+   "ideal": {
+    "10000010": 1.0
+   },
+   "ideal_tvd_hw_vs_logical": 2.220446049250313e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[8];\nu3(pi/2,0,-pi) q[0];\nu3(pi,-pi,0) q[1];\nu3(pi/2,-pi,-pi) q[2];\ncz q[1],q[2];\ncz q[1],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\ncz q[0],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[2],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\ncz q[0],q[1];\nu3(pi/2,pi/4,-pi) q[1];\nu3(pi/2,0,-3*pi/4) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\ncz q[0],q[1];\nu3(0,0,pi/4) q[0];\nu3(pi/4,pi/2,-pi/2) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,-pi,-pi) q[4];\ncz q[3],q[4];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/4,pi/2,-pi/2) q[3];\ncz q[2],q[3];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[4],q[3];\nu3(pi/4,pi/2,-pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,pi/4,-pi) q[3];\nu3(pi/2,0,-3*pi/4) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(0,0,pi/4) q[2];\nu3(pi/4,pi/2,-pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,-pi,-pi) q[6];\ncz q[5],q[6];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/4,pi/2,-pi/2) q[5];\ncz q[4],q[5];\nu3(pi/4,-pi/2,pi/2) q[5];\ncz q[6],q[5];\nu3(pi/4,pi/2,-pi/2) q[5];\ncz q[4],q[5];\nu3(pi/2,pi/4,-pi) q[5];\nu3(pi/2,0,-3*pi/4) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(0,0,pi/4) q[4];\nu3(pi/4,pi/2,-pi/2) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[7];\ncz q[6],q[7];\ncz q[5],q[6];\nu3(pi/2,-pi/4,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\ncz q[4],q[5];\nu3(pi/4,-pi/2,pi/2) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/4,pi/2,-pi/2) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/4,-pi/2,pi/2) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-3*pi/4) q[6];\ncz q[5],q[6];\nu3(0,0,pi/4) q[5];\nu3(pi/4,pi/2,-pi/2) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\ncz q[3],q[4];\nu3(pi/2,-pi/4,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\ncz q[2],q[3];\nu3(pi/4,-pi/2,pi/2) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/4,pi/2,-pi/2) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-3*pi/4) q[4];\ncz q[3],q[4];\nu3(0,0,pi/4) q[3];\nu3(pi/4,pi/2,-pi/2) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\ncz q[2],q[3];\ncz q[1],q[2];\nu3(pi/2,-pi/4,-pi) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[1],q[2];\ncz q[0],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\nu3(pi/2,0,-pi) q[2];\ncz q[2],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[0];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[1],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-3*pi/4) q[2];\ncz q[1],q[2];\nu3(0,0,pi/4) q[1];\nu3(pi/4,pi/2,-pi/2) q[2];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[1];\ncz q[0],q[1];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\nbarrier q[1],q[0],q[2],q[3],q[4],q[5],q[6],q[7];\nmeasure q[1] -> c[0];\nmeasure q[0] -> c[1];\nmeasure q[2] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[6] -> c[6];\nmeasure q[7] -> c[7];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "seed": 0,
+   "n_logical": 8,
+   "metrics": {
+    "n_2q": 71,
+    "n_1q": 265,
+    "n_1q_runs": 123,
+    "n_total": 336,
+    "depth": 216,
+    "depth_2q": 63,
+    "seconds": 0.2415404999628663
+   },
+   "native": {
+    "n_cz": 71,
+    "n_su2": 120,
+    "n_rz_virtual": 3,
+    "depth": 125,
+    "depth_pulse": 123,
+    "depth_cz": 63,
+    "physical_qubits_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999716,
+   "initial_layout": [
+    8,
+    7,
+    9,
+    5,
+    6,
+    4,
+    3,
+    2
+   ],
+   "final_layout": [
+    8,
+    7,
+    9,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "target": "10000010",
+   "ideal": {
+    "10000010": 1.0
+   },
+   "ideal_tvd_hw_vs_logical": 1.2212453270876722e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[8];\nu3(pi/2,-pi,-pi) q[2];\nu3(pi/2,-pi/2,pi/2) q[3];\nu3(pi/2,pi/2,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,-pi/2,-pi/2) q[7];\nu3(0,0,-pi/2) q[8];\ncz q[7],q[8];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/2,0,pi/2) q[8];\ncz q[7],q[8];\nu3(pi/2,0,-pi) q[8];\nu3(pi/2,-pi/2,pi/2) q[9];\ncz q[9],q[8];\nu3(pi/4,pi/2,pi/2) q[8];\ncz q[7],q[8];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/4,pi/2,pi/2) q[8];\nu3(pi/2,pi/4,-pi/2) q[9];\ncz q[9],q[8];\nu3(pi/2,-pi/4,0) q[8];\ncz q[7],q[8];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/2,0,pi/2) q[8];\ncz q[7],q[8];\nu3(pi,-3*pi/8,-5*pi/8) q[7];\ncz q[6],q[7];\nu3(0,0,-pi/2) q[6];\ncz q[5],q[6];\nu3(pi/2,pi/4,-pi/2) q[5];\nu3(pi/4,-pi/2,pi/2) q[6];\nu3(pi/2,pi/2,-pi) q[7];\ncz q[7],q[6];\nu3(pi/4,pi/2,pi/2) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\nu3(pi/4,-pi/2,-pi/2) q[6];\ncz q[7],q[6];\nu3(3*pi/4,-pi/2,-pi/2) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[6],q[5];\ncz q[4],q[5];\nu3(0,0,-pi/2) q[4];\ncz q[3],q[4];\nu3(pi/2,pi/4,-pi/2) q[3];\nu3(pi/4,-pi/2,pi/2) q[4];\nu3(pi/2,pi/2,-pi) q[5];\ncz q[5],q[4];\nu3(pi/4,pi/2,pi/2) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/4,-pi/2,-pi/2) q[4];\ncz q[5],q[4];\nu3(3*pi/4,0,-pi/2) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,pi/2,-pi) q[3];\ncz q[3],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,pi/2,-pi) q[3];\nu3(pi/2,0,-pi) q[4];\ncz q[5],q[4];\nu3(pi/4,-pi/2,-pi/2) q[4];\ncz q[5],q[4];\nu3(3*pi/4,0,pi/2) q[4];\ncz q[4],q[3];\nu3(pi/2,0,pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[4];\ncz q[4],q[3];\nu3(pi/2,pi/2,-pi) q[3];\nu3(pi/2,-pi,pi/4) q[4];\ncz q[5],q[4];\nu3(pi/4,-pi/2,pi/2) q[4];\ncz q[3],q[4];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,-3*pi/4,-pi) q[4];\nu3(pi/2,-pi/2,pi/2) q[5];\ncz q[5],q[4];\nu3(pi/2,0,pi/2) q[4];\nu3(pi/2,-pi/2,pi/2) q[5];\ncz q[5],q[4];\nu3(pi/2,pi/2,-pi) q[4];\ncz q[4],q[3];\nu3(pi/4,pi/2,-pi/2) q[3];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,3*pi/4) q[5];\ncz q[5],q[4];\nu3(pi/2,pi/2,-pi) q[4];\ncz q[4],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,pi/2) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,pi/2,-pi) q[5];\ncz q[4],q[5];\nu3(pi/2,-pi/2,pi/2) q[5];\nu3(pi/2,0,-pi) q[6];\ncz q[7],q[6];\nu3(pi/4,-pi/2,-pi/2) q[6];\ncz q[7],q[6];\nu3(3*pi/4,0,pi/2) q[6];\ncz q[6],q[5];\nu3(pi/2,0,pi/2) q[5];\nu3(pi/2,-pi/2,pi/2) q[6];\ncz q[6],q[5];\nu3(pi/2,pi/2,-pi) q[5];\nu3(pi/2,-pi,pi/4) q[6];\ncz q[7],q[6];\nu3(pi/4,-pi/2,pi/2) q[6];\ncz q[5],q[6];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,-3*pi/4,-pi) q[6];\nu3(pi/2,-pi/2,pi/2) q[7];\ncz q[7],q[6];\nu3(pi/2,0,pi/2) q[6];\nu3(pi/2,-pi/2,pi/2) q[7];\ncz q[7],q[6];\nu3(pi/2,pi/2,-pi) q[6];\ncz q[6],q[5];\nu3(pi/4,pi/2,-pi/2) q[5];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,3*pi/4) q[7];\ncz q[7],q[6];\nu3(pi/2,pi/2,-pi) q[6];\ncz q[6],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,pi/2) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[6],q[7];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[7],q[6];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\ncz q[6],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,pi/2,-pi) q[8];\nu3(pi/2,0,-pi) q[9];\ncz q[8],q[9];\nu3(pi/4,-pi/2,-pi/2) q[9];\ncz q[8],q[9];\nu3(pi/2,0,-pi) q[8];\ncz q[7],q[8];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[8];\ncz q[8],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[8];\ncz q[7],q[8];\nu3(pi/2,pi/4,-pi) q[9];\ncz q[9],q[8];\nu3(pi/4,-pi/2,-pi/2) q[8];\ncz q[7],q[8];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/4,-pi/2,pi/2) q[8];\ncz q[9],q[8];\nu3(pi/2,-3*pi/4,-pi) q[8];\ncz q[7],q[8];\nu3(pi/2,-pi/2,pi/2) q[7];\nu3(pi/2,0,pi/2) q[8];\ncz q[7],q[8];\nu3(pi/2,0,3*pi/4) q[7];\nu3(pi/2,pi/2,-pi) q[8];\nu3(pi/2,0,-pi) q[9];\ncz q[8],q[9];\nu3(pi/4,pi/2,-pi/2) q[9];\ncz q[8],q[9];\nu3(pi/2,0,-pi) q[8];\ncz q[7],q[8];\nu3(pi/2,0,-pi) q[8];\ncz q[8],q[9];\nu3(pi/2,0,-pi) q[9];\nbarrier q[8],q[7],q[9],q[6],q[5],q[4],q[3],q[2];\nmeasure q[8] -> c[0];\nmeasure q[7] -> c[1];\nmeasure q[9] -> c[2];\nmeasure q[6] -> c[3];\nmeasure q[5] -> c[4];\nmeasure q[4] -> c[5];\nmeasure q[3] -> c[6];\nmeasure q[2] -> c[7];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "seed": 0,
+   "n_logical": 10,
+   "metrics": {
+    "n_2q": 11,
+    "n_1q": 23,
+    "n_1q_runs": 23,
+    "n_total": 34,
+    "depth": 19,
+    "depth_2q": 11,
+    "seconds": 0.11263129161670804
+   },
+   "native": {
+    "n_cz": 11,
+    "n_su2": 23,
+    "n_rz_virtual": 0,
+    "depth": 19,
+    "depth_pulse": 19,
+    "depth_cz": 11,
+    "physical_qubits_used": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999918,
+   "initial_layout": [
+    6,
+    10,
+    5,
+    9,
+    4,
+    2,
+    7,
+    12,
+    1,
+    11
+   ],
+   "final_layout": [
+    6,
+    4,
+    5,
+    9,
+    11,
+    2,
+    7,
+    12,
+    1,
+    10
+   ],
+   "target": "1111111111",
+   "ideal": {
+    "1111111111": 0.9999999999999969
+   },
+   "ideal_tvd_hw_vs_logical": 1.4432899320127035e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[10];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[6];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[9];\nu3(pi,-pi,0) q[11];\ncz q[6],q[11];\nu3(pi/2,0,-pi) q[6];\ncz q[7],q[11];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[11];\ncz q[11],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi) q[4];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[10];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[4];\nu3(pi/2,0,-pi) q[10];\ncz q[5],q[10];\ncz q[2],q[10];\ncz q[1],q[10];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[12];\nbarrier q[6],q[4],q[5],q[9],q[11],q[2],q[7],q[12],q[1],q[10];\nmeasure q[6] -> c[0];\nmeasure q[4] -> c[1];\nmeasure q[5] -> c[2];\nmeasure q[9] -> c[3];\nmeasure q[11] -> c[4];\nmeasure q[2] -> c[5];\nmeasure q[7] -> c[6];\nmeasure q[12] -> c[7];\nmeasure q[1] -> c[8];\nmeasure q[10] -> c[9];",
+   "source": "recompiled with the final compiler",
+   "same_as_v0.6.0": false,
+   "v0.6.0_native": {
+    "n_cz": 13,
+    "n_su2": 27,
+    "n_rz_virtual": 0,
+    "depth": 21,
+    "depth_pulse": 21,
+    "depth_cz": 13,
+    "physical_qubits_used": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "seed": 0,
+   "n_logical": 10,
+   "metrics": {
+    "n_2q": 18,
+    "n_1q": 37,
+    "n_1q_runs": 37,
+    "n_total": 55,
+    "depth": 30,
+    "depth_2q": 18,
+    "seconds": 0.009741749847307801
+   },
+   "native": {
+    "n_cz": 18,
+    "n_su2": 37,
+    "n_rz_virtual": 0,
+    "depth": 30,
+    "depth_pulse": 30,
+    "depth_cz": 18,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12,
+     16
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999905,
+   "initial_layout": [
+    5,
+    7,
+    8,
+    10,
+    1,
+    3,
+    9,
+    0,
+    16,
+    12
+   ],
+   "final_layout": [
+    5,
+    7,
+    8,
+    10,
+    1,
+    3,
+    4,
+    9,
+    16,
+    0
+   ],
+   "target": "1111111111",
+   "ideal": {
+    "1111111111": 0.9999999999999969
+   },
+   "ideal_tvd_hw_vs_logical": 1.3322676295501878e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[10];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[8];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,0,-pi) q[10];\nu3(pi,-pi,0) q[12];\ncz q[5],q[12];\nu3(pi/2,0,-pi) q[5];\ncz q[7],q[12];\nu3(pi/2,0,-pi) q[7];\ncz q[8],q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[8];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[4];\ncz q[10],q[4];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[4],q[9];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[1],q[9];\nu3(pi/2,0,-pi) q[1];\ncz q[3],q[9];\nu3(pi/2,0,-pi) q[3];\ncz q[4],q[9];\ncz q[0],q[9];\nu3(pi/2,0,-pi) q[0];\ncz q[0],q[9];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[9];\ncz q[0],q[9];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,0,-pi) q[10];\nu3(pi/2,0,-pi) q[12];\nu3(pi/2,0,-pi) q[16];\ncz q[16],q[0];\nu3(pi/2,0,-pi) q[16];\nbarrier q[5],q[7],q[8],q[10],q[1],q[3],q[4],q[9],q[16],q[0];\nmeasure q[5] -> c[0];\nmeasure q[7] -> c[1];\nmeasure q[8] -> c[2];\nmeasure q[10] -> c[3];\nmeasure q[1] -> c[4];\nmeasure q[3] -> c[5];\nmeasure q[4] -> c[6];\nmeasure q[9] -> c[7];\nmeasure q[16] -> c[8];\nmeasure q[0] -> c[9];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "seed": 0,
+   "n_logical": 10,
+   "metrics": {
+    "n_2q": 24,
+    "n_1q": 61,
+    "n_1q_runs": 44,
+    "n_total": 85,
+    "depth": 34,
+    "depth_2q": 18,
+    "seconds": 0.67577258287929
+   },
+   "native": {
+    "n_cz": 24,
+    "n_su2": 40,
+    "n_rz_virtual": 4,
+    "depth": 31,
+    "depth_pulse": 29,
+    "depth_cz": 18,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     9,
+     10,
+     11,
+     12,
+     13,
+     16
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999889,
+   "initial_layout": [
+    1,
+    0,
+    16,
+    3,
+    11,
+    10,
+    13,
+    12,
+    4,
+    9
+   ],
+   "final_layout": [
+    13,
+    16,
+    0,
+    3,
+    10,
+    9,
+    1,
+    12,
+    11,
+    4
+   ],
+   "target": "1111111111",
+   "ideal": {
+    "1111111111": 0.9999999999999969
+   },
+   "ideal_tvd_hw_vs_logical": 1.1102230246251565e-15,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[10];\nu3(pi/2,pi/2,-pi) q[0];\nu3(pi/2,pi/2,-pi) q[1];\nu3(pi/2,pi/2,-pi) q[3];\nu3(pi/2,-pi/2,pi/2) q[4];\nu3(pi,-pi/2,pi/2) q[9];\ncz q[1],q[9];\ncz q[0],q[9];\nu3(0,0,-pi/2) q[0];\nu3(0,0,-pi/2) q[1];\nu3(pi/2,pi/2,-pi) q[10];\nu3(pi/2,pi/2,-pi) q[11];\ncz q[11],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[11];\ncz q[11],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,pi/2,-pi) q[12];\nu3(pi/2,pi/2,-pi) q[13];\ncz q[13],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[13];\ncz q[1],q[13];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[13];\ncz q[13],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,pi/2,-pi) q[16];\ncz q[16],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[16];\ncz q[0],q[16];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[16];\ncz q[16],q[0];\nu3(pi/2,0,-pi) q[0];\ncz q[0],q[9];\nu3(pi/2,0,pi/2) q[0];\ncz q[3],q[9];\nu3(pi/2,0,pi/2) q[3];\ncz q[4],q[9];\nu3(0,0,-pi/2) q[4];\ncz q[10],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[10];\ncz q[4],q[10];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[9];\ncz q[1],q[9];\nu3(pi/2,0,pi/2) q[1];\nu3(0,0,-pi/2) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[4],q[9];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[4];\ncz q[12],q[4];\ncz q[11],q[4];\nu3(pi/2,0,pi/2) q[11];\nu3(pi/2,0,pi/2) q[12];\nbarrier q[13],q[16],q[0],q[3],q[10],q[9],q[1],q[12],q[11],q[4];\nmeasure q[13] -> c[0];\nmeasure q[16] -> c[1];\nmeasure q[0] -> c[2];\nmeasure q[3] -> c[3];\nmeasure q[10] -> c[4];\nmeasure q[9] -> c[5];\nmeasure q[1] -> c[6];\nmeasure q[12] -> c[7];\nmeasure q[11] -> c[8];\nmeasure q[4] -> c[9];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "seed": 0,
+   "n_logical": 6,
+   "metrics": {
+    "n_2q": 32,
+    "n_1q": 97,
+    "n_1q_runs": 55,
+    "n_total": 129,
+    "depth": 73,
+    "depth_2q": 28,
+    "seconds": 0.7985315839760005
+   },
+   "native": {
+    "n_cz": 32,
+    "n_su2": 51,
+    "n_rz_virtual": 4,
+    "depth": 52,
+    "depth_pulse": 51,
+    "depth_cz": 28,
+    "physical_qubits_used": [
+     4,
+     7,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999858,
+   "initial_layout": [
+    4,
+    11,
+    9,
+    10,
+    7,
+    12
+   ],
+   "final_layout": [
+    4,
+    12,
+    11,
+    9,
+    10,
+    7
+   ],
+   "target": "101101",
+   "ideal": {
+    "101101": 0.9999999999999982
+   },
+   "ideal_tvd_hw_vs_logical": 5.551115123125783e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[6];\nu3(pi,2.380738182798515,0.7608544707912781) q[4];\nu3(0,0,-pi) q[7];\nu3(pi/2,7*pi/8,-pi) q[9];\nu3(pi/2,-13*pi/16,-pi) q[10];\nu3(pi/4,-pi/2,pi/2) q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi) q[4];\ncz q[9],q[4];\nu3(pi/8,-pi/2,pi/2) q[4];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[10],q[4];\nu3(pi/16,-pi/2,pi/2) q[4];\nu3(pi/2,pi/4,-pi) q[11];\ncz q[11],q[4];\ncz q[10],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[10];\nu3(pi/2,0,-pi) q[11];\ncz q[7],q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[9];\ncz q[4],q[10];\nu3(0,0,-15*pi/32) q[4];\nu3(pi/2,pi/2,-pi) q[7];\nu3(pi/4,-pi/2,pi/2) q[9];\ncz q[4],q[9];\nu3(0,0,-7*pi/16) q[9];\nu3(pi/2,pi/8,-pi) q[10];\nu3(pi/2,0,-pi/2) q[11];\ncz q[11],q[7];\nu3(15*pi/32,pi/2,-pi/2) q[7];\nu3(21*pi/32,-pi/2,pi/2) q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi) q[4];\nu3(pi/16,pi/2,-pi/2) q[11];\nu3(pi/2,59*pi/64,-pi) q[12];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[11];\nu3(pi/2,0,-31*pi/32) q[4];\ncz q[10],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[10];\nu3(pi/2,0,0) q[11];\ncz q[11],q[7];\nu3(pi/64,-pi/2,pi/2) q[7];\nu3(pi/2,0,-pi) q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[11];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[10];\nu3(pi/2,0,-pi) q[4];\ncz q[9],q[4];\nu3(pi/4,-pi/2,pi/2) q[4];\nu3(pi/2,0,-pi) q[10];\ncz q[11],q[4];\nu3(pi/8,-pi/2,pi/2) q[4];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,pi/8,-pi) q[11];\ncz q[12],q[7];\nu3(pi/2,-pi/2,-pi) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi/2) q[4];\ncz q[11],q[4];\nu3(pi/4,pi/2,-pi/2) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[4];\nu3(pi/8,-pi/2,pi/2) q[4];\ncz q[11],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[9];\nu3(0,0,pi/2) q[4];\nu3(pi/16,-pi/2,pi/2) q[9];\ncz q[4],q[9];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,pi/4,-pi) q[12];\ncz q[4],q[12];\nu3(pi/4,pi/2,-pi/2) q[4];\ncz q[4],q[12];\nbarrier q[4],q[12],q[11],q[9],q[10],q[7];\nmeasure q[4] -> c[0];\nmeasure q[12] -> c[1];\nmeasure q[11] -> c[2];\nmeasure q[9] -> c[3];\nmeasure q[10] -> c[4];\nmeasure q[7] -> c[5];",
+   "source": "recompiled with the final compiler",
+   "same_as_v0.6.0": false,
+   "v0.6.0_native": {
+    "n_cz": 35,
+    "n_su2": 45,
+    "n_rz_virtual": 4,
+    "depth": 49,
+    "depth_pulse": 46,
+    "depth_cz": 32,
+    "physical_qubits_used": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     11
+    ]
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "seed": 0,
+   "n_logical": 6,
+   "metrics": {
+    "n_2q": 45,
+    "n_1q": 138,
+    "n_1q_runs": 67,
+    "n_total": 183,
+    "depth": 103,
+    "depth_2q": 40,
+    "seconds": 0.010362542001530528
+   },
+   "native": {
+    "n_cz": 45,
+    "n_su2": 63,
+    "n_rz_virtual": 4,
+    "depth": 70,
+    "depth_pulse": 66,
+    "depth_cz": 40,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     9,
+     16
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999809,
+   "initial_layout": [
+    9,
+    0,
+    4,
+    1,
+    3,
+    16
+   ],
+   "final_layout": [
+    0,
+    9,
+    3,
+    1,
+    4,
+    16
+   ],
+   "target": "101101",
+   "ideal": {
+    "101101": 0.9999999999999982
+   },
+   "ideal_tvd_hw_vs_logical": 6.661338147750939e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[6];\nu3(pi/2,-pi/2,pi/2) q[0];\nu3(3*pi/8,pi/2,-pi/2) q[1];\nu3(13*pi/16,-pi/2,pi/2) q[3];\nu3(3*pi/4,pi/2,-pi/2) q[4];\nu3(pi,-31*pi/32,pi/2) q[9];\ncz q[9],q[0];\nu3(pi/4,-pi/2,pi/2) q[0];\ncz q[9],q[0];\nu3(pi/4,pi/2,-pi/2) q[0];\ncz q[9],q[4];\nu3(pi/8,-pi/2,pi/2) q[4];\ncz q[9],q[4];\nu3(pi/8,pi/2,-pi/2) q[4];\ncz q[9],q[1];\nu3(pi/16,-pi/2,pi/2) q[1];\ncz q[9],q[1];\nu3(pi/16,pi/2,-pi/2) q[1];\ncz q[9],q[3];\nu3(pi/32,-pi/2,pi/2) q[3];\ncz q[9],q[3];\nu3(pi/32,pi/2,-pi/2) q[3];\nu3(pi/2,0,-pi) q[9];\ncz q[0],q[9];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[9];\ncz q[0],q[9];\nu3(0,0,-pi/64) q[0];\nu3(pi/2,-15*pi/32,-pi) q[9];\ncz q[9],q[4];\nu3(pi/4,-pi/2,pi/2) q[4];\ncz q[9],q[4];\nu3(pi/2,-pi/4,-pi) q[4];\ncz q[9],q[1];\nu3(pi/8,-pi/2,pi/2) q[1];\ncz q[9],q[1];\nu3(pi/8,pi/2,-pi/2) q[1];\ncz q[9],q[3];\nu3(pi/16,-pi/2,pi/2) q[3];\ncz q[9],q[3];\nu3(pi/16,pi/2,-pi/2) q[3];\nu3(19*pi/32,pi/2,-pi/2) q[16];\ncz q[0],q[16];\nu3(pi/64,-pi/2,pi/2) q[16];\ncz q[0],q[16];\nu3(pi/64,pi/2,-pi/2) q[16];\ncz q[0],q[16];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[16];\ncz q[16],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[16];\ncz q[0],q[16];\nu3(pi/2,0,-pi) q[0];\ncz q[9],q[0];\nu3(pi/32,-pi/2,pi/2) q[0];\ncz q[9],q[0];\nu3(pi/32,pi/2,-pi/2) q[0];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[4],q[9];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(0,0,-7*pi/16) q[9];\ncz q[9],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[9],q[1];\nu3(pi/2,-pi/4,-pi) q[1];\ncz q[9],q[3];\nu3(pi/8,-pi/2,pi/2) q[3];\ncz q[9],q[3];\nu3(pi/8,pi/2,-pi/2) q[3];\ncz q[9],q[0];\nu3(pi/16,-pi/2,pi/2) q[0];\ncz q[9],q[0];\nu3(pi/16,pi/2,-pi/2) q[0];\ncz q[9],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[9];\ncz q[1],q[9];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(0,0,-3*pi/8) q[9];\ncz q[9],q[3];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[9],q[3];\nu3(pi/2,-pi/4,-pi) q[3];\ncz q[9],q[0];\nu3(pi/8,-pi/2,pi/2) q[0];\ncz q[9],q[0];\nu3(pi/8,pi/2,-pi/2) q[0];\ncz q[9],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[9];\ncz q[3],q[9];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(0,0,-pi/4) q[9];\ncz q[9],q[0];\nu3(pi/4,-pi/2,pi/2) q[0];\ncz q[9],q[0];\nu3(pi/4,pi/2,-pi/2) q[0];\nu3(pi/2,0,-pi) q[16];\nbarrier q[0],q[9],q[3],q[1],q[4],q[16];\nmeasure q[0] -> c[0];\nmeasure q[9] -> c[1];\nmeasure q[3] -> c[2];\nmeasure q[1] -> c[3];\nmeasure q[4] -> c[4];\nmeasure q[16] -> c[5];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "seed": 0,
+   "n_logical": 6,
+   "metrics": {
+    "n_2q": 51,
+    "n_1q": 147,
+    "n_1q_runs": 72,
+    "n_total": 198,
+    "depth": 133,
+    "depth_2q": 47,
+    "seconds": 0.406411541858688
+   },
+   "native": {
+    "n_cz": 51,
+    "n_su2": 72,
+    "n_rz_virtual": 0,
+    "depth": 88,
+    "depth_pulse": 88,
+    "depth_cz": 47,
+    "physical_qubits_used": [
+     4,
+     5,
+     8,
+     10,
+     12,
+     14
+    ]
+   },
+   "equiv_fidelity": 0.999999999999978,
+   "initial_layout": [
+    12,
+    14,
+    10,
+    5,
+    4,
+    8
+   ],
+   "final_layout": [
+    12,
+    5,
+    4,
+    10,
+    8,
+    14
+   ],
+   "target": "101101",
+   "ideal": {
+    "101101": 0.9999999999999982
+   },
+   "ideal_tvd_hw_vs_logical": 4.440892098500626e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[6];\nu3(13*pi/16,-pi/2,pi/2) q[4];\nu3(3*pi/8,pi/2,-pi/2) q[5];\nu3(pi/2,-19*pi/32,-pi) q[8];\nu3(3*pi/4,pi/2,-pi/2) q[10];\nu3(pi,-2.3316507975861747,2.3316507975861747) q[12];\ncz q[12],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[12];\ncz q[5],q[12];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[12];\nu3(pi/2,-pi/2,pi/2) q[14];\ncz q[5],q[14];\nu3(pi/4,-pi/2,pi/2) q[14];\ncz q[5],q[14];\ncz q[5],q[10];\nu3(pi/8,-pi/2,pi/2) q[10];\ncz q[5],q[10];\ncz q[5],q[12];\nu3(pi/8,pi/2,-pi/2) q[10];\nu3(pi/16,-pi/2,pi/2) q[12];\ncz q[5],q[12];\ncz q[5],q[10];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[5],q[10];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[4];\nu3(pi/32,-pi/2,pi/2) q[4];\ncz q[10],q[4];\nu3(pi/2,-pi/32,-pi) q[4];\nu3(pi/16,pi/2,-pi/2) q[12];\nu3(pi/4,pi/32,-pi/2) q[14];\ncz q[14],q[5];\nu3(pi/4,-pi/2,pi/2) q[5];\ncz q[14],q[5];\nu3(pi/4,pi/16,-pi/2) q[5];\nu3(pi/2,0,-pi) q[14];\ncz q[8],q[14];\nu3(pi/2,0,-pi) q[8];\nu3(pi/2,0,-pi) q[14];\ncz q[14],q[8];\nu3(pi/2,0,-pi) q[8];\nu3(pi/2,0,-pi) q[14];\ncz q[8],q[14];\ncz q[8],q[12];\nu3(pi/8,-pi/2,pi/2) q[12];\ncz q[8],q[12];\nu3(pi/8,pi/2,-pi/2) q[12];\ncz q[5],q[12];\nu3(pi/4,-pi/2,pi/2) q[12];\ncz q[5],q[12];\nu3(0.8588857587291998,-0.36548975596819355,2.100699116543824) q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[4],q[12];\ncz q[8],q[12];\nu3(pi/16,-pi/2,pi/2) q[12];\ncz q[8],q[12];\nu3(pi/16,pi/2,-pi/2) q[12];\ncz q[5],q[12];\nu3(pi/8,-pi/2,pi/2) q[12];\ncz q[5],q[12];\nu3(pi/2,0,-pi) q[5];\ncz q[10],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[5],q[10];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[5];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[14];\nu3(pi/8,pi/2,-pi/2) q[12];\ncz q[4],q[12];\nu3(pi/4,-pi/2,pi/2) q[12];\ncz q[4],q[12];\nu3(pi/3,-0.6154797086703878,2.5261129449194053) q[12];\nu3(pi/64,-pi/2,pi/2) q[14];\ncz q[5],q[14];\nu3(pi/2,0,-pi) q[5];\nu3(pi/64,pi/2,-pi/2) q[14];\ncz q[8],q[14];\nu3(pi/32,-pi/2,pi/2) q[14];\ncz q[8],q[14];\nu3(pi/2,-pi/32,-pi) q[14];\ncz q[14],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[14];\ncz q[5],q[14];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[14];\ncz q[14],q[5];\ncz q[10],q[5];\nu3(pi/16,-pi/2,pi/2) q[5];\ncz q[10],q[5];\nu3(pi/2,-pi/16,-pi) q[5];\ncz q[5],q[12];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[12];\ncz q[5],q[12];\ncz q[4],q[12];\nu3(pi/8,-pi/2,pi/2) q[12];\ncz q[4],q[12];\nu3(pi/8,pi/2,-pi/2) q[12];\ncz q[5],q[12];\nu3(pi/4,-pi/2,pi/2) q[12];\ncz q[5],q[12];\nu3(pi/4,pi/2,-pi/2) q[12];\nbarrier q[12],q[5],q[4],q[10],q[8],q[14];\nmeasure q[12] -> c[0];\nmeasure q[5] -> c[1];\nmeasure q[4] -> c[2];\nmeasure q[10] -> c[3];\nmeasure q[8] -> c[4];\nmeasure q[14] -> c[5];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "seed": 0,
+   "n_logical": 8,
+   "metrics": {
+    "n_2q": 43,
+    "n_1q": 188,
+    "n_1q_runs": 87,
+    "n_total": 231,
+    "depth": 130,
+    "depth_2q": 39,
+    "seconds": 2.535025999881327
+   },
+   "native": {
+    "n_cz": 43,
+    "n_su2": 85,
+    "n_rz_virtual": 2,
+    "depth": 79,
+    "depth_pulse": 78,
+    "depth_cz": 39,
+    "physical_qubits_used": [
+     2,
+     4,
+     5,
+     9,
+     10,
+     11,
+     12,
+     14
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999822,
+   "initial_layout": [
+    9,
+    4,
+    11,
+    5,
+    12,
+    10,
+    2,
+    14
+   ],
+   "final_layout": [
+    4,
+    9,
+    11,
+    10,
+    12,
+    5,
+    2,
+    14
+   ],
+   "target": "10000010",
+   "ideal": {
+    "10000010": 1.0
+   },
+   "ideal_tvd_hw_vs_logical": 3.3306690738754696e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[8];\nu3(pi/2,0,-pi) q[2];\nu3(pi,3*pi/4,pi/4) q[4];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi/2) q[9];\ncz q[4],q[9];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,0) q[9];\ncz q[10],q[2];\nu3(pi/2,pi/2,0) q[2];\nu3(pi/2,pi/2,pi/2) q[11];\ncz q[4],q[11];\nu3(pi/4,pi/2,-pi) q[4];\ncz q[4],q[9];\nu3(pi/4,pi/2,-pi/2) q[4];\nu3(pi,-pi,0) q[9];\nu3(pi/2,-pi/4,-pi) q[11];\ncz q[4],q[11];\nu3(3*pi/4,pi/2,-pi/2) q[4];\nu3(pi/2,-pi,-pi) q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi/2) q[4];\ncz q[4],q[9];\nu3(pi/2,0,pi/2) q[4];\nu3(pi/2,-pi/2,-pi) q[9];\nu3(pi/2,-pi,-pi) q[11];\ncz q[4],q[11];\nu3(pi/4,-pi/2,-pi) q[4];\nu3(pi/2,0,-pi) q[11];\ncz q[12],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[5];\nu3(3.0089122904369807,pi/2,1.1321627920643085) q[5];\nu3(pi/2,-pi/2,0) q[12];\ncz q[4],q[12];\nu3(pi/2,-pi/2,-pi/2) q[4];\nu3(pi/4,pi/2,-pi/2) q[12];\ncz q[5],q[12];\nu3(pi/2,0,-pi) q[5];\nu3(0.78098422744485,-pi/2,pi/2) q[12];\ncz q[5],q[12];\nu3(pi,3*pi/4,pi/4) q[5];\nu3(0.09368112652741396,pi/2,0) q[12];\ncz q[4],q[12];\nu3(pi/2,-pi,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[5],q[12];\nu3(pi/2,0,-pi) q[5];\ncz q[10],q[5];\nu3(0,0,3*pi/4) q[5];\nu3(pi/4,-pi/2,pi/2) q[10];\nu3(0.7898120993500458,pi/2,3.0479115270623787) q[12];\ncz q[5],q[12];\nu3(pi/2,0,-pi) q[5];\ncz q[5],q[10];\nu3(pi/2,-pi,-pi) q[5];\nu3(pi/4,pi/2,-pi/2) q[10];\ncz q[2],q[10];\nu3(pi/2,0,0) q[10];\ncz q[10],q[5];\nu3(pi/2,-pi/4,-pi) q[5];\nu3(pi/2,0,3*pi/4) q[10];\ncz q[10],q[5];\nu3(pi/2,0,-pi) q[5];\nu3(pi/2,-pi,0) q[10];\nu3(pi/2,0,-3.0089122904369816) q[12];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[14];\ncz q[14],q[5];\nu3(pi/4,pi/2,-pi/2) q[5];\ncz q[10],q[5];\nu3(pi/4,-pi/2,pi/2) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[2],q[10];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[5];\nu3(pi/4,-pi/2,pi/2) q[5];\nu3(pi/2,0,pi/2) q[10];\ncz q[2],q[10];\nu3(pi/2,0,-pi) q[2];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[5];\nu3(pi/4,pi/2,-pi/2) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[5],q[10];\nu3(0,0,pi/2) q[5];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[2];\nu3(pi/2,0,-pi) q[2];\nu3(pi/4,pi/2,0) q[10];\ncz q[4],q[10];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[12];\nu3(pi/2,0,0) q[4];\nu3(pi/2,-pi/2,-pi/2) q[10];\ncz q[4],q[10];\nu3(pi/4,-pi/2,0) q[4];\nu3(3*pi/4,-pi,-pi/2) q[10];\nu3(pi,-2.136877722827214,-1.004714930762579) q[12];\ncz q[4],q[12];\nu3(3*pi/4,pi/2,-pi/2) q[4];\ncz q[4],q[10];\nu3(pi/2,0,-pi/2) q[4];\nu3(pi/2,-pi/2,-pi) q[10];\nu3(pi/2,0,-pi) q[12];\ncz q[4],q[12];\nu3(3*pi/4,pi/2,-pi) q[4];\ncz q[9],q[4];\nu3(pi/2,0,-pi/2) q[4];\ncz q[4],q[11];\nu3(pi/2,0,0) q[4];\nu3(pi/2,pi/2,-pi) q[9];\ncz q[9],q[4];\nu3(pi/2,-3*pi/4,0) q[4];\nu3(3*pi/4,pi/2,-pi/2) q[9];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/4,0,-pi/2) q[9];\nu3(pi,3*pi/4,pi/4) q[11];\ncz q[4],q[11];\nu3(3*pi/4,-pi/2,pi/2) q[4];\ncz q[9],q[4];\nu3(pi/2,0,pi/2) q[4];\nu3(pi/2,pi/2,-pi) q[9];\nu3(pi/2,-pi,-pi) q[11];\ncz q[4],q[11];\nu3(pi,3*pi/4,pi/4) q[4];\nu3(pi/2,-pi/2,-pi) q[11];\nu3(pi/2,pi/2,-pi) q[12];\nu3(pi/2,0,-pi) q[14];\nbarrier q[4],q[9],q[11],q[10],q[12],q[5],q[2],q[14];\nmeasure q[4] -> c[0];\nmeasure q[9] -> c[1];\nmeasure q[11] -> c[2];\nmeasure q[10] -> c[3];\nmeasure q[12] -> c[4];\nmeasure q[5] -> c[5];\nmeasure q[2] -> c[6];\nmeasure q[14] -> c[7];",
+   "source": "recompiled with the final compiler",
+   "same_as_v0.6.0": false,
+   "v0.6.0_native": {
+    "n_cz": 58,
+    "n_su2": 95,
+    "n_rz_virtual": 2,
+    "depth": 103,
+    "depth_pulse": 103,
+    "depth_cz": 51,
+    "physical_qubits_used": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     15
+    ]
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "seed": 0,
+   "n_logical": 8,
+   "metrics": {
+    "n_2q": 73,
+    "n_1q": 172,
+    "n_1q_runs": 109,
+    "n_total": 245,
+    "depth": 168,
+    "depth_2q": 66,
+    "seconds": 0.00915420800447464
+   },
+   "native": {
+    "n_cz": 73,
+    "n_su2": 102,
+    "n_rz_virtual": 7,
+    "depth": 121,
+    "depth_pulse": 119,
+    "depth_cz": 66,
+    "physical_qubits_used": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999738,
+   "initial_layout": [
+    13,
+    1,
+    10,
+    9,
+    4,
+    12,
+    7,
+    15
+   ],
+   "final_layout": [
+    1,
+    13,
+    9,
+    4,
+    10,
+    12,
+    11,
+    15
+   ],
+   "target": "10000010",
+   "ideal": {
+    "10000010": 1.0
+   },
+   "ideal_tvd_hw_vs_logical": 9.992007221626409e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[8];\nu3(pi,-pi,0) q[1];\nu3(pi/2,-pi,-pi) q[4];\nu3(pi/2,-pi,-pi) q[7];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,-pi,-pi) q[10];\ncz q[1],q[10];\nu3(pi/2,0,-pi) q[10];\ncz q[12],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[13];\ncz q[1],q[13];\ncz q[10],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\nu3(pi/2,0,-pi) q[13];\ncz q[13],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[10],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\nu3(pi/2,0,-3*pi/4) q[10];\ncz q[13],q[1];\nu3(pi/2,pi/4,-pi) q[1];\ncz q[9],q[1];\nu3(pi/2,0,-pi) q[1];\ncz q[4],q[9];\nu3(pi/4,pi/2,-pi/2) q[9];\ncz q[1],q[9];\nu3(pi/4,-pi/2,pi/2) q[9];\ncz q[4],q[9];\nu3(pi/2,0,-3*pi/4) q[4];\nu3(pi/4,pi/2,-pi/2) q[9];\ncz q[1],q[9];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,pi/4,-pi) q[9];\ncz q[10],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[10];\ncz q[1],q[10];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[1];\nu3(pi/2,0,-pi) q[1];\ncz q[10],q[4];\nu3(pi/4,pi/2,-pi/2) q[4];\nu3(0,0,pi/2) q[10];\ncz q[10],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[9];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[4],q[9];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[9];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[7],q[12];\nu3(pi/4,pi/2,-pi/2) q[12];\ncz q[4],q[12];\nu3(pi/4,-pi/2,pi/2) q[12];\ncz q[7],q[12];\nu3(0,0,pi/4) q[7];\nu3(pi/4,pi/2,-pi/2) q[12];\ncz q[4],q[12];\nu3(pi/4,-pi/2,pi/2) q[12];\ncz q[12],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[7],q[12];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[7];\ncz q[4],q[12];\nu3(0,0,pi/2) q[4];\nu3(pi/2,0,-pi) q[7];\nu3(pi/4,pi/2,-pi/2) q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[12];\ncz q[13],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\nu3(0,0,pi/4) q[13];\ncz q[13],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[15];\ncz q[7],q[15];\ncz q[12],q[7];\nu3(pi/2,-pi/4,-pi) q[7];\ncz q[12],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[7],q[12];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[7];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[7];\nu3(pi/4,-pi/2,pi/2) q[12];\ncz q[7],q[12];\nu3(0,0,pi/4) q[7];\ncz q[11],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[11];\ncz q[7],q[11];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[11];\ncz q[11],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/4,pi/2,-pi/2) q[12];\ncz q[4],q[12];\ncz q[4],q[11];\nu3(pi/4,pi/2,-pi/2) q[11];\ncz q[4],q[11];\nu3(pi/2,0,-pi) q[4];\nu3(pi/4,-pi/2,pi/2) q[12];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\ncz q[4],q[11];\ncz q[9],q[4];\nu3(pi/4,pi/2,-pi/2) q[4];\ncz q[10],q[4];\nu3(pi/4,-pi/2,pi/2) q[4];\ncz q[9],q[4];\nu3(pi/4,pi/2,-pi/2) q[4];\nu3(0,0,pi/4) q[9];\ncz q[1],q[9];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[9];\ncz q[1],q[9];\nu3(pi/2,0,-pi) q[9];\ncz q[10],q[4];\nu3(pi/4,-pi/2,pi/2) q[4];\ncz q[10],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\ncz q[10],q[1];\nu3(pi/2,0,-pi) q[10];\ncz q[4],q[10];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[10];\ncz q[1],q[10];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[10];\ncz q[10],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[10];\ncz q[1],q[10];\ncz q[9],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\nu3(pi/2,0,-pi) q[10];\nu3(pi/2,0,-pi) q[11];\ncz q[13],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\ncz q[9],q[1];\nu3(pi/4,pi/2,-pi/2) q[1];\nu3(pi/2,0,-3*pi/4) q[9];\ncz q[13],q[1];\nu3(pi/4,-pi/2,pi/2) q[1];\nu3(pi/2,0,-pi) q[13];\ncz q[1],q[13];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[13];\ncz q[13],q[1];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[13];\ncz q[1],q[13];\ncz q[1],q[9];\nu3(0,0,pi/4) q[1];\nu3(pi/4,pi/2,-pi/2) q[9];\ncz q[1],q[9];\nu3(pi/2,0,-pi) q[1];\nu3(pi/2,0,-pi) q[13];\ncz q[13],q[1];\nu3(pi/2,0,-pi) q[1];\ncz q[1],q[9];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,0,-pi) q[15];\nbarrier q[1],q[13],q[9],q[4],q[10],q[12],q[11],q[15];\nmeasure q[1] -> c[0];\nmeasure q[13] -> c[1];\nmeasure q[9] -> c[2];\nmeasure q[4] -> c[3];\nmeasure q[10] -> c[4];\nmeasure q[12] -> c[5];\nmeasure q[11] -> c[6];\nmeasure q[15] -> c[7];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "seed": 0,
+   "n_logical": 8,
+   "metrics": {
+    "n_2q": 72,
+    "n_1q": 242,
+    "n_1q_runs": 115,
+    "n_total": 314,
+    "depth": 184,
+    "depth_2q": 59,
+    "seconds": 0.4988741248380393
+   },
+   "native": {
+    "n_cz": 72,
+    "n_su2": 113,
+    "n_rz_virtual": 2,
+    "depth": 114,
+    "depth_pulse": 113,
+    "depth_cz": 59,
+    "physical_qubits_used": [
+     0,
+     3,
+     4,
+     7,
+     9,
+     11,
+     12,
+     16
+    ]
+   },
+   "equiv_fidelity": 0.9999999999999725,
+   "initial_layout": [
+    16,
+    3,
+    0,
+    11,
+    9,
+    7,
+    4,
+    12
+   ],
+   "final_layout": [
+    0,
+    9,
+    16,
+    11,
+    3,
+    7,
+    4,
+    12
+   ],
+   "target": "10000010",
+   "ideal": {
+    "10000010": 1.0
+   },
+   "ideal_tvd_hw_vs_logical": 3.3306690738754696e-16,
+   "qasm_hw": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q[17];\ncreg c[8];\nu3(pi/2,-pi/2,pi/2) q[0];\nu3(pi,-pi/2,-pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[4];\nu3(pi/2,pi/2,-pi) q[9];\ncz q[0],q[9];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[9];\ncz q[9],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[9];\ncz q[0],q[9];\nu3(pi/2,0,-pi) q[9];\nu3(pi/2,pi/2,-pi/2) q[11];\nu3(pi/2,-pi,-pi) q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\nu3(pi/2,0,-pi) q[16];\ncz q[3],q[16];\nu3(0,0,-pi/2) q[3];\ncz q[9],q[3];\nu3(pi/4,pi/2,pi/2) q[3];\nu3(pi/2,-pi/4,pi/2) q[9];\nu3(pi/2,pi/2,-pi) q[16];\ncz q[16],q[3];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[9],q[3];\nu3(pi/4,pi/2,-pi/2) q[3];\nu3(pi/2,0,-pi) q[9];\ncz q[16],q[3];\nu3(3*pi/4,-pi,-pi/2) q[3];\ncz q[11],q[3];\nu3(pi/2,0,pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[11];\ncz q[11],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[16];\ncz q[0],q[16];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[16];\ncz q[16],q[0];\nu3(pi/2,0,-pi) q[0];\nu3(pi/2,0,-pi) q[16];\ncz q[0],q[16];\ncz q[0],q[9];\nu3(pi/4,pi/2,-pi/2) q[9];\ncz q[0],q[9];\nu3(3*pi/4,0,pi/2) q[9];\nu3(pi/2,0,-pi) q[16];\ncz q[16],q[3];\nu3(pi/4,-pi/2,pi/2) q[3];\ncz q[11],q[3];\nu3(pi/4,-pi/2,pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[11];\nu3(pi/2,-pi/4,pi/2) q[16];\ncz q[16],q[3];\nu3(pi/2,-3*pi/4,-pi) q[3];\ncz q[11],q[3];\nu3(pi/2,0,pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[11];\ncz q[11],q[3];\nu3(pi/2,pi/2,-pi) q[3];\nu3(pi,-3*pi/8,3*pi/8) q[11];\ncz q[7],q[11];\nu3(0,0,-pi/2) q[7];\nu3(pi/2,pi/2,-pi) q[11];\ncz q[12],q[7];\nu3(pi/4,pi/2,pi/2) q[7];\ncz q[11],q[7];\nu3(pi/4,-pi/2,pi/2) q[7];\nu3(pi/2,-pi/4,pi/2) q[12];\ncz q[12],q[7];\nu3(pi/4,pi/2,-pi/2) q[7];\ncz q[11],q[7];\nu3(3*pi/4,0,-pi/2) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[7],q[12];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[7];\nu3(pi/2,0,-pi) q[7];\nu3(pi/2,0,-pi) q[12];\ncz q[7],q[12];\nu3(pi/2,0,-pi) q[7];\ncz q[11],q[7];\nu3(pi/4,pi/2,-pi/2) q[7];\ncz q[11],q[7];\nu3(3*pi/4,0,pi/2) q[7];\nu3(pi/2,pi/2,-pi) q[12];\ncz q[12],q[4];\nu3(pi/2,pi/2,-pi) q[12];\ncz q[7],q[12];\nu3(pi/2,3*pi/4,pi/2) q[7];\nu3(pi/2,0,pi/2) q[12];\ncz q[7],q[12];\nu3(pi/2,0,-pi) q[7];\ncz q[11],q[7];\nu3(pi/4,-pi/2,pi/2) q[7];\nu3(pi/2,pi/2,-pi) q[12];\ncz q[12],q[7];\nu3(pi/4,pi/2,-pi/2) q[7];\ncz q[11],q[7];\nu3(pi/4,pi/2,pi/2) q[7];\ncz q[12],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[4],q[12];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,-pi) q[12];\ncz q[12],q[4];\ncz q[11],q[4];\nu3(pi/4,pi/2,-pi/2) q[4];\ncz q[11],q[4];\nu3(pi/2,0,-pi) q[11];\ncz q[7],q[11];\nu3(pi/2,pi/2,-pi) q[11];\ncz q[11],q[4];\nu3(pi/2,0,-pi) q[4];\nu3(pi/2,0,pi/2) q[11];\nu3(pi/2,0,-pi) q[16];\ncz q[3],q[16];\nu3(pi/4,pi/2,-pi/2) q[16];\ncz q[3],q[16];\nu3(pi/2,0,-pi) q[3];\ncz q[11],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[11];\ncz q[3],q[11];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[11];\ncz q[11],q[3];\nu3(pi/2,-pi/4,0) q[16];\ncz q[16],q[3];\nu3(pi/4,pi/2,-pi/2) q[3];\ncz q[11],q[3];\nu3(pi/4,pi/2,pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[11];\ncz q[16],q[3];\nu3(pi/2,-pi/4,0) q[3];\ncz q[11],q[3];\nu3(pi/2,0,pi/2) q[3];\nu3(pi/2,-pi/2,pi/2) q[11];\ncz q[11],q[3];\nu3(pi/2,pi/2,-pi) q[3];\nu3(pi/2,0,3*pi/4) q[11];\nu3(pi/2,0,-pi) q[16];\ncz q[3],q[16];\nu3(pi/4,pi/2,-pi/2) q[16];\ncz q[3],q[16];\nu3(pi/2,0,-pi) q[3];\ncz q[11],q[3];\nu3(pi/2,0,-pi) q[3];\ncz q[3],q[16];\nu3(pi/2,pi/2,-pi) q[3];\ncz q[9],q[3];\nu3(pi/2,0,pi/2) q[3];\nu3(pi/2,3*pi/4,pi/2) q[9];\ncz q[9],q[3];\nu3(pi/2,pi/2,-pi) q[3];\nu3(pi/2,0,-pi) q[9];\ncz q[0],q[9];\nu3(pi/4,-pi/2,pi/2) q[9];\ncz q[3],q[9];\ncz q[3],q[16];\nu3(pi/2,0,-pi) q[3];\nu3(pi/4,pi/2,-pi/2) q[9];\ncz q[0],q[9];\nu3(pi/4,-pi/2,pi/2) q[9];\nu3(pi/2,0,-pi) q[16];\ncz q[16],q[3];\nu3(pi/2,0,-pi) q[3];\nu3(pi/2,0,-pi) q[16];\ncz q[3],q[16];\ncz q[0],q[16];\nu3(pi/4,pi/2,-pi/2) q[16];\ncz q[0],q[16];\nu3(pi/2,0,-pi) q[0];\ncz q[9],q[0];\nu3(pi/2,0,-pi) q[0];\ncz q[0],q[16];\nu3(pi/2,0,-pi) q[16];\nbarrier q[0],q[9],q[16],q[11],q[3],q[7],q[4],q[12];\nmeasure q[0] -> c[0];\nmeasure q[9] -> c[1];\nmeasure q[16] -> c[2];\nmeasure q[11] -> c[3];\nmeasure q[3] -> c[4];\nmeasure q[7] -> c[5];\nmeasure q[4] -> c[6];\nmeasure q[12] -> c[7];",
+   "source": "v0.6.0/compiled.json (unchanged)"
+  }
+ ]
+}

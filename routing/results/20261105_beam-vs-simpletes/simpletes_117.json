@@ -1,0 +1,1286 @@
+{
+ "combined_score": -65.99999999999272,
+ "validity": 1.0,
+ "eval_time": 330.01350688934326,
+ "total_cases": 117,
+ "ok_cases": 117,
+ "failed_cases": 0,
+ "total_swaps": 9506,
+ "total_depth": 116419,
+ "total_runtime_ms": 242765,
+ "total_original_cnot_added": 28806,
+ "total_added_cnot_by_candidate": 28518,
+ "total_cnot_delta": 288,
+ "total_weight": 39.0,
+ "weighted_total_original_cnot_added": 10511.400000000001,
+ "weighted_total_added_cnot_by_candidate": 10577.399999999994,
+ "weighted_total_cnot_delta": -65.99999999999272,
+ "slot_id": 0,
+ "slot_wait_time": 0.00012803077697753906,
+ "build_time": 31.70694899559021,
+ "router_time": 243.33695197105408,
+ "trial_mode": "full",
+ "layout_trials": 20,
+ "routing_trials": 20,
+ "rust_results": {
+  "topology_summary": [
+   {
+    "topology": "heron_fez",
+    "case_count": 39,
+    "ok_case_count": 39,
+    "failed_case_count": 0,
+    "weighted_total_cnot_delta": -264.0,
+    "total_cnot_delta": -660,
+    "total_time_ms": 121614
+   },
+   {
+    "topology": "q20",
+    "case_count": 39,
+    "ok_case_count": 39,
+    "failed_case_count": 0,
+    "weighted_total_cnot_delta": 181.2,
+    "total_cnot_delta": 906,
+    "total_time_ms": 41788
+   },
+   {
+    "topology": "willow",
+    "case_count": 39,
+    "ok_case_count": 39,
+    "failed_case_count": 0,
+    "weighted_total_cnot_delta": 16.8,
+    "total_cnot_delta": 42,
+    "total_time_ms": 79363
+   }
+  ],
+  "top_wins": [
+   {
+    "id": "mqt_qwalk_8_heron_fez",
+    "topology": "heron_fez",
+    "ok": true,
+    "weighted_cnot_delta": 104.4,
+    "cnot_delta": 261,
+    "time_ms": 24606,
+    "error": null
+   },
+   {
+    "id": "mqt_qwalk_8_willow",
+    "topology": "willow",
+    "ok": true,
+    "weighted_cnot_delta": 90.0,
+    "cnot_delta": 225,
+    "time_ms": 15520,
+    "error": null
+   },
+   {
+    "id": "mqt_qwalk_8_q20",
+    "topology": "q20",
+    "ok": true,
+    "weighted_cnot_delta": 76.2,
+    "cnot_delta": 381,
+    "time_ms": 7904,
+    "error": null
+   }
+  ],
+  "top_losses": [
+   {
+    "id": "qasmbench_dnn_16_heron_fez",
+    "topology": "heron_fez",
+    "ok": true,
+    "weighted_cnot_delta": -50.4,
+    "cnot_delta": -126,
+    "time_ms": 723,
+    "error": null
+   },
+   {
+    "id": "qiskit_tfim_2d_trotter_12_willow",
+    "topology": "willow",
+    "ok": true,
+    "weighted_cnot_delta": -40.8,
+    "cnot_delta": -102,
+    "time_ms": 681,
+    "error": null
+   },
+   {
+    "id": "qiskit_real_amplitudes_full_12_heron_fez",
+    "topology": "heron_fez",
+    "ok": true,
+    "weighted_cnot_delta": -39.6,
+    "cnot_delta": -99,
+    "time_ms": 4381,
+    "error": null
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "custom_simon_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 18,
+   "additional_cnot_added": 24,
+   "depth": 22,
+   "time_ms": 99,
+   "error": null
+  },
+  {
+   "id": "custom_simon_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 24,
+   "additional_cnot_added": 30,
+   "depth": 28,
+   "time_ms": 151,
+   "error": null
+  },
+  {
+   "id": "custom_simon_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 60,
+   "additional_cnot_added": 63,
+   "depth": 35,
+   "time_ms": 307,
+   "error": null
+  },
+  {
+   "id": "mqt_ae_8_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 21,
+   "additional_cnot_added": 30,
+   "depth": 224,
+   "time_ms": 60,
+   "error": null
+  },
+  {
+   "id": "mqt_ae_8_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 42,
+   "additional_cnot_added": 54,
+   "depth": 212,
+   "time_ms": 108,
+   "error": null
+  },
+  {
+   "id": "mqt_ae_8_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 84,
+   "additional_cnot_added": 78,
+   "depth": 217,
+   "time_ms": 174,
+   "error": null
+  },
+  {
+   "id": "mqt_bmw_quark_cardinality_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 194,
+   "time_ms": 103,
+   "error": null
+  },
+  {
+   "id": "mqt_bmw_quark_cardinality_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 194,
+   "time_ms": 312,
+   "error": null
+  },
+  {
+   "id": "mqt_bmw_quark_cardinality_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 194,
+   "time_ms": 560,
+   "error": null
+  },
+  {
+   "id": "mqt_grover_7_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 495,
+   "additional_cnot_added": 300,
+   "depth": 2464,
+   "time_ms": 3420,
+   "error": null
+  },
+  {
+   "id": "mqt_grover_7_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 852,
+   "additional_cnot_added": 789,
+   "depth": 2800,
+   "time_ms": 6767,
+   "error": null
+  },
+  {
+   "id": "mqt_grover_7_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 1380,
+   "additional_cnot_added": 1344,
+   "depth": 2837,
+   "time_ms": 10528,
+   "error": null
+  },
+  {
+   "id": "mqt_hhl_6_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 12,
+   "additional_cnot_added": 15,
+   "depth": 148,
+   "time_ms": 37,
+   "error": null
+  },
+  {
+   "id": "mqt_hhl_6_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 30,
+   "additional_cnot_added": 33,
+   "depth": 149,
+   "time_ms": 67,
+   "error": null
+  },
+  {
+   "id": "mqt_hhl_6_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 42,
+   "additional_cnot_added": 54,
+   "depth": 175,
+   "time_ms": 98,
+   "error": null
+  },
+  {
+   "id": "mqt_modular_adder_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 48,
+   "additional_cnot_added": 51,
+   "depth": 183,
+   "time_ms": 175,
+   "error": null
+  },
+  {
+   "id": "mqt_modular_adder_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 78,
+   "additional_cnot_added": 93,
+   "depth": 196,
+   "time_ms": 300,
+   "error": null
+  },
+  {
+   "id": "mqt_modular_adder_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 144,
+   "additional_cnot_added": 153,
+   "depth": 195,
+   "time_ms": 501,
+   "error": null
+  },
+  {
+   "id": "mqt_multiplier_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 225,
+   "additional_cnot_added": 213,
+   "depth": 856,
+   "time_ms": 1828,
+   "error": null
+  },
+  {
+   "id": "mqt_multiplier_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 381,
+   "additional_cnot_added": 369,
+   "depth": 933,
+   "time_ms": 3470,
+   "error": null
+  },
+  {
+   "id": "mqt_multiplier_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 567,
+   "additional_cnot_added": 609,
+   "depth": 1066,
+   "time_ms": 5336,
+   "error": null
+  },
+  {
+   "id": "mqt_qpeexact_10_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 39,
+   "additional_cnot_added": 42,
+   "depth": 159,
+   "time_ms": 117,
+   "error": null
+  },
+  {
+   "id": "mqt_qpeexact_10_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 72,
+   "additional_cnot_added": 72,
+   "depth": 173,
+   "time_ms": 206,
+   "error": null
+  },
+  {
+   "id": "mqt_qpeexact_10_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 126,
+   "additional_cnot_added": 126,
+   "depth": 191,
+   "time_ms": 331,
+   "error": null
+  },
+  {
+   "id": "mqt_qpeinexact_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 78,
+   "additional_cnot_added": 78,
+   "depth": 241,
+   "time_ms": 248,
+   "error": null
+  },
+  {
+   "id": "mqt_qpeinexact_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 123,
+   "additional_cnot_added": 147,
+   "depth": 227,
+   "time_ms": 450,
+   "error": null
+  },
+  {
+   "id": "mqt_qpeinexact_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 228,
+   "additional_cnot_added": 270,
+   "depth": 200,
+   "time_ms": 891,
+   "error": null
+  },
+  {
+   "id": "mqt_qwalk_8_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 1062,
+   "additional_cnot_added": 681,
+   "depth": 4578,
+   "time_ms": 7904,
+   "error": null
+  },
+  {
+   "id": "mqt_qwalk_8_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 1665,
+   "additional_cnot_added": 1440,
+   "depth": 4806,
+   "time_ms": 15520,
+   "error": null
+  },
+  {
+   "id": "mqt_qwalk_8_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 2796,
+   "additional_cnot_added": 2535,
+   "depth": 4944,
+   "time_ms": 24606,
+   "error": null
+  },
+  {
+   "id": "mqt_wstate_20_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 180,
+   "time_ms": 83,
+   "error": null
+  },
+  {
+   "id": "mqt_wstate_20_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 3,
+   "additional_cnot_added": 0,
+   "depth": 180,
+   "time_ms": 286,
+   "error": null
+  },
+  {
+   "id": "mqt_wstate_20_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 3,
+   "depth": 181,
+   "time_ms": 625,
+   "error": null
+  },
+  {
+   "id": "qasmbench_bigadder_18_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 33,
+   "additional_cnot_added": 18,
+   "depth": 206,
+   "time_ms": 327,
+   "error": null
+  },
+  {
+   "id": "qasmbench_bigadder_18_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 102,
+   "additional_cnot_added": 84,
+   "depth": 271,
+   "time_ms": 869,
+   "error": null
+  },
+  {
+   "id": "qasmbench_bigadder_18_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 138,
+   "additional_cnot_added": 141,
+   "depth": 249,
+   "time_ms": 1686,
+   "error": null
+  },
+  {
+   "id": "qasmbench_dnn_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 556,
+   "time_ms": 142,
+   "error": null
+  },
+  {
+   "id": "qasmbench_dnn_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 33,
+   "depth": 616,
+   "time_ms": 419,
+   "error": null
+  },
+  {
+   "id": "qasmbench_dnn_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 30,
+   "additional_cnot_added": 156,
+   "depth": 1358,
+   "time_ms": 723,
+   "error": null
+  },
+  {
+   "id": "qasmbench_multiplier_15_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 81,
+   "additional_cnot_added": 42,
+   "depth": 328,
+   "time_ms": 896,
+   "error": null
+  },
+  {
+   "id": "qasmbench_multiplier_15_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 219,
+   "additional_cnot_added": 207,
+   "depth": 387,
+   "time_ms": 1944,
+   "error": null
+  },
+  {
+   "id": "qasmbench_multiplier_15_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 291,
+   "additional_cnot_added": 324,
+   "depth": 472,
+   "time_ms": 3201,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qec9xz_17_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 24,
+   "additional_cnot_added": 24,
+   "depth": 28,
+   "time_ms": 96,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qec9xz_17_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 39,
+   "additional_cnot_added": 54,
+   "depth": 49,
+   "time_ms": 261,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qec9xz_17_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 78,
+   "additional_cnot_added": 111,
+   "depth": 54,
+   "time_ms": 400,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qf21_15_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 48,
+   "additional_cnot_added": 48,
+   "depth": 261,
+   "time_ms": 195,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qf21_15_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 96,
+   "additional_cnot_added": 108,
+   "depth": 285,
+   "time_ms": 452,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qf21_15_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 156,
+   "additional_cnot_added": 183,
+   "depth": 289,
+   "time_ms": 796,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qpe_9_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 9,
+   "additional_cnot_added": 9,
+   "depth": 98,
+   "time_ms": 38,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qpe_9_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 27,
+   "additional_cnot_added": 33,
+   "depth": 116,
+   "time_ms": 74,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qpe_9_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 39,
+   "additional_cnot_added": 42,
+   "depth": 114,
+   "time_ms": 102,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qram_20_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 90,
+   "additional_cnot_added": 93,
+   "depth": 227,
+   "time_ms": 389,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qram_20_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 129,
+   "additional_cnot_added": 156,
+   "depth": 265,
+   "time_ms": 976,
+   "error": null
+  },
+  {
+   "id": "qasmbench_qram_20_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 192,
+   "additional_cnot_added": 225,
+   "depth": 301,
+   "time_ms": 1874,
+   "error": null
+  },
+  {
+   "id": "qasmbench_sat_11_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 72,
+   "additional_cnot_added": 63,
+   "depth": 532,
+   "time_ms": 687,
+   "error": null
+  },
+  {
+   "id": "qasmbench_sat_11_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 216,
+   "additional_cnot_added": 183,
+   "depth": 569,
+   "time_ms": 1359,
+   "error": null
+  },
+  {
+   "id": "qasmbench_sat_11_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 285,
+   "additional_cnot_added": 336,
+   "depth": 740,
+   "time_ms": 2100,
+   "error": null
+  },
+  {
+   "id": "qiskit_draper_adder_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 54,
+   "additional_cnot_added": 48,
+   "depth": 181,
+   "time_ms": 131,
+   "error": null
+  },
+  {
+   "id": "qiskit_draper_adder_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 81,
+   "additional_cnot_added": 81,
+   "depth": 169,
+   "time_ms": 227,
+   "error": null
+  },
+  {
+   "id": "qiskit_draper_adder_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 132,
+   "additional_cnot_added": 141,
+   "depth": 196,
+   "time_ms": 485,
+   "error": null
+  },
+  {
+   "id": "qiskit_efficient_su2_circular_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 72,
+   "time_ms": 158,
+   "error": null
+  },
+  {
+   "id": "qiskit_efficient_su2_circular_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 36,
+   "depth": 88,
+   "time_ms": 412,
+   "error": null
+  },
+  {
+   "id": "qiskit_efficient_su2_circular_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 75,
+   "additional_cnot_added": 69,
+   "depth": 100,
+   "time_ms": 731,
+   "error": null
+  },
+  {
+   "id": "qiskit_exact_reciprocal_7_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 384,
+   "time_ms": 53,
+   "error": null
+  },
+  {
+   "id": "qiskit_exact_reciprocal_7_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 21,
+   "additional_cnot_added": 21,
+   "depth": 384,
+   "time_ms": 97,
+   "error": null
+  },
+  {
+   "id": "qiskit_exact_reciprocal_7_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 45,
+   "additional_cnot_added": 45,
+   "depth": 393,
+   "time_ms": 175,
+   "error": null
+  },
+  {
+   "id": "qiskit_excitation_preserving_10_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 184,
+   "time_ms": 32,
+   "error": null
+  },
+  {
+   "id": "qiskit_excitation_preserving_10_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 184,
+   "time_ms": 54,
+   "error": null
+  },
+  {
+   "id": "qiskit_excitation_preserving_10_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 184,
+   "time_ms": 96,
+   "error": null
+  },
+  {
+   "id": "qiskit_graph_state_gnp_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 15,
+   "additional_cnot_added": 27,
+   "depth": 81,
+   "time_ms": 76,
+   "error": null
+  },
+  {
+   "id": "qiskit_graph_state_gnp_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 36,
+   "additional_cnot_added": 39,
+   "depth": 72,
+   "time_ms": 165,
+   "error": null
+  },
+  {
+   "id": "qiskit_graph_state_gnp_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 90,
+   "additional_cnot_added": 99,
+   "depth": 79,
+   "time_ms": 330,
+   "error": null
+  },
+  {
+   "id": "qiskit_heisenberg_2d_trotter_9_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 18,
+   "additional_cnot_added": 0,
+   "depth": 556,
+   "time_ms": 90,
+   "error": null
+  },
+  {
+   "id": "qiskit_heisenberg_2d_trotter_9_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 556,
+   "time_ms": 143,
+   "error": null
+  },
+  {
+   "id": "qiskit_heisenberg_2d_trotter_9_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 102,
+   "additional_cnot_added": 126,
+   "depth": 831,
+   "time_ms": 328,
+   "error": null
+  },
+  {
+   "id": "qiskit_hidden_linear_function_14_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 69,
+   "additional_cnot_added": 87,
+   "depth": 180,
+   "time_ms": 193,
+   "error": null
+  },
+  {
+   "id": "qiskit_hidden_linear_function_14_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 102,
+   "additional_cnot_added": 120,
+   "depth": 187,
+   "time_ms": 366,
+   "error": null
+  },
+  {
+   "id": "qiskit_hidden_linear_function_14_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 171,
+   "additional_cnot_added": 261,
+   "depth": 205,
+   "time_ms": 710,
+   "error": null
+  },
+  {
+   "id": "qiskit_hrs_multiplier_13_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 462,
+   "additional_cnot_added": 348,
+   "depth": 2888,
+   "time_ms": 4736,
+   "error": null
+  },
+  {
+   "id": "qiskit_hrs_multiplier_13_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 741,
+   "additional_cnot_added": 690,
+   "depth": 3177,
+   "time_ms": 7873,
+   "error": null
+  },
+  {
+   "id": "qiskit_hrs_multiplier_13_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 882,
+   "additional_cnot_added": 942,
+   "depth": 3527,
+   "time_ms": 9808,
+   "error": null
+  },
+  {
+   "id": "qiskit_iqp_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 54,
+   "additional_cnot_added": 72,
+   "depth": 171,
+   "time_ms": 153,
+   "error": null
+  },
+  {
+   "id": "qiskit_iqp_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 84,
+   "additional_cnot_added": 96,
+   "depth": 128,
+   "time_ms": 269,
+   "error": null
+  },
+  {
+   "id": "qiskit_iqp_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 144,
+   "additional_cnot_added": 189,
+   "depth": 155,
+   "time_ms": 504,
+   "error": null
+  },
+  {
+   "id": "qiskit_poly_pauli_rot_9_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 648,
+   "additional_cnot_added": 474,
+   "depth": 6421,
+   "time_ms": 5105,
+   "error": null
+  },
+  {
+   "id": "qiskit_poly_pauli_rot_9_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 1023,
+   "additional_cnot_added": 906,
+   "depth": 6485,
+   "time_ms": 9182,
+   "error": null
+  },
+  {
+   "id": "qiskit_poly_pauli_rot_9_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 1419,
+   "additional_cnot_added": 1416,
+   "depth": 6841,
+   "time_ms": 14304,
+   "error": null
+  },
+  {
+   "id": "qiskit_qaoa_sk_10_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 81,
+   "additional_cnot_added": 84,
+   "depth": 359,
+   "time_ms": 297,
+   "error": null
+  },
+  {
+   "id": "qiskit_qaoa_sk_10_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 132,
+   "additional_cnot_added": 174,
+   "depth": 267,
+   "time_ms": 521,
+   "error": null
+  },
+  {
+   "id": "qiskit_qaoa_sk_10_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 228,
+   "additional_cnot_added": 249,
+   "depth": 342,
+   "time_ms": 942,
+   "error": null
+  },
+  {
+   "id": "qiskit_qpe_random_u_8_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 18,
+   "additional_cnot_added": 42,
+   "depth": 8461,
+   "time_ms": 4878,
+   "error": null
+  },
+  {
+   "id": "qiskit_qpe_random_u_8_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 1158,
+   "additional_cnot_added": 1158,
+   "depth": 9338,
+   "time_ms": 9205,
+   "error": null
+  },
+  {
+   "id": "qiskit_qpe_random_u_8_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 1185,
+   "additional_cnot_added": 1191,
+   "depth": 9793,
+   "time_ms": 9592,
+   "error": null
+  },
+  {
+   "id": "qiskit_quantum_volume_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 84,
+   "additional_cnot_added": 93,
+   "depth": 728,
+   "time_ms": 257,
+   "error": null
+  },
+  {
+   "id": "qiskit_quantum_volume_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 114,
+   "additional_cnot_added": 156,
+   "depth": 777,
+   "time_ms": 457,
+   "error": null
+  },
+  {
+   "id": "qiskit_quantum_volume_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 213,
+   "additional_cnot_added": 270,
+   "depth": 505,
+   "time_ms": 906,
+   "error": null
+  },
+  {
+   "id": "qiskit_real_amplitudes_full_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 246,
+   "additional_cnot_added": 246,
+   "depth": 268,
+   "time_ms": 1398,
+   "error": null
+  },
+  {
+   "id": "qiskit_real_amplitudes_full_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 345,
+   "additional_cnot_added": 387,
+   "depth": 277,
+   "time_ms": 2455,
+   "error": null
+  },
+  {
+   "id": "qiskit_real_amplitudes_full_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 522,
+   "additional_cnot_added": 621,
+   "depth": 226,
+   "time_ms": 4381,
+   "error": null
+  },
+  {
+   "id": "qiskit_rgqft_multiplier_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 228,
+   "additional_cnot_added": 234,
+   "depth": 745,
+   "time_ms": 1810,
+   "error": null
+  },
+  {
+   "id": "qiskit_rgqft_multiplier_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 402,
+   "additional_cnot_added": 426,
+   "depth": 811,
+   "time_ms": 3611,
+   "error": null
+  },
+  {
+   "id": "qiskit_rgqft_multiplier_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 504,
+   "additional_cnot_added": 561,
+   "depth": 714,
+   "time_ms": 5402,
+   "error": null
+  },
+  {
+   "id": "qiskit_tfim_2d_trotter_12_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 24,
+   "additional_cnot_added": 0,
+   "depth": 301,
+   "time_ms": 297,
+   "error": null
+  },
+  {
+   "id": "qiskit_tfim_2d_trotter_12_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 102,
+   "depth": 351,
+   "time_ms": 681,
+   "error": null
+  },
+  {
+   "id": "qiskit_tfim_2d_trotter_12_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 198,
+   "additional_cnot_added": 291,
+   "depth": 402,
+   "time_ms": 1372,
+   "error": null
+  },
+  {
+   "id": "qiskit_vbe_adder_13_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 9,
+   "additional_cnot_added": 0,
+   "depth": 144,
+   "time_ms": 173,
+   "error": null
+  },
+  {
+   "id": "qiskit_vbe_adder_13_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 69,
+   "additional_cnot_added": 72,
+   "depth": 187,
+   "time_ms": 352,
+   "error": null
+  },
+  {
+   "id": "qiskit_vbe_adder_13_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 90,
+   "additional_cnot_added": 84,
+   "depth": 195,
+   "time_ms": 538,
+   "error": null
+  },
+  {
+   "id": "qiskit_weighted_adder_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 501,
+   "additional_cnot_added": 453,
+   "depth": 1725,
+   "time_ms": 4445,
+   "error": null
+  },
+  {
+   "id": "qiskit_weighted_adder_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 717,
+   "additional_cnot_added": 666,
+   "depth": 1905,
+   "time_ms": 8134,
+   "error": null
+  },
+  {
+   "id": "qiskit_weighted_adder_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 1206,
+   "additional_cnot_added": 1134,
+   "depth": 2069,
+   "time_ms": 14208,
+   "error": null
+  },
+  {
+   "id": "qiskit_xy_dipolar_trotter_10_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 108,
+   "additional_cnot_added": 111,
+   "depth": 689,
+   "time_ms": 367,
+   "error": null
+  },
+  {
+   "id": "qiskit_xy_dipolar_trotter_10_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 156,
+   "additional_cnot_added": 180,
+   "depth": 680,
+   "time_ms": 611,
+   "error": null
+  },
+  {
+   "id": "qiskit_xy_dipolar_trotter_10_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 270,
+   "additional_cnot_added": 297,
+   "depth": 689,
+   "time_ms": 1037,
+   "error": null
+  },
+  {
+   "id": "qiskit_zz_feature_map_full_10_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 81,
+   "additional_cnot_added": 99,
+   "depth": 234,
+   "time_ms": 295,
+   "error": null
+  },
+  {
+   "id": "qiskit_zz_feature_map_full_10_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 132,
+   "additional_cnot_added": 174,
+   "depth": 201,
+   "time_ms": 557,
+   "error": null
+  },
+  {
+   "id": "qiskit_zz_feature_map_full_10_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 228,
+   "additional_cnot_added": 261,
+   "depth": 224,
+   "time_ms": 926,
+   "error": null
+  }
+ ]
+}

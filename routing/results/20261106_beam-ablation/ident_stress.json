@@ -1,0 +1,125 @@
+{
+ "config": "ident",
+ "params": {
+  "width": 128,
+  "ext_depth": 8,
+  "gamma": 0.7,
+  "w": 0.5,
+  "alpha": 3.0,
+  "iters": 2,
+  "decay": 1.0,
+  "identity": 1,
+  "cap": 5.0,
+  "env": {}
+ },
+ "argv": [
+  "128",
+  "8",
+  "0.7",
+  "0.5",
+  "3.0",
+  "2",
+  "1.0",
+  "1",
+  "5.0"
+ ],
+ "wall": 130.5,
+ "cases": [
+  {
+   "id": "qft_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 1822,
+   "final_swaps": 2015,
+   "counted": 2015,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.9,
+   "t_beam": 38.18,
+   "t_total": 39.11
+  },
+  {
+   "id": "random_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 8609,
+   "final_swaps": 11116,
+   "counted": 11116,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 2.06,
+   "t_beam": 128.24,
+   "t_total": 130.33
+  },
+  {
+   "id": "heisenberg_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "counted": 0,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.14,
+   "t_beam": 0.18,
+   "t_total": 0.33
+  },
+  {
+   "id": "qft_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 724,
+   "final_swaps": 754,
+   "counted": 754,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.34,
+   "t_beam": 7.78,
+   "t_total": 8.13
+  },
+  {
+   "id": "heisenberg_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "counted": 0,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.14,
+   "t_beam": 0.25,
+   "t_total": 0.4
+  },
+  {
+   "id": "random_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 1943,
+   "final_swaps": 2341,
+   "counted": 2341,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.5,
+   "t_beam": 15.21,
+   "t_total": 15.72
+  },
+  {
+   "id": "qaoa_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 642,
+   "final_swaps": 720,
+   "counted": 720,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.15,
+   "t_beam": 8.79,
+   "t_total": 8.95
+  },
+  {
+   "id": "qaoa_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 316,
+   "final_swaps": 336,
+   "counted": 336,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 2.17,
+   "t_total": 2.23
+  }
+ ]
+}

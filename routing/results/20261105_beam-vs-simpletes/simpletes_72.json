@@ -1,0 +1,827 @@
+{
+ "combined_score": 22587.60000000002,
+ "validity": 1.0,
+ "eval_time": 3331.571793079376,
+ "total_cases": 72,
+ "ok_cases": 72,
+ "failed_cases": 0,
+ "total_swaps": 88062,
+ "total_depth": 359684,
+ "total_runtime_ms": 3207121,
+ "total_original_cnot_added": 333756,
+ "total_added_cnot_by_candidate": 264186,
+ "total_cnot_delta": 69570,
+ "total_weight": 24.0,
+ "weighted_total_original_cnot_added": 119874.00000000001,
+ "weighted_total_added_cnot_by_candidate": 97286.4,
+ "weighted_total_cnot_delta": 22587.60000000002,
+ "slot_id": 0,
+ "slot_wait_time": 7.605552673339844e-05,
+ "build_time": 2.0488407611846924,
+ "router_time": 3207.6794278621674,
+ "trial_mode": "full",
+ "layout_trials": 20,
+ "routing_trials": 20,
+ "rust_results": {
+  "topology_summary": [
+   {
+    "topology": "heron_fez",
+    "case_count": 24,
+    "ok_case_count": 24,
+    "failed_case_count": 0,
+    "weighted_total_cnot_delta": 9784.8,
+    "total_cnot_delta": 24462,
+    "total_time_ms": 1515007
+   },
+   {
+    "topology": "q20",
+    "case_count": 24,
+    "ok_case_count": 24,
+    "failed_case_count": 0,
+    "weighted_total_cnot_delta": 5240.4,
+    "total_cnot_delta": 26202,
+    "total_time_ms": 583147
+   },
+   {
+    "topology": "willow",
+    "case_count": 24,
+    "ok_case_count": 24,
+    "failed_case_count": 0,
+    "weighted_total_cnot_delta": 7562.4,
+    "total_cnot_delta": 18906,
+    "total_time_ms": 1108967
+   }
+  ],
+  "top_wins": [
+   {
+    "id": "sym9_193_heron_fez",
+    "topology": "heron_fez",
+    "ok": true,
+    "weighted_cnot_delta": 2438.4,
+    "cnot_delta": 6096,
+    "time_ms": 343831,
+    "error": null
+   },
+   {
+    "id": "9symml_195_heron_fez",
+    "topology": "heron_fez",
+    "ok": true,
+    "weighted_cnot_delta": 2431.2,
+    "cnot_delta": 6078,
+    "time_ms": 352557,
+    "error": null
+   },
+   {
+    "id": "9symml_195_willow",
+    "topology": "willow",
+    "ok": true,
+    "weighted_cnot_delta": 1758.0,
+    "cnot_delta": 4395,
+    "time_ms": 262592,
+    "error": null
+   }
+  ],
+  "top_losses": [
+   {
+    "id": "rd84_142_q20",
+    "topology": "q20",
+    "ok": true,
+    "weighted_cnot_delta": -2.4,
+    "cnot_delta": -12,
+    "time_ms": 623,
+    "error": null
+   },
+   {
+    "id": "alu-v0_27_q20",
+    "topology": "q20",
+    "ok": true,
+    "weighted_cnot_delta": -0.6,
+    "cnot_delta": -3,
+    "time_ms": 23,
+    "error": null
+   }
+  ]
+ },
+ "cases": [
+  {
+   "id": "4gt13_92_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 38,
+   "time_ms": 70,
+   "error": null
+  },
+  {
+   "id": "4gt13_92_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 45,
+   "additional_cnot_added": 36,
+   "depth": 52,
+   "time_ms": 91,
+   "error": null
+  },
+  {
+   "id": "4gt13_92_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 45,
+   "additional_cnot_added": 42,
+   "depth": 60,
+   "time_ms": 204,
+   "error": null
+  },
+  {
+   "id": "4mod5-v1_22_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 12,
+   "time_ms": 15,
+   "error": null
+  },
+  {
+   "id": "4mod5-v1_22_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 15,
+   "additional_cnot_added": 9,
+   "depth": 17,
+   "time_ms": 32,
+   "error": null
+  },
+  {
+   "id": "4mod5-v1_22_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 12,
+   "additional_cnot_added": 9,
+   "depth": 17,
+   "time_ms": 67,
+   "error": null
+  },
+  {
+   "id": "9symml_195_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 17268,
+   "additional_cnot_added": 9855,
+   "depth": 23793,
+   "time_ms": 147151,
+   "error": null
+  },
+  {
+   "id": "9symml_195_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 26721,
+   "additional_cnot_added": 22326,
+   "depth": 28301,
+   "time_ms": 262592,
+   "error": null
+  },
+  {
+   "id": "9symml_195_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 35286,
+   "additional_cnot_added": 29208,
+   "depth": 32889,
+   "time_ms": 352557,
+   "error": null
+  },
+  {
+   "id": "adr4_197_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 1614,
+   "additional_cnot_added": 921,
+   "depth": 2261,
+   "time_ms": 11920,
+   "error": null
+  },
+  {
+   "id": "adr4_197_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 2703,
+   "additional_cnot_added": 2196,
+   "depth": 2718,
+   "time_ms": 24988,
+   "error": null
+  },
+  {
+   "id": "adr4_197_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 3717,
+   "additional_cnot_added": 2904,
+   "depth": 3217,
+   "time_ms": 33239,
+   "error": null
+  },
+  {
+   "id": "alu-v0_27_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 3,
+   "additional_cnot_added": 6,
+   "depth": 26,
+   "time_ms": 23,
+   "error": null
+  },
+  {
+   "id": "alu-v0_27_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 21,
+   "additional_cnot_added": 21,
+   "depth": 31,
+   "time_ms": 54,
+   "error": null
+  },
+  {
+   "id": "alu-v0_27_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 36,
+   "additional_cnot_added": 30,
+   "depth": 35,
+   "time_ms": 126,
+   "error": null
+  },
+  {
+   "id": "co14_215_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 8982,
+   "additional_cnot_added": 5964,
+   "depth": 11504,
+   "time_ms": 79059,
+   "error": null
+  },
+  {
+   "id": "co14_215_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 14139,
+   "additional_cnot_added": 12384,
+   "depth": 13675,
+   "time_ms": 152990,
+   "error": null
+  },
+  {
+   "id": "co14_215_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 17913,
+   "additional_cnot_added": 14940,
+   "depth": 15412,
+   "time_ms": 191465,
+   "error": null
+  },
+  {
+   "id": "cycle10_2_110_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 2622,
+   "additional_cnot_added": 1725,
+   "depth": 4172,
+   "time_ms": 23264,
+   "error": null
+  },
+  {
+   "id": "cycle10_2_110_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 4692,
+   "additional_cnot_added": 3882,
+   "depth": 4945,
+   "time_ms": 46245,
+   "error": null
+  },
+  {
+   "id": "cycle10_2_110_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 5340,
+   "additional_cnot_added": 5100,
+   "depth": 5792,
+   "time_ms": 66910,
+   "error": null
+  },
+  {
+   "id": "decod24-v2_43_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 30,
+   "time_ms": 24,
+   "error": null
+  },
+  {
+   "id": "decod24-v2_43_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 36,
+   "additional_cnot_added": 27,
+   "depth": 44,
+   "time_ms": 55,
+   "error": null
+  },
+  {
+   "id": "decod24-v2_43_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 36,
+   "additional_cnot_added": 30,
+   "depth": 46,
+   "time_ms": 120,
+   "error": null
+  },
+  {
+   "id": "ising_model_10_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 70,
+   "time_ms": 83,
+   "error": null
+  },
+  {
+   "id": "ising_model_10_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 70,
+   "time_ms": 188,
+   "error": null
+  },
+  {
+   "id": "ising_model_10_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 70,
+   "time_ms": 640,
+   "error": null
+  },
+  {
+   "id": "ising_model_13_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 71,
+   "time_ms": 120,
+   "error": null
+  },
+  {
+   "id": "ising_model_13_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 27,
+   "additional_cnot_added": 0,
+   "depth": 71,
+   "time_ms": 439,
+   "error": null
+  },
+  {
+   "id": "ising_model_13_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 27,
+   "additional_cnot_added": 0,
+   "depth": 71,
+   "time_ms": 1027,
+   "error": null
+  },
+  {
+   "id": "ising_model_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 71,
+   "time_ms": 194,
+   "error": null
+  },
+  {
+   "id": "ising_model_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 15,
+   "additional_cnot_added": 0,
+   "depth": 71,
+   "time_ms": 579,
+   "error": null
+  },
+  {
+   "id": "ising_model_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 71,
+   "time_ms": 908,
+   "error": null
+  },
+  {
+   "id": "misex1_241_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 1521,
+   "additional_cnot_added": 1077,
+   "depth": 3138,
+   "time_ms": 15772,
+   "error": null
+  },
+  {
+   "id": "misex1_241_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 3819,
+   "additional_cnot_added": 2934,
+   "depth": 3800,
+   "time_ms": 36163,
+   "error": null
+  },
+  {
+   "id": "misex1_241_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 4545,
+   "additional_cnot_added": 4164,
+   "depth": 4663,
+   "time_ms": 54013,
+   "error": null
+  },
+  {
+   "id": "mod5mils_65_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 0,
+   "additional_cnot_added": 0,
+   "depth": 21,
+   "time_ms": 21,
+   "error": null
+  },
+  {
+   "id": "mod5mils_65_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 21,
+   "additional_cnot_added": 18,
+   "depth": 29,
+   "time_ms": 50,
+   "error": null
+  },
+  {
+   "id": "mod5mils_65_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 27,
+   "additional_cnot_added": 21,
+   "depth": 34,
+   "time_ms": 116,
+   "error": null
+  },
+  {
+   "id": "qft_10_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 54,
+   "additional_cnot_added": 45,
+   "depth": 132,
+   "time_ms": 122,
+   "error": null
+  },
+  {
+   "id": "qft_10_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 93,
+   "additional_cnot_added": 75,
+   "depth": 126,
+   "time_ms": 270,
+   "error": null
+  },
+  {
+   "id": "qft_10_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 138,
+   "additional_cnot_added": 132,
+   "depth": 144,
+   "time_ms": 784,
+   "error": null
+  },
+  {
+   "id": "qft_16_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 186,
+   "additional_cnot_added": 168,
+   "depth": 262,
+   "time_ms": 758,
+   "error": null
+  },
+  {
+   "id": "qft_16_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 261,
+   "additional_cnot_added": 222,
+   "depth": 236,
+   "time_ms": 1411,
+   "error": null
+  },
+  {
+   "id": "qft_16_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 555,
+   "additional_cnot_added": 396,
+   "depth": 207,
+   "time_ms": 2499,
+   "error": null
+  },
+  {
+   "id": "radd_250_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 1275,
+   "additional_cnot_added": 756,
+   "depth": 2075,
+   "time_ms": 12165,
+   "error": null
+  },
+  {
+   "id": "radd_250_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 2553,
+   "additional_cnot_added": 2004,
+   "depth": 2575,
+   "time_ms": 23233,
+   "error": null
+  },
+  {
+   "id": "radd_250_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 3207,
+   "additional_cnot_added": 2643,
+   "depth": 2981,
+   "time_ms": 31358,
+   "error": null
+  },
+  {
+   "id": "rd73_252_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 2133,
+   "additional_cnot_added": 1524,
+   "depth": 3604,
+   "time_ms": 19806,
+   "error": null
+  },
+  {
+   "id": "rd73_252_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 3981,
+   "additional_cnot_added": 3288,
+   "depth": 4253,
+   "time_ms": 36910,
+   "error": null
+  },
+  {
+   "id": "rd73_252_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 5355,
+   "additional_cnot_added": 4389,
+   "depth": 4982,
+   "time_ms": 51272,
+   "error": null
+  },
+  {
+   "id": "rd84_142_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 105,
+   "additional_cnot_added": 117,
+   "depth": 180,
+   "time_ms": 623,
+   "error": null
+  },
+  {
+   "id": "rd84_142_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 279,
+   "additional_cnot_added": 219,
+   "depth": 166,
+   "time_ms": 1475,
+   "error": null
+  },
+  {
+   "id": "rd84_142_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 309,
+   "additional_cnot_added": 297,
+   "depth": 213,
+   "time_ms": 2331,
+   "error": null
+  },
+  {
+   "id": "rd84_253_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 6147,
+   "additional_cnot_added": 4140,
+   "depth": 9082,
+   "time_ms": 52395,
+   "error": null
+  },
+  {
+   "id": "rd84_253_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 10551,
+   "additional_cnot_added": 8784,
+   "depth": 10777,
+   "time_ms": 101078,
+   "error": null
+  },
+  {
+   "id": "rd84_253_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 14199,
+   "additional_cnot_added": 12015,
+   "depth": 12809,
+   "time_ms": 137719,
+   "error": null
+  },
+  {
+   "id": "sqn_258_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 4344,
+   "additional_cnot_added": 2808,
+   "depth": 6820,
+   "time_ms": 34618,
+   "error": null
+  },
+  {
+   "id": "sqn_258_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 7536,
+   "additional_cnot_added": 6315,
+   "depth": 8106,
+   "time_ms": 69167,
+   "error": null
+  },
+  {
+   "id": "sqn_258_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 10374,
+   "additional_cnot_added": 8352,
+   "depth": 9614,
+   "time_ms": 98238,
+   "error": null
+  },
+  {
+   "id": "square_root_7_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 2598,
+   "additional_cnot_added": 1902,
+   "depth": 4563,
+   "time_ms": 27822,
+   "error": null
+  },
+  {
+   "id": "square_root_7_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 5646,
+   "additional_cnot_added": 4791,
+   "depth": 5896,
+   "time_ms": 60113,
+   "error": null
+  },
+  {
+   "id": "square_root_7_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 7896,
+   "additional_cnot_added": 6852,
+   "depth": 6857,
+   "time_ms": 84814,
+   "error": null
+  },
+  {
+   "id": "sym6_145_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 1272,
+   "additional_cnot_added": 738,
+   "depth": 2546,
+   "time_ms": 11757,
+   "error": null
+  },
+  {
+   "id": "sym6_145_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 2814,
+   "additional_cnot_added": 2343,
+   "depth": 3180,
+   "time_ms": 23300,
+   "error": null
+  },
+  {
+   "id": "sym6_145_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 3171,
+   "additional_cnot_added": 2838,
+   "depth": 3659,
+   "time_ms": 30885,
+   "error": null
+  },
+  {
+   "id": "sym9_193_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 16653,
+   "additional_cnot_added": 9336,
+   "depth": 23623,
+   "time_ms": 134278,
+   "error": null
+  },
+  {
+   "id": "sym9_193_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 26721,
+   "additional_cnot_added": 22386,
+   "depth": 28345,
+   "time_ms": 246288,
+   "error": null
+  },
+  {
+   "id": "sym9_193_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 35286,
+   "additional_cnot_added": 29190,
+   "depth": 32869,
+   "time_ms": 343831,
+   "error": null
+  },
+  {
+   "id": "z4_268_q20",
+   "ok": true,
+   "topology": "q20",
+   "original_cnot_added": 1365,
+   "additional_cnot_added": 858,
+   "depth": 2030,
+   "time_ms": 11087,
+   "error": null
+  },
+  {
+   "id": "z4_268_willow",
+   "ok": true,
+   "topology": "willow",
+   "original_cnot_added": 2367,
+   "additional_cnot_added": 1890,
+   "depth": 2469,
+   "time_ms": 21256,
+   "error": null
+  },
+  {
+   "id": "z4_268_heron_fez",
+   "ok": true,
+   "topology": "heron_fez",
+   "original_cnot_added": 3084,
+   "additional_cnot_added": 2544,
+   "depth": 2895,
+   "time_ms": 29884,
+   "error": null
+  }
+ ]
+}

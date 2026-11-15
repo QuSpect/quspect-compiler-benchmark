@@ -1,0 +1,205 @@
+{
+ "result_dir": "20261107-001405_previous-ablation-qasm-cx",
+ "baseline_cases": 210,
+ "status": {
+  "quspect_O3": {
+   "ok": 609,
+   "ok_unverified": 21
+  },
+  "quspect_O3_no_orient": {
+   "ok": 609,
+   "ok_unverified": 21
+  },
+  "quspect_O3_no_orient_dual": {
+   "ok": 609,
+   "ok_unverified": 21
+  },
+  "quspect_O3_no_stab": {
+   "ok": 609,
+   "ok_unverified": 21
+  }
+ },
+ "configs": {
+  "orient": {
+   "cases": 210,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 210,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0078738516274304,
+    "better": 0,
+    "same": 164,
+    "worse": 46
+   },
+   "depth_2q": {
+    "ratio": 1.0004633207891165,
+    "better": 7,
+    "same": 197,
+    "worse": 6
+   },
+   "n_1q": {
+    "ratio": 1.0150031322189572,
+    "better": 2,
+    "same": 159,
+    "worse": 49
+   },
+   "vs_qiskit": {
+    "n_2q": 0.749326579066235,
+    "depth": 0.597405239715086
+   },
+   "top_worse": [
+    [
+     "qasmbench_multiplier_15|grid_3x5",
+     1.0
+    ],
+    [
+     "mqt_qpeinexact_12|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "qiskit_zz_feature_map_full_10|ring_10",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "custom_hidden_shift_16|full_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|line_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|ring_16",
+     1.0
+    ]
+   ]
+  },
+  "orient_dual": {
+   "cases": 210,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 210,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0078738516274304,
+    "better": 0,
+    "same": 164,
+    "worse": 46
+   },
+   "depth_2q": {
+    "ratio": 1.0004633207891165,
+    "better": 7,
+    "same": 197,
+    "worse": 6
+   },
+   "n_1q": {
+    "ratio": 1.0150031322189572,
+    "better": 2,
+    "same": 159,
+    "worse": 49
+   },
+   "vs_qiskit": {
+    "n_2q": 0.749326579066235,
+    "depth": 0.597405239715086
+   },
+   "top_worse": [
+    [
+     "qasmbench_multiplier_15|grid_3x5",
+     1.0
+    ],
+    [
+     "mqt_qpeinexact_12|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "qiskit_zz_feature_map_full_10|ring_10",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "custom_hidden_shift_16|full_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|line_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|ring_16",
+     1.0
+    ]
+   ]
+  },
+  "stab": {
+   "cases": 210,
+   "n_2q": {
+    "ratio": 1.001427996605828,
+    "better": 7,
+    "same": 179,
+    "worse": 24
+   },
+   "depth": {
+    "ratio": 1.0641130127742193,
+    "better": 20,
+    "same": 40,
+    "worse": 150
+   },
+   "depth_2q": {
+    "ratio": 1.0120329793564289,
+    "better": 20,
+    "same": 119,
+    "worse": 71
+   },
+   "n_1q": {
+    "ratio": 1.1963210544676952,
+    "better": 8,
+    "same": 39,
+    "worse": 163
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7503966148777982,
+    "depth": 0.6307403336775123
+   },
+   "top_worse": [
+    [
+     "qiskit_poly_pauli_rot_9|ring_9",
+     1.0282131661442007
+    ],
+    [
+     "qiskit_poly_pauli_rot_9|grid_3x3",
+     1.0609467455621302
+    ],
+    [
+     "qiskit_poly_pauli_rot_9|full_9",
+     1.1266891891891893
+    ]
+   ],
+   "top_better": [
+    [
+     "mqt_ae_8|line_8",
+     0.9878048780487805
+    ],
+    [
+     "mqt_qpeexact_10|heavy_hex_d3",
+     0.992
+    ],
+    [
+     "qiskit_tfim_2d_trotter_12|line_12",
+     0.9969418960244648
+    ]
+   ]
+  }
+ },
+ "baseline_vs_qiskit": {
+  "n_2q": 0.749326579066235,
+  "depth": 0.5927381078003423
+ }
+}

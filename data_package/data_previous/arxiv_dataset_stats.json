@@ -1,0 +1,1106 @@
+{
+  "description": "arXiv evaluation set: key circuits transcribed from recent arXiv quant-ph papers",
+  "n_papers": 41,
+  "n_circuits": 55,
+  "submitted_range": [
+    "2026-07-01",
+    "2026-10-27"
+  ],
+  "search_window": [
+    "2026-06-28",
+    "2026-10-28"
+  ],
+  "per_month": {
+    "2026-07": 11,
+    "2026-08": 13,
+    "2026-09": 8,
+    "2026-10": 23
+  },
+  "primary_category": {
+    "quant-ph": 46,
+    "cs.PL": 4,
+    "cs.LG": 2,
+    "hep-ph": 1,
+    "hep-lat": 1,
+    "physics.flu-dyn": 1
+  },
+  "topic_category": {
+    "simulation": {
+      "label": "physics simulation",
+      "n_circuits": 15
+    },
+    "algorithm": {
+      "label": "quantum algorithm",
+      "n_circuits": 9
+    },
+    "arithmetic": {
+      "label": "arithmetic / reversible",
+      "n_circuits": 8
+    },
+    "ansatz": {
+      "label": "variational ansatz",
+      "n_circuits": 8
+    },
+    "other": {
+      "label": "other",
+      "n_circuits": 6
+    },
+    "decomposition": {
+      "label": "gate decomposition",
+      "n_circuits": 5
+    },
+    "state_prep": {
+      "label": "state preparation",
+      "n_circuits": 4
+    }
+  },
+  "n_qubits": {
+    "distribution": {
+      "3": 9,
+      "4": 22,
+      "5": 5,
+      "6": 8,
+      "7": 4,
+      "8": 1,
+      "9": 2,
+      "10": 1,
+      "12": 1,
+      "14": 1,
+      "16": 1
+    },
+    "summary": {
+      "min": 3.0,
+      "p25": 4.0,
+      "median": 4.0,
+      "mean": 5.345,
+      "p75": 6.0,
+      "max": 16.0
+    }
+  },
+  "gate_counts_source_qasm": {
+    "note": "counted on the QASM files as stored (ccx counted as a three-qubit gate, not decomposed)",
+    "n_2q": {
+      "min": 0.0,
+      "p25": 6.0,
+      "median": 8.0,
+      "mean": 19.164,
+      "p75": 16.5,
+      "max": 152.0
+    },
+    "n_ccx_or_3q": {
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 1.727,
+      "p75": 1.0,
+      "max": 19.0
+    },
+    "n_1q": {
+      "min": 0.0,
+      "p25": 7.0,
+      "median": 14.0,
+      "mean": 22.8,
+      "p75": 24.0,
+      "max": 149.0
+    },
+    "depth": {
+      "min": 3.0,
+      "p25": 9.0,
+      "median": 15.0,
+      "mean": 29.891,
+      "p75": 28.5,
+      "max": 231.0
+    },
+    "n_with_ccx": 19
+  },
+  "gate_type_composition": {
+    "total_gates": 2403,
+    "by_gate": {
+      "cx": {
+        "count": 862,
+        "share": 0.3587
+      },
+      "u3": {
+        "count": 270,
+        "share": 0.1124
+      },
+      "h": {
+        "count": 202,
+        "share": 0.0841
+      },
+      "x": {
+        "count": 170,
+        "share": 0.0707
+      },
+      "rz": {
+        "count": 158,
+        "share": 0.0658
+      },
+      "cz": {
+        "count": 148,
+        "share": 0.0616
+      },
+      "p": {
+        "count": 136,
+        "share": 0.0566
+      },
+      "ccx": {
+        "count": 95,
+        "share": 0.0395
+      },
+      "t": {
+        "count": 82,
+        "share": 0.0341
+      },
+      "rx": {
+        "count": 79,
+        "share": 0.0329
+      },
+      "tdg": {
+        "count": 68,
+        "share": 0.0283
+      },
+      "ry": {
+        "count": 44,
+        "share": 0.0183
+      },
+      "crz": {
+        "count": 38,
+        "share": 0.0158
+      },
+      "sdg": {
+        "count": 23,
+        "share": 0.0096
+      },
+      "s": {
+        "count": 22,
+        "share": 0.0092
+      },
+      "cp": {
+        "count": 5,
+        "share": 0.0021
+      },
+      "swap": {
+        "count": 1,
+        "share": 0.0004
+      }
+    }
+  },
+  "after_benchmark_normalization_cz": {
+    "n_circuits": 55,
+    "n_qubits": {
+      "min": 3.0,
+      "p25": 4.0,
+      "median": 4.0,
+      "mean": 5.345,
+      "p75": 6.0,
+      "max": 16.0
+    },
+    "input_n_2q_cz": {
+      "min": 6.0,
+      "p25": 8.0,
+      "median": 20.0,
+      "mean": 30.345,
+      "p75": 40.0,
+      "max": 152.0
+    },
+    "input_depth": {
+      "min": 6.0,
+      "p25": 25.0,
+      "median": 60.0,
+      "mean": 123.527,
+      "p75": 131.5,
+      "max": 1215.0
+    }
+  },
+  "comparison": {
+    "arxiv": {
+      "n_circuits": 55,
+      "n_qubits": {
+        "min": 3.0,
+        "p25": 4.0,
+        "median": 4.0,
+        "mean": 5.345,
+        "p75": 6.0,
+        "max": 16.0
+      },
+      "input_n_2q_cz": {
+        "min": 6.0,
+        "p25": 8.0,
+        "median": 20.0,
+        "mean": 30.345,
+        "p75": 40.0,
+        "max": 152.0
+      },
+      "input_depth": {
+        "min": 6.0,
+        "p25": 25.0,
+        "median": 60.0,
+        "mean": 123.527,
+        "p75": 131.5,
+        "max": 1215.0
+      }
+    },
+    "standard_qasm_42": {
+      "n_circuits": 42,
+      "n_qubits": {
+        "min": 6.0,
+        "p25": 10.0,
+        "median": 12.0,
+        "mean": 12.714,
+        "p75": 16.0,
+        "max": 25.0
+      },
+      "input_n_2q_cz": {
+        "min": 11.0,
+        "p25": 61.0,
+        "median": 122.5,
+        "mean": 311.405,
+        "p75": 250.5,
+        "max": 2172.0
+      },
+      "input_depth": {
+        "min": 7.0,
+        "p25": 143.0,
+        "median": 231.0,
+        "mean": 1183.286,
+        "p75": 605.25,
+        "max": 14601.0
+      }
+    },
+    "large_std_20": {
+      "n_circuits": 20,
+      "n_qubits": {
+        "min": 40.0,
+        "p25": 48.75,
+        "median": 62.0,
+        "mean": 62.35,
+        "p75": 73.5,
+        "max": 100.0
+      },
+      "input_n_2q_cz": {
+        "min": 150.0,
+        "p25": 821.25,
+        "median": 2018.0,
+        "mean": 3832.95,
+        "p75": 4047.75,
+        "max": 15000.0
+      },
+      "input_depth": {
+        "min": 23.0,
+        "p25": 571.0,
+        "median": 1066.5,
+        "mean": 5837.45,
+        "p75": 2288.25,
+        "max": 44228.0
+      }
+    },
+    "note": "input_n_2q_cz = two-qubit gate count after the benchmark loads the circuit and translates it to the CZ basis without optimization (same convention as the compiled results)"
+  },
+  "funnel": [
+    {
+      "stage": "quant-ph papers (including cross-lists)",
+      "count": "8158"
+    },
+    {
+      "stage": "keyword screen (circuit / qubit / gate / algorithm ...)",
+      "count": "4983"
+    },
+    {
+      "stage": "LaTeX source downloaded",
+      "count": "3411"
+    },
+    {
+      "stage": "source contains quantikz / qcircuit / OpenQASM",
+      "count": "448 papers, 1514 figures"
+    },
+    {
+      "stage": "no abstract gates, exactly convertible",
+      "count": "441 figures"
+    },
+    {
+      "stage": "candidates above the size floor",
+      "count": "141 figures"
+    },
+    {
+      "stage": "reviewed",
+      "count": "141 circuits"
+    },
+    {
+      "stage": "accepted",
+      "count": "55 circuits (41 papers)"
+    }
+  ],
+  "per_circuit": [
+    {
+      "file": "arxiv2610.37247_elastic_wave_directional_block_3d_4.qasm",
+      "arxiv_id": "2610.37247v1",
+      "submitted": "2026-10-27",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 4,
+      "n_2q": 152,
+      "n_ccx": 0,
+      "depth": 231,
+      "title": "Quantum circuits of elastic wave equations via Schrödingerisation",
+      "input_n_2q": 152,
+      "input_depth": 1215
+    },
+    {
+      "file": "arxiv2610.33188_hamming_weight_one_hot_counter_7.qasm",
+      "arxiv_id": "2610.33188v1",
+      "submitted": "2026-10-23",
+      "primary_category": "quant-ph",
+      "category": "arithmetic",
+      "n_qubits": 7,
+      "n_2q": 12,
+      "n_ccx": 6,
+      "depth": 16,
+      "title": "Quantum Heuristic Separation of Comb Inequalities for the Travelling Salesman Problem",
+      "input_n_2q": 48,
+      "input_depth": 127
+    },
+    {
+      "file": "arxiv2610.31330_qsvt_sign_phase_gadget_6.qasm",
+      "arxiv_id": "2610.31330v1",
+      "submitted": "2026-10-22",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 6,
+      "n_2q": 41,
+      "n_ccx": 0,
+      "depth": 108,
+      "title": "Quantum Fokker-Planck solvers as trainable generative models",
+      "input_n_2q": 42,
+      "input_depth": 193
+    },
+    {
+      "file": "arxiv2610.30315_deutsch_jozsa_n4_clifford_t_4.qasm",
+      "arxiv_id": "2610.30315v1",
+      "submitted": "2026-10-21",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 4,
+      "n_2q": 7,
+      "n_ccx": 0,
+      "depth": 14,
+      "title": "Normal-Form Characterization of Adaptivity and Entanglement in Pauli-Based Computation",
+      "input_n_2q": 7,
+      "input_depth": 24
+    },
+    {
+      "file": "arxiv2610.28993_all_to_all_rzz_phi2_5q_5.qasm",
+      "arxiv_id": "2610.28993v1",
+      "submitted": "2026-10-20",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 5,
+      "n_2q": 20,
+      "n_ccx": 0,
+      "depth": 21,
+      "title": "Digital Quantum Simulation of Dynamics in Interacting Fields",
+      "input_n_2q": 20,
+      "input_depth": 43
+    },
+    {
+      "file": "arxiv2610.28349_beam_splitter_v_even_block_4.qasm",
+      "arxiv_id": "2610.28349v1",
+      "submitted": "2026-10-20",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 4,
+      "n_2q": 10,
+      "n_ccx": 0,
+      "depth": 19,
+      "title": "CO$Φ$ - COmpiling PHotonics into dIgital quantum circuits",
+      "input_n_2q": 10,
+      "input_depth": 60
+    },
+    {
+      "file": "arxiv2610.28349_beam_splitter_v_odd_block_4.qasm",
+      "arxiv_id": "2610.28349v1",
+      "submitted": "2026-10-20",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 4,
+      "n_2q": 6,
+      "n_ccx": 0,
+      "depth": 14,
+      "title": "CO$Φ$ - COmpiling PHotonics into dIgital quantum circuits",
+      "input_n_2q": 8,
+      "input_depth": 41
+    },
+    {
+      "file": "arxiv2610.28349_truncated_beam_splitter_u1_block_4.qasm",
+      "arxiv_id": "2610.28349v1",
+      "submitted": "2026-10-20",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 4,
+      "n_2q": 22,
+      "n_ccx": 0,
+      "depth": 30,
+      "title": "CO$Φ$ - COmpiling PHotonics into dIgital quantum circuits",
+      "input_n_2q": 22,
+      "input_depth": 172
+    },
+    {
+      "file": "arxiv2610.25350_su3_singlet_prep_6.qasm",
+      "arxiv_id": "2610.25350v1",
+      "submitted": "2026-10-18",
+      "primary_category": "hep-ph",
+      "category": "state_prep",
+      "n_qubits": 6,
+      "n_2q": 4,
+      "n_ccx": 1,
+      "depth": 8,
+      "title": "Real-time quantum simulation of hadron production in deep inelastic scattering",
+      "input_n_2q": 11,
+      "input_depth": 38
+    },
+    {
+      "file": "arxiv2610.24426_iqp_embedding_layer_4q_4.qasm",
+      "arxiv_id": "2610.24426v1",
+      "submitted": "2026-10-17",
+      "primary_category": "quant-ph",
+      "category": "other",
+      "n_qubits": 4,
+      "n_2q": 3,
+      "n_ccx": 0,
+      "depth": 6,
+      "title": "Margin-Based Generalization for Quantum Machine Learning with Classical Data Encoding",
+      "input_n_2q": 6,
+      "input_depth": 20
+    },
+    {
+      "file": "arxiv2610.17470_su3_glueball_interaction_givens_3.qasm",
+      "arxiv_id": "2610.17470v1",
+      "submitted": "2026-10-12",
+      "primary_category": "hep-lat",
+      "category": "simulation",
+      "n_qubits": 3,
+      "n_2q": 10,
+      "n_ccx": 0,
+      "depth": 26,
+      "title": "Time-Domain Observables for Resonant Scattering in Quantum Simulations of Lattice Gauge Theory",
+      "input_n_2q": 10,
+      "input_depth": 48
+    },
+    {
+      "file": "arxiv2610.12148_qnn_angle_enc_allpairs_crx_4.qasm",
+      "arxiv_id": "2610.12148v1",
+      "submitted": "2026-10-08",
+      "primary_category": "cs.LG",
+      "category": "ansatz",
+      "n_qubits": 4,
+      "n_2q": 12,
+      "n_ccx": 0,
+      "depth": 18,
+      "title": "Large-Scale Benchmarking of Quantum Neural Network Configurations for Financial Time Series Forecasting",
+      "input_n_2q": 24,
+      "input_depth": 74
+    },
+    {
+      "file": "arxiv2610.09141_cognitive_encoder_readout_cry_star_6.qasm",
+      "arxiv_id": "2610.09141v1",
+      "submitted": "2026-10-06",
+      "primary_category": "cs.LG",
+      "category": "ansatz",
+      "n_qubits": 6,
+      "n_2q": 5,
+      "n_ccx": 0,
+      "depth": 15,
+      "title": "A Cognitive-Aware QML-CRL Framework for Detecting Affinity and Romance-Investment Fraud",
+      "input_n_2q": 10,
+      "input_depth": 70
+    },
+    {
+      "file": "arxiv2610.06448_hubbard_pair_spin_init_12.qasm",
+      "arxiv_id": "2610.06448v2",
+      "submitted": "2026-10-05",
+      "primary_category": "quant-ph",
+      "category": "state_prep",
+      "n_qubits": 12,
+      "n_2q": 9,
+      "n_ccx": 0,
+      "depth": 4,
+      "title": "A Practical Introduction to VQE: Methods, Challenges, and Applications in Physics and Chemistry",
+      "input_n_2q": 9,
+      "input_depth": 7
+    },
+    {
+      "file": "arxiv2610.05222_bcfe_bell_part_3q_6.qasm",
+      "arxiv_id": "2610.05222v1",
+      "submitted": "2026-10-04",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 6,
+      "n_2q": 7,
+      "n_ccx": 0,
+      "depth": 6,
+      "title": "Efficient Fidelity Estimation of General Quantum Resource States via Clifford Circuits",
+      "input_n_2q": 7,
+      "input_depth": 7
+    },
+    {
+      "file": "arxiv2610.05086_jaqsi_pulse_benchmark_crx_ring_n3_3.qasm",
+      "arxiv_id": "2610.05086v1",
+      "submitted": "2026-10-04",
+      "primary_category": "quant-ph",
+      "category": "other",
+      "n_qubits": 3,
+      "n_2q": 3,
+      "n_ccx": 0,
+      "depth": 8,
+      "title": "JAQSI: Just Another Quantum Simulator",
+      "input_n_2q": 6,
+      "input_depth": 25
+    },
+    {
+      "file": "arxiv2610.04731_phase_gradient_injection_l3_7.qasm",
+      "arxiv_id": "2610.04731v1",
+      "submitted": "2026-10-03",
+      "primary_category": "quant-ph",
+      "category": "arithmetic",
+      "n_qubits": 7,
+      "n_2q": 12,
+      "n_ccx": 6,
+      "depth": 16,
+      "title": "Sum-of-squares compilation of matrix-model dynamics for NISQ and fault-tolerant hardware",
+      "input_n_2q": 48,
+      "input_depth": 136
+    },
+    {
+      "file": "arxiv2610.04731_free_abs_value_q3_7.qasm",
+      "arxiv_id": "2610.04731v1",
+      "submitted": "2026-10-03",
+      "primary_category": "quant-ph",
+      "category": "arithmetic",
+      "n_qubits": 7,
+      "n_2q": 6,
+      "n_ccx": 0,
+      "depth": 6,
+      "title": "Sum-of-squares compilation of matrix-model dynamics for NISQ and fault-tolerant hardware",
+      "input_n_2q": 6,
+      "input_depth": 10
+    },
+    {
+      "file": "arxiv2610.03686_aim_onebody_target_action_6.qasm",
+      "arxiv_id": "2610.03686v2",
+      "submitted": "2026-10-02",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 6,
+      "n_2q": 6,
+      "n_ccx": 0,
+      "depth": 4,
+      "title": "Efficient Block Encoding of Structured Hamiltonians by Separating Where and What",
+      "input_n_2q": 6,
+      "input_depth": 8
+    },
+    {
+      "file": "arxiv2610.03686_complementary_pair_cswap_network_n5_10.qasm",
+      "arxiv_id": "2610.03686v2",
+      "submitted": "2026-10-02",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 10,
+      "n_2q": 10,
+      "n_ccx": 5,
+      "depth": 9,
+      "title": "Efficient Block Encoding of Structured Hamiltonians by Separating Where and What",
+      "input_n_2q": 40,
+      "input_depth": 76
+    },
+    {
+      "file": "arxiv2610.03686_cswap_swap_tree_10leaf_14.qasm",
+      "arxiv_id": "2610.03686v2",
+      "submitted": "2026-10-02",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 14,
+      "n_2q": 18,
+      "n_ccx": 9,
+      "depth": 15,
+      "title": "Efficient Block Encoding of Structured Hamiltonians by Separating Where and What",
+      "input_n_2q": 72,
+      "input_depth": 144
+    },
+    {
+      "file": "arxiv2610.01446_off_diagonal_ansatz_layer_n4_4.qasm",
+      "arxiv_id": "2610.01446v1",
+      "submitted": "2026-10-01",
+      "primary_category": "quant-ph",
+      "category": "ansatz",
+      "n_qubits": 4,
+      "n_2q": 12,
+      "n_ccx": 0,
+      "depth": 20,
+      "title": "Unflattening by Flattening -- How Input Distributions Shape Output Variance in Angle-Encoded Circuits",
+      "input_n_2q": 12,
+      "input_depth": 43
+    },
+    {
+      "file": "arxiv2610.01446_matchgate_ansatz_layer_n4_4.qasm",
+      "arxiv_id": "2610.01446v1",
+      "submitted": "2026-10-01",
+      "primary_category": "quant-ph",
+      "category": "ansatz",
+      "n_qubits": 4,
+      "n_2q": 6,
+      "n_ccx": 0,
+      "depth": 11,
+      "title": "Unflattening by Flattening -- How Input Distributions Shape Output Variance in Angle-Encoded Circuits",
+      "input_n_2q": 6,
+      "input_depth": 18
+    },
+    {
+      "file": "arxiv2610.00579_shift_basis_unitary_3.qasm",
+      "arxiv_id": "2610.00579v1",
+      "submitted": "2026-09-30",
+      "primary_category": "quant-ph",
+      "category": "other",
+      "n_qubits": 3,
+      "n_2q": 0,
+      "n_ccx": 3,
+      "depth": 17,
+      "title": "Characterizing unitaries via quasi-process functions",
+      "input_n_2q": 18,
+      "input_depth": 73
+    },
+    {
+      "file": "arxiv2610.00547_faq_running_example_c3_3.qasm",
+      "arxiv_id": "2610.00547v1",
+      "submitted": "2026-09-30",
+      "primary_category": "quant-ph",
+      "category": "other",
+      "n_qubits": 3,
+      "n_2q": 6,
+      "n_ccx": 0,
+      "depth": 10,
+      "title": "Unifying and Extending Strong Simulation of Quantum Circuits",
+      "input_n_2q": 6,
+      "input_depth": 10
+    },
+    {
+      "file": "arxiv2609.21153_periodic_shift_increment_4q_4.qasm",
+      "arxiv_id": "2609.21153v1",
+      "submitted": "2026-09-17",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 4,
+      "n_2q": 15,
+      "n_ccx": 1,
+      "depth": 29,
+      "title": "Shock-Capturing Quantum Algorithm for the Linear Advection Operator",
+      "input_n_2q": 21,
+      "input_depth": 71
+    },
+    {
+      "file": "arxiv2609.16721_d2q5_sbm_amplitude_encoding_3.qasm",
+      "arxiv_id": "2609.16721v1",
+      "submitted": "2026-09-15",
+      "primary_category": "physics.flu-dyn",
+      "category": "state_prep",
+      "n_qubits": 3,
+      "n_2q": 18,
+      "n_ccx": 0,
+      "depth": 32,
+      "title": "Rotation Collision based Quantum Lattice Boltzmann Methods",
+      "input_n_2q": 20,
+      "input_depth": 173
+    },
+    {
+      "file": "arxiv2609.08233_global_cz_16_16.qasm",
+      "arxiv_id": "2609.08233v1",
+      "submitted": "2026-09-08",
+      "primary_category": "quant-ph",
+      "category": "other",
+      "n_qubits": 16,
+      "n_2q": 120,
+      "n_ccx": 0,
+      "depth": 29,
+      "title": "Transversal Fanout for Fault Tolerant Distributed Quantum Computing: Analysis and Application",
+      "input_n_2q": 120,
+      "input_depth": 29
+    },
+    {
+      "file": "arxiv2609.06179_d2q4_lgca_collision_5.qasm",
+      "arxiv_id": "2609.06179v1",
+      "submitted": "2026-09-05",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 5,
+      "n_2q": 6,
+      "n_ccx": 5,
+      "depth": 9,
+      "title": "Quantum lattice Boltzmann method via density-matrix encoding for fluid simulation with wall boundary conditions",
+      "input_n_2q": 36,
+      "input_depth": 107
+    },
+    {
+      "file": "arxiv2609.03583_qft5_parity_twine_linear_dcnot_5.qasm",
+      "arxiv_id": "2609.03583v1",
+      "submitted": "2026-09-03",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 5,
+      "n_2q": 24,
+      "n_ccx": 0,
+      "depth": 23,
+      "title": "Optimizing Atom Transport, Gate-Count and Depth with Parity Twine",
+      "input_n_2q": 24,
+      "input_depth": 45
+    },
+    {
+      "file": "arxiv2609.01904_incrementer_shift_3q_3.qasm",
+      "arxiv_id": "2609.01904v1",
+      "submitted": "2026-09-01",
+      "primary_category": "quant-ph",
+      "category": "arithmetic",
+      "n_qubits": 3,
+      "n_2q": 1,
+      "n_ccx": 1,
+      "depth": 3,
+      "title": "Quantum Circuit and Tensor Network Implementation of the 2D Acoustic Wave Equation",
+      "input_n_2q": 7,
+      "input_depth": 24
+    },
+    {
+      "file": "arxiv2608.20443_quantum_switch_fredkin_wiring_6.qasm",
+      "arxiv_id": "2608.20443v3",
+      "submitted": "2026-08-20",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 6,
+      "n_2q": 8,
+      "n_ccx": 4,
+      "depth": 9,
+      "title": "Granthi: Higher-Order Quantum Programming via Unitary Wiring",
+      "input_n_2q": 32,
+      "input_depth": 79
+    },
+    {
+      "file": "arxiv2608.17136_coin_controlled_increment_3q_4.qasm",
+      "arxiv_id": "2608.17136v2",
+      "submitted": "2026-08-17",
+      "primary_category": "quant-ph",
+      "category": "arithmetic",
+      "n_qubits": 4,
+      "n_2q": 15,
+      "n_ccx": 1,
+      "depth": 28,
+      "title": "Gate-level Implementation and Resource Analysis of Lackadaisical Quantum Walk Search",
+      "input_n_2q": 21,
+      "input_depth": 68
+    },
+    {
+      "file": "arxiv2608.11733_double_excitation_12cx_depth7_relabel_4.qasm",
+      "arxiv_id": "2608.11733v3",
+      "submitted": "2026-08-12",
+      "primary_category": "quant-ph",
+      "category": "decomposition",
+      "n_qubits": 4,
+      "n_2q": 12,
+      "n_ccx": 0,
+      "depth": 17,
+      "title": "A 12-CNOT Double Qubit Excitation Gate",
+      "input_n_2q": 12,
+      "input_depth": 32
+    },
+    {
+      "file": "arxiv2608.11733_double_excitation_12cx_4.qasm",
+      "arxiv_id": "2608.11733v3",
+      "submitted": "2026-08-12",
+      "primary_category": "quant-ph",
+      "category": "decomposition",
+      "n_qubits": 4,
+      "n_2q": 12,
+      "n_ccx": 0,
+      "depth": 17,
+      "title": "A 12-CNOT Double Qubit Excitation Gate",
+      "input_n_2q": 12,
+      "input_depth": 30
+    },
+    {
+      "file": "arxiv2608.11733_double_excitation_c3ry_4.qasm",
+      "arxiv_id": "2608.11733v3",
+      "submitted": "2026-08-12",
+      "primary_category": "quant-ph",
+      "category": "decomposition",
+      "n_qubits": 4,
+      "n_2q": 26,
+      "n_ccx": 0,
+      "depth": 32,
+      "title": "A 12-CNOT Double Qubit Excitation Gate",
+      "input_n_2q": 26,
+      "input_depth": 176
+    },
+    {
+      "file": "arxiv2608.09578_highest_bit_const_adder_uncompute_6.qasm",
+      "arxiv_id": "2608.09578v2",
+      "submitted": "2026-08-10",
+      "primary_category": "cs.PL",
+      "category": "arithmetic",
+      "n_qubits": 6,
+      "n_2q": 5,
+      "n_ccx": 6,
+      "depth": 11,
+      "title": "Quantum Uncomputation of Clean and Dirty Ancilla Qubits",
+      "input_n_2q": 41,
+      "input_depth": 116
+    },
+    {
+      "file": "arxiv2608.09578_highest_bit_const_adder_dirty_7.qasm",
+      "arxiv_id": "2608.09578v2",
+      "submitted": "2026-08-10",
+      "primary_category": "cs.PL",
+      "category": "arithmetic",
+      "n_qubits": 7,
+      "n_2q": 4,
+      "n_ccx": 4,
+      "depth": 9,
+      "title": "Quantum Uncomputation of Clean and Dirty Ancilla Qubits",
+      "input_n_2q": 28,
+      "input_depth": 78
+    },
+    {
+      "file": "arxiv2608.09578_mch_dirty_ancilla_9.qasm",
+      "arxiv_id": "2608.09578v2",
+      "submitted": "2026-08-10",
+      "primary_category": "cs.PL",
+      "category": "decomposition",
+      "n_qubits": 9,
+      "n_2q": 0,
+      "n_ccx": 6,
+      "depth": 14,
+      "title": "Quantum Uncomputation of Clean and Dirty Ancilla Qubits",
+      "input_n_2q": 36,
+      "input_depth": 77
+    },
+    {
+      "file": "arxiv2608.09509_three_photon_bs_unit_gray_4.qasm",
+      "arxiv_id": "2608.09509v1",
+      "submitted": "2026-08-10",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 4,
+      "n_2q": 5,
+      "n_ccx": 19,
+      "depth": 46,
+      "title": "Gate-based emulation of boson sampling using photonic qubits",
+      "input_n_2q": 120,
+      "input_depth": 409
+    },
+    {
+      "file": "arxiv2608.09509_boson_sampling_optimized_1010_4.qasm",
+      "arxiv_id": "2608.09509v1",
+      "submitted": "2026-08-10",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 4,
+      "n_2q": 4,
+      "n_ccx": 1,
+      "depth": 13,
+      "title": "Gate-based emulation of boson sampling using photonic qubits",
+      "input_n_2q": 10,
+      "input_depth": 34
+    },
+    {
+      "file": "arxiv2608.09509_boson_sampling_4mode_2photon_5.qasm",
+      "arxiv_id": "2608.09509v1",
+      "submitted": "2026-08-10",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 5,
+      "n_2q": 9,
+      "n_ccx": 12,
+      "depth": 57,
+      "title": "Gate-based emulation of boson sampling using photonic qubits",
+      "input_n_2q": 81,
+      "input_depth": 234
+    },
+    {
+      "file": "arxiv2608.06570_qlb_streaming_increment_3bit_3.qasm",
+      "arxiv_id": "2608.06570v2",
+      "submitted": "2026-08-06",
+      "primary_category": "quant-ph",
+      "category": "arithmetic",
+      "n_qubits": 3,
+      "n_2q": 1,
+      "n_ccx": 1,
+      "depth": 3,
+      "title": "Exact quantum circuits for a lattice Boltzmann realization of the Dirac equation",
+      "input_n_2q": 7,
+      "input_depth": 24
+    },
+    {
+      "file": "arxiv2608.03962_poor_mans_cat_parity_sampler_9.qasm",
+      "arxiv_id": "2608.03962v1",
+      "submitted": "2026-08-04",
+      "primary_category": "quant-ph",
+      "category": "state_prep",
+      "n_qubits": 9,
+      "n_2q": 8,
+      "n_ccx": 0,
+      "depth": 4,
+      "title": "Separating quantum circuits from classical LLMs",
+      "input_n_2q": 8,
+      "input_depth": 6
+    },
+    {
+      "file": "arxiv2607.28499_wave2d_bright_flux_rotation_Rx_5.qasm",
+      "arxiv_id": "2607.28499v2",
+      "submitted": "2026-07-30",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 5,
+      "n_2q": 36,
+      "n_ccx": 0,
+      "depth": 72,
+      "title": "Structure-Preserving Quantum Simulation of Wave Equations on a Trapped-Ion Processor",
+      "input_n_2q": 40,
+      "input_depth": 340
+    },
+    {
+      "file": "arxiv2607.28499_wave2d_givens_transform_G_6.qasm",
+      "arxiv_id": "2607.28499v2",
+      "submitted": "2026-07-30",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 6,
+      "n_2q": 96,
+      "n_ccx": 0,
+      "depth": 136,
+      "title": "Structure-Preserving Quantum Simulation of Wave Equations on a Trapped-Ion Processor",
+      "input_n_2q": 96,
+      "input_depth": 816
+    },
+    {
+      "file": "arxiv2607.28499_wave2d_phase_transform_P_8.qasm",
+      "arxiv_id": "2607.28499v2",
+      "submitted": "2026-07-30",
+      "primary_category": "quant-ph",
+      "category": "simulation",
+      "n_qubits": 8,
+      "n_2q": 96,
+      "n_ccx": 0,
+      "depth": 166,
+      "title": "Structure-Preserving Quantum Simulation of Wave Equations on a Trapped-Ion Processor",
+      "input_n_2q": 104,
+      "input_depth": 343
+    },
+    {
+      "file": "arxiv2607.27915_mvc_constrained_walk_4vertex_4.qasm",
+      "arxiv_id": "2607.27915v1",
+      "submitted": "2026-07-30",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 4,
+      "n_2q": 56,
+      "n_ccx": 0,
+      "depth": 89,
+      "title": "Iterative quantum algorithms for the minimum vertex cover problem based on continuous-time quantum walks",
+      "input_n_2q": 56,
+      "input_depth": 432
+    },
+    {
+      "file": "arxiv2607.27247_harmonic_frame_povm_naimark_3.qasm",
+      "arxiv_id": "2607.27247v1",
+      "submitted": "2026-07-28",
+      "primary_category": "quant-ph",
+      "category": "algorithm",
+      "n_qubits": 3,
+      "n_2q": 7,
+      "n_ccx": 0,
+      "depth": 13,
+      "title": "Designing tight frames for quantum computing",
+      "input_n_2q": 10,
+      "input_depth": 31
+    },
+    {
+      "file": "arxiv2607.20943_vqc_ry_rz_cz_full_4.qasm",
+      "arxiv_id": "2607.20943v1",
+      "submitted": "2026-07-23",
+      "primary_category": "quant-ph",
+      "category": "ansatz",
+      "n_qubits": 4,
+      "n_2q": 6,
+      "n_ccx": 0,
+      "depth": 9,
+      "title": "An Analytically Trained Variational Surrogate for Quantum Phase Estimation on NISQ Hardware",
+      "input_n_2q": 6,
+      "input_depth": 17
+    },
+    {
+      "file": "arxiv2607.16800_hea_ryrzrx_cnot_ring_n4_d2_4.qasm",
+      "arxiv_id": "2607.16800v2",
+      "submitted": "2026-07-18",
+      "primary_category": "quant-ph",
+      "category": "ansatz",
+      "n_qubits": 4,
+      "n_2q": 8,
+      "n_ccx": 0,
+      "depth": 14,
+      "title": "Identity-Paired Progressive Depth Training: When Trainability Persists Beyond Expressibility",
+      "input_n_2q": 8,
+      "input_depth": 35
+    },
+    {
+      "file": "arxiv2607.11665_index_transposition_v3_4.qasm",
+      "arxiv_id": "2607.11665v1",
+      "submitted": "2026-07-13",
+      "primary_category": "cs.PL",
+      "category": "other",
+      "n_qubits": 4,
+      "n_2q": 42,
+      "n_ccx": 0,
+      "depth": 80,
+      "title": "The Time-Space Complexity of Checking Multiple Assertions in Quantum Programs",
+      "input_n_2q": 42,
+      "input_depth": 154
+    },
+    {
+      "file": "arxiv2607.09976_vqe_style_diagnostic_kernel_4.qasm",
+      "arxiv_id": "2607.09976v1",
+      "submitted": "2026-07-10",
+      "primary_category": "quant-ph",
+      "category": "ansatz",
+      "n_qubits": 4,
+      "n_2q": 2,
+      "n_ccx": 4,
+      "depth": 7,
+      "title": "GPU-Accelerated Host-Aware Dead-Measurement Detection in Hybrid Quantum--Classical Programs: Full Version",
+      "input_n_2q": 26,
+      "input_depth": 85
+    },
+    {
+      "file": "arxiv2607.06230_full_entangler_pqc_layer_4.qasm",
+      "arxiv_id": "2607.06230v1",
+      "submitted": "2026-07-07",
+      "primary_category": "quant-ph",
+      "category": "ansatz",
+      "n_qubits": 4,
+      "n_2q": 6,
+      "n_ccx": 0,
+      "depth": 8,
+      "title": "Entanglement as a Structural Complexity Axis: A PAC-Bayesian View of Generalization in Quantum Policies and Value Functions",
+      "input_n_2q": 6,
+      "input_depth": 22
+    },
+    {
+      "file": "arxiv2607.01180_cz02_routed_transpiled_3.qasm",
+      "arxiv_id": "2607.01180v1",
+      "submitted": "2026-07-01",
+      "primary_category": "quant-ph",
+      "category": "decomposition",
+      "n_qubits": 3,
+      "n_2q": 7,
+      "n_ccx": 0,
+      "depth": 13,
+      "title": "Non-Clifford Benchmarking via Ensemble Feature Selection",
+      "input_n_2q": 7,
+      "input_depth": 25
+    }
+  ]
+}

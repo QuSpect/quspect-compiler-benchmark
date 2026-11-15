@@ -1,0 +1,16 @@
+630 cases, 0 differ
+qasm O1 done 2026-11-08 01:04:31 PST
+630 cases, 0 differ
+qasm O2 done 2026-11-08 01:05:41 PST
+630 cases, 0 differ
+qasm O3 done 2026-11-08 01:32:44 PST
+[comparison failed: compilation/results/20261108-010401_final-ablation-bitident/dig_full_O3_ref.json had not been written yet (FileNotFoundError); repeated below]
+full O3 done 2026-11-08 01:43:50 PST
+80 cases, 0 differ
+large_std O3 done 2026-11-08 01:51:02 PST
+825 cases, 0 differ
+arxiv O3 done 2026-11-08 01:56:41 PST
+785 cases, 0 differ
+devset O3 done 2026-11-08 02:06:16 PST
+476 cases, 0 differ
+full O3 done 2026-11-08 02:12:26 PST

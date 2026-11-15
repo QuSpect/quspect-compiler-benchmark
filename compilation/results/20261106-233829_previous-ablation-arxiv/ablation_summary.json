@@ -1,0 +1,883 @@
+{
+ "result_dir": "20261106-233829_previous-ablation-arxiv",
+ "baseline_cases": 275,
+ "status": {
+  "quspect_O3": {
+   "ok": 825
+  },
+  "quspect_O3_no_approx": {
+   "ok": 825
+  },
+  "quspect_O3_no_comm": {
+   "ok": 825
+  },
+  "quspect_O3_no_kendall": {
+   "ok": 825
+  },
+  "quspect_O3_no_lns": {
+   "ok": 825
+  },
+  "quspect_O3_no_mirror": {
+   "ok": 825
+  },
+  "quspect_O3_no_orient": {
+   "ok": 825
+  },
+  "quspect_O3_no_phase": {
+   "ok": 825
+  },
+  "quspect_O3_no_qap": {
+   "ok": 825
+  },
+  "quspect_O3_no_qsd": {
+   "ok": 825
+  },
+  "quspect_O3_no_rollout": {
+   "ok": 825
+  },
+  "quspect_O3_no_sched": {
+   "ok": 825
+  },
+  "quspect_O3_no_select": {
+   "ok": 825
+  },
+  "quspect_O3_no_stab": {
+   "ok": 825
+  },
+  "quspect_O3_no_vf2": {
+   "ok": 825
+  }
+ },
+ "configs": {
+  "approx": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "n_1q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7873718981151342,
+    "depth": 0.6690909957826603
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_highest_bit_const_adder_uncompute_6|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "comm": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0121819360417943,
+    "better": 2,
+    "same": 234,
+    "worse": 39
+   },
+   "depth": {
+    "ratio": 0.9978747626563498,
+    "better": 29,
+    "same": 226,
+    "worse": 20
+   },
+   "depth_2q": {
+    "ratio": 1.008515082709057,
+    "better": 11,
+    "same": 235,
+    "worse": 29
+   },
+   "n_1q": {
+    "ratio": 1.0036373389069395,
+    "better": 22,
+    "same": 223,
+    "worse": 30
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7969636122190789,
+    "depth": 0.6676690186121228
+   },
+   "top_worse": [
+    [
+     "arxiv2607.06230_full_entangler_pqc_layer_4|heavy_hex_d3",
+     1.25
+    ],
+    [
+     "arxiv2607.20943_vqc_ry_rz_cz_full_4|heavy_hex_d3",
+     1.25
+    ],
+    [
+     "arxiv2609.08233_global_cz_16_16|grid_4x4",
+     1.467455621301775
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.28499_wave2d_bright_flux_rotation_Rx_5|grid_2x3",
+     0.98
+    ],
+    [
+     "arxiv2607.27915_mvc_constrained_walk_4vertex_4|heavy_hex_d3",
+     0.9852941176470589
+    ],
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ]
+   ]
+  },
+  "kendall": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "n_1q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7873718981151342,
+    "depth": 0.6690909957826603
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_highest_bit_const_adder_uncompute_6|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "lns": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0069056514881922,
+    "better": 0,
+    "same": 250,
+    "worse": 25
+   },
+   "depth": {
+    "ratio": 1.0064362230262804,
+    "better": 7,
+    "same": 245,
+    "worse": 23
+   },
+   "depth_2q": {
+    "ratio": 1.006680846381003,
+    "better": 2,
+    "same": 250,
+    "worse": 23
+   },
+   "n_1q": {
+    "ratio": 1.0053965227269688,
+    "better": 6,
+    "same": 245,
+    "worse": 24
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7928092140351137,
+    "depth": 0.6733974146563936
+   },
+   "top_worse": [
+    [
+     "arxiv2607.28499_wave2d_givens_transform_G_6|grid_2x3",
+     1.1666666666666667
+    ],
+    [
+     "arxiv2607.27915_mvc_constrained_walk_4vertex_4|line_4",
+     1.2191780821917808
+    ],
+    [
+     "arxiv2607.11665_index_transposition_v3_4|line_4",
+     1.271186440677966
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|line_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "mirror": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 0.9994748018060408,
+    "better": 12,
+    "same": 248,
+    "worse": 15
+   },
+   "depth": {
+    "ratio": 1.0004288705865094,
+    "better": 21,
+    "same": 230,
+    "worse": 24
+   },
+   "depth_2q": {
+    "ratio": 1.0008389534161046,
+    "better": 12,
+    "same": 247,
+    "worse": 16
+   },
+   "n_1q": {
+    "ratio": 0.9969782701292401,
+    "better": 19,
+    "same": 233,
+    "worse": 23
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7869583718162699,
+    "depth": 0.6693779492304497
+   },
+   "top_worse": [
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.037037037037037
+    ],
+    [
+     "arxiv2609.03583_qft5_parity_twine_linear_dcnot_5|grid_2x3",
+     1.05
+    ],
+    [
+     "arxiv2608.09509_boson_sampling_4mode_2photon_5|heavy_hex_d3",
+     1.053763440860215
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2610.05222_bcfe_bell_part_3q_6|heavy_hex_d3",
+     0.875
+    ],
+    [
+     "arxiv2607.28499_wave2d_givens_transform_G_6|ring_6",
+     0.9084507042253521
+    ],
+    [
+     "arxiv2608.11733_double_excitation_12cx_4|grid_2x2",
+     0.9333333333333333
+    ]
+   ]
+  },
+  "orient": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "n_1q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7873718981151342,
+    "depth": 0.6690909957826603
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_highest_bit_const_adder_uncompute_6|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "phase": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0097510159485008,
+    "better": 0,
+    "same": 265,
+    "worse": 10
+   },
+   "depth": {
+    "ratio": 1.0128153965024722,
+    "better": 10,
+    "same": 229,
+    "worse": 36
+   },
+   "depth_2q": {
+    "ratio": 1.0106614675736214,
+    "better": 0,
+    "same": 266,
+    "worse": 9
+   },
+   "n_1q": {
+    "ratio": 1.0145942107259889,
+    "better": 5,
+    "same": 231,
+    "worse": 39
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7950495740510561,
+    "depth": 0.677665662189849
+   },
+   "top_worse": [
+    [
+     "arxiv2607.28499_wave2d_phase_transform_P_8|heavy_hex_d3",
+     1.553191489361702
+    ],
+    [
+     "arxiv2607.28499_wave2d_phase_transform_P_8|grid_2x4",
+     1.68
+    ],
+    [
+     "arxiv2607.28499_wave2d_phase_transform_P_8|full_8",
+     1.7333333333333334
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "qap": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0004846632704523,
+    "better": 1,
+    "same": 270,
+    "worse": 4
+   },
+   "depth": {
+    "ratio": 1.0008620963772799,
+    "better": 6,
+    "same": 258,
+    "worse": 11
+   },
+   "depth_2q": {
+    "ratio": 1.00057919121033,
+    "better": 3,
+    "same": 268,
+    "worse": 4
+   },
+   "n_1q": {
+    "ratio": 1.0006897150204312,
+    "better": 6,
+    "same": 264,
+    "worse": 5
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7877535083543369,
+    "depth": 0.669667816706195
+   },
+   "top_worse": [
+    [
+     "arxiv2607.28499_wave2d_bright_flux_rotation_Rx_5|line_5",
+     1.0169491525423728
+    ],
+    [
+     "arxiv2607.28499_wave2d_bright_flux_rotation_Rx_5|ring_5",
+     1.0185185185185186
+    ],
+    [
+     "arxiv2610.00547_faq_running_example_c3_3|heavy_hex_d3",
+     1.1111111111111112
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2610.33188_hamming_weight_one_hot_counter_7|heavy_hex_d3",
+     0.9841269841269841
+    ],
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.04731_free_abs_value_q3_7|grid_2x4",
+     1.0
+    ]
+   ]
+  },
+  "qsd": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0268466223937505,
+    "better": 1,
+    "same": 250,
+    "worse": 24
+   },
+   "depth": {
+    "ratio": 1.0228129040103253,
+    "better": 9,
+    "same": 250,
+    "worse": 16
+   },
+   "depth_2q": {
+    "ratio": 1.0312890691155931,
+    "better": 1,
+    "same": 250,
+    "worse": 24
+   },
+   "n_1q": {
+    "ratio": 1.0045003822384382,
+    "better": 15,
+    "same": 250,
+    "worse": 10
+   },
+   "vs_qiskit": {
+    "n_2q": 0.8085101741472819,
+    "depth": 0.6843549044436231
+   },
+   "top_worse": [
+    [
+     "arxiv2609.16721_d2q5_sbm_amplitude_encoding_3|heavy_hex_d3",
+     2.2
+    ],
+    [
+     "arxiv2609.16721_d2q5_sbm_amplitude_encoding_3|full_3",
+     2.25
+    ],
+    [
+     "arxiv2609.16721_d2q5_sbm_amplitude_encoding_3|ring_3",
+     2.25
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|line_4",
+     0.9953051643192489
+    ],
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|grid_3x4",
+     1.0
+    ]
+   ]
+  },
+  "rollout": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "n_1q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7873718981151342,
+    "depth": 0.6690909957826603
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_highest_bit_const_adder_uncompute_6|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "sched": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.091935078285486,
+    "better": 0,
+    "same": 44,
+    "worse": 231
+   },
+   "depth_2q": {
+    "ratio": 1.0460247167540018,
+    "better": 0,
+    "same": 181,
+    "worse": 94
+   },
+   "n_1q": {
+    "ratio": 0.9979726470104145,
+    "better": 4,
+    "same": 268,
+    "worse": 3
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7873718981151342,
+    "depth": 0.730603928860053
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_highest_bit_const_adder_uncompute_6|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "select": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0252895630421863,
+    "better": 0,
+    "same": 207,
+    "worse": 68
+   },
+   "depth": {
+    "ratio": 1.0064973002217323,
+    "better": 39,
+    "same": 190,
+    "worse": 46
+   },
+   "depth_2q": {
+    "ratio": 1.0189708240627213,
+    "better": 10,
+    "same": 218,
+    "worse": 47
+   },
+   "n_1q": {
+    "ratio": 1.0138012693107927,
+    "better": 30,
+    "same": 187,
+    "worse": 58
+   },
+   "vs_qiskit": {
+    "n_2q": 0.8072841893701629,
+    "depth": 0.6734382808579181
+   },
+   "top_worse": [
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.3
+    ],
+    [
+     "arxiv2609.08233_global_cz_16_16|heavy_hex_d3",
+     1.4394618834080717
+    ],
+    [
+     "arxiv2609.08233_global_cz_16_16|grid_4x4",
+     1.7514792899408285
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.01446_off_diagonal_ansatz_layer_n4_4|grid_2x2",
+     1.0
+    ],
+    [
+     "arxiv2610.01446_off_diagonal_ansatz_layer_n4_4|heavy_hex_d3",
+     1.0
+    ]
+   ]
+  },
+  "stab": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0060339085095602,
+    "better": 0,
+    "same": 251,
+    "worse": 24
+   },
+   "depth": {
+    "ratio": 1.0404080380876748,
+    "better": 10,
+    "same": 143,
+    "worse": 122
+   },
+   "depth_2q": {
+    "ratio": 1.0104015400009532,
+    "better": 3,
+    "same": 232,
+    "worse": 40
+   },
+   "n_1q": {
+    "ratio": 1.0545494816089664,
+    "better": 13,
+    "same": 123,
+    "worse": 139
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7921228281113597,
+    "depth": 0.6961276502243663
+   },
+   "top_worse": [
+    [
+     "arxiv2608.11733_double_excitation_c3ry_4|full_4",
+     1.1818181818181819
+    ],
+    [
+     "arxiv2607.28499_wave2d_givens_transform_G_6|full_6",
+     1.2307692307692308
+    ],
+    [
+     "arxiv2610.28349_truncated_beam_splitter_u1_block_4|full_4",
+     1.2352941176470589
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.01446_off_diagonal_ansatz_layer_n4_4|ring_4",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|full_6",
+     1.0
+    ]
+   ]
+  },
+  "vf2": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0001616558378819,
+    "better": 0,
+    "same": 274,
+    "worse": 1
+   },
+   "depth": {
+    "ratio": 0.9997966087130467,
+    "better": 1,
+    "same": 273,
+    "worse": 1
+   },
+   "depth_2q": {
+    "ratio": 0.999851745413658,
+    "better": 1,
+    "same": 273,
+    "worse": 1
+   },
+   "n_1q": {
+    "ratio": 1.0001677480282778,
+    "better": 0,
+    "same": 274,
+    "worse": 1
+   },
+   "vs_qiskit": {
+    "n_2q": 0.7874991813790486,
+    "depth": 0.6689549085039392
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|grid_3x3",
+     1.0454545454545454
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  }
+ },
+ "baseline_vs_qiskit": {
+  "n_2q": 0.7873718981151342,
+  "depth": 0.6690909957826603
+ }
+}

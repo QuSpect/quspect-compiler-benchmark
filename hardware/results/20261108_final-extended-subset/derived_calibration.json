@@ -1,0 +1,297 @@
+{
+ "note": "Values derived from calibration snapshots of the device that are not published. Only the results are provided; they cannot be recomputed from the files of this package.",
+ "definitions": {
+  "esp": "estimated success probability as in the main run (hardware.analyze.esp), for circuits whose success set is a single bit string; mean over the calibration snapshots at the start of each round",
+  "calibration_summary": "calibration snapshots of both backends at the start of each round, at the end of submission and after collection: how many distinct calibration updates / distinct sets of calibration metrics they contain"
+ },
+ "calibration_summary": {
+  "n_snapshots": 36,
+  "distinct_calibration_updates_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  },
+  "distinct_calibration_updates": 1,
+  "distinct_metric_sets_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  }
+ },
+ "circuits": {
+  "QZ01-repetition_code|adder8_a|qiskit_O3|s0": {
+   "esp": 0.4752845740969156,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|adder8_a|tket_O2|s0": {
+   "esp": 0.5277286019192521,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|adder8_b|qiskit_O3|s0": {
+   "esp": 0.4630303169502054,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|adder8_b|tket_O2|s0": {
+   "esp": 0.4942317006956692,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_a|qiskit_O3|s0": {
+   "esp": 0.7189097793070486,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_a|tket_O2|s0": {
+   "esp": 0.7539255089677362,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_a|qiskit_O3|s1": {
+   "esp": 0.7202605670592473,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_b|qiskit_O3|s0": {
+   "esp": 0.7185706373327826,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_b|tket_O2|s0": {
+   "esp": 0.7274018524056989,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_b|qiskit_O3|s1": {
+   "esp": 0.7170255382446794,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_a|qiskit_O3|s0": {
+   "esp": 0.6488884708477894,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_a|tket_O2|s0": {
+   "esp": 0.5601504301259838,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_a|qiskit_O3|s2": {
+   "esp": 0.6704832973485101,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_b|qiskit_O3|s0": {
+   "esp": 0.6794829622884594,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_b|tket_O2|s0": {
+   "esp": 0.543709032593603,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_b|qiskit_O3|s2": {
+   "esp": 0.6529997862784641,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_a|qiskit_O3|s0": {
+   "esp": 0.5747967161984083,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_a|tket_O2|s0": {
+   "esp": 0.5618423192556669,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_a|qiskit_O3|s1": {
+   "esp": 0.5845518352302969,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_a|qiskit_O3|s2": {
+   "esp": 0.5576426145107075,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_b|qiskit_O3|s0": {
+   "esp": 0.5615751364170388,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_b|tket_O2|s0": {
+   "esp": 0.5450160006870589,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_b|qiskit_O3|s1": {
+   "esp": 0.5693831762259531,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_b|qiskit_O3|s2": {
+   "esp": 0.545161640442381,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_a|qiskit_O3|s0": {
+   "esp": 0.7054258872597735,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_a|tket_O2|s0": {
+   "esp": 0.7401847359820769,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_a|qiskit_O3|s1": {
+   "esp": 0.7472619198618555,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_a|qiskit_O3|s2": {
+   "esp": 0.7451541721979787,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_b|qiskit_O3|s0": {
+   "esp": 0.7053379655720048,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_b|tket_O2|s0": {
+   "esp": 0.7384250522416047,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_b|qiskit_O3|s1": {
+   "esp": 0.7448180262525259,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_b|qiskit_O3|s2": {
+   "esp": 0.7461102184953995,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_a|qiskit_O3|s0": {
+   "esp": 0.7318226008691511,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_a|tket_O2|s0": {
+   "esp": 0.7190906843144971,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_a|qiskit_O3|s1": {
+   "esp": 0.7263153926074285,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_a|qiskit_O3|s2": {
+   "esp": 0.7521557154410835,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_b|qiskit_O3|s0": {
+   "esp": 0.7358153353663283,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_b|tket_O2|s0": {
+   "esp": 0.7152112136856442,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_b|qiskit_O3|s1": {
+   "esp": 0.7312683935689518,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_b|qiskit_O3|s2": {
+   "esp": 0.7510892746456971,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|hshift6_b|qiskit_O3|s0": {
+   "esp": 0.7621170537575496,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|hshift6_b|tket_O2|s0": {
+   "esp": 0.7854491908193594,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|hshift6_b|qiskit_O3|s1": {
+   "esp": 0.7599147943648222,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|hshift6_b|qiskit_O3|s2": {
+   "esp": 0.752317705770117,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|adder8_a|quspect_O3|s0": {
+   "esp": 0.6391480386419771,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_a|quspect_O3|s0": {
+   "esp": 0.6830150992134364,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_a|quspect_O3|s1": {
+   "esp": 0.6742565530190684,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_a|quspect_O3|s2": {
+   "esp": 0.6801540779302387,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|adder8_b|quspect_O3|s0": {
+   "esp": 0.6226688915221358,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_b|quspect_O3|s0": {
+   "esp": 0.6652282840302072,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_b|quspect_O3|s1": {
+   "esp": 0.6445915493034454,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|adder8_b|quspect_O3|s2": {
+   "esp": 0.6649058072306239,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_a|quspect_O3|s0": {
+   "esp": 0.9014372368252728,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_a|quspect_O3|s0": {
+   "esp": 0.9045626008999296,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_a|quspect_O3|s1": {
+   "esp": 0.8960133325934713,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|grover3_b|quspect_O3|s0": {
+   "esp": 0.9061536729760916,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_b|quspect_O3|s0": {
+   "esp": 0.9025351217420367,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|grover3_b|quspect_O3|s1": {
+   "esp": 0.8911713315822299,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_a|quspect_O3|s0": {
+   "esp": 0.7890463538619681,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_a|quspect_O3|s1": {
+   "esp": 0.7981542986611454,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_a|quspect_O3|s2": {
+   "esp": 0.7890710543405605,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_b|quspect_O3|s0": {
+   "esp": 0.7964826913888675,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_b|quspect_O3|s1": {
+   "esp": 0.8148149202014568,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|draper6_b|quspect_O3|s2": {
+   "esp": 0.7930754932806114,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_a|quspect_O3|s0": {
+   "esp": 0.7192152600722403,
+   "esp_distinct_values": 1
+  },
+  "QZ01-repetition_code|hshift6_b|quspect_O3|s0": {
+   "esp": 0.7307610218874477,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|hshift6_b|quspect_O3|s0": {
+   "esp": 0.7675810686160495,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|hshift6_b|quspect_O3|s1": {
+   "esp": 0.824235884956733,
+   "esp_distinct_values": 1
+  },
+  "QZ01-surface_code|hshift6_b|quspect_O3|s2": {
+   "esp": 0.7975088352031966,
+   "esp_distinct_values": 1
+  }
+ }
+}

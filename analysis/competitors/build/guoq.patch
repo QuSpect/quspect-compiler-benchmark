@@ -1,0 +1,13 @@
+diff --git a/src/main/java/qoptimizer/Bqskit.java b/src/main/java/qoptimizer/Bqskit.java
+index 6f8110a..7b6ddd0 100644
+--- a/src/main/java/qoptimizer/Bqskit.java
++++ b/src/main/java/qoptimizer/Bqskit.java
+@@ -21,7 +21,7 @@ public class Bqskit {
+     public static String socket(String circuit, int optLevel, double epsilon, String targetGateset) {
+         try {
+             // Specify the URL along with the query parameters
+-            String urlString = "http://localhost:8080/bqskit";
++            String urlString = "http://localhost:" + System.getenv().getOrDefault("GUOQ_RESYNTH_PORT", "8080") + "/bqskit";
+ 
+             Gson gson = new GsonBuilder().create();
+             HashMap<String, String> log = new HashMap<>();

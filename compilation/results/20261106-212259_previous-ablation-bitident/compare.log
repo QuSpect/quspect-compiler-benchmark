@@ -1,0 +1,18 @@
+630 cases written to dig_qasm_O3_ref.json (errors: 0)
+630 cases written to dig_qasm_O3_abl.json (errors: 0)
+630 cases, 0 differ
+630 cases written to dig_qasm_O2_ref.json (errors: 0)
+630 cases written to dig_qasm_O2_abl.json (errors: 0)
+630 cases, 0 differ
+630 cases written to dig_qasm_O1_ref.json (errors: 0)
+630 cases written to dig_qasm_O1_abl.json (errors: 0)
+630 cases, 0 differ
+476 cases written to dig_full_O3_ref.json (errors: 0)
+476 cases written to dig_full_O3_abl.json (errors: 0)
+476 cases, 0 differ
+825 cases written to dig_arxiv_O3_ref.json (errors: 0)
+825 cases written to dig_arxiv_O3_abl.json (errors: 0)
+825 cases, 0 differ
+80 cases written to dig_large_std_O3_ref.json (errors: 0)
+80 cases written to dig_large_std_O3_abl.json (errors: 0)
+80 cases, 0 differ

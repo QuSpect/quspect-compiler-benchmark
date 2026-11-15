@@ -1,0 +1,106 @@
+{
+ "config": "novalve_nodecay",
+ "params": {
+  "width": 128,
+  "ext_depth": 8,
+  "gamma": 0.7,
+  "w": 0.5,
+  "alpha": 3.0,
+  "iters": 2,
+  "decay": 0.0,
+  "identity": 0,
+  "cap": 3.0,
+  "env": {
+   "QS_BEAM_NO_VALVE": "1"
+  }
+ },
+ "argv": [
+  "128",
+  "8",
+  "0.7",
+  "0.5",
+  "3.0",
+  "2",
+  "0.0",
+  "0",
+  "3.0"
+ ],
+ "wall": 480.4,
+ "cases": [
+  {
+   "id": "qft_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 1822,
+   "final_swaps": 2587,
+   "counted": 2587,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 1.0,
+   "t_beam": 47.03,
+   "t_total": 48.06
+  },
+  {
+   "id": "random_50_line50",
+   "error": "AssertionError()",
+   "t_total": 480.24
+  },
+  {
+   "id": "heisenberg_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "counted": 0,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.16,
+   "t_beam": 0.21,
+   "t_total": 0.39
+  },
+  {
+   "id": "qft_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 724,
+   "final_swaps": 879,
+   "counted": 879,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.42,
+   "t_beam": 24.83,
+   "t_total": 25.26
+  },
+  {
+   "id": "heisenberg_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "counted": 0,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.14,
+   "t_beam": 0.2,
+   "t_total": 0.36
+  },
+  {
+   "id": "random_32_line32",
+   "error": "AssertionError()",
+   "t_total": 34.23
+  },
+  {
+   "id": "qaoa_50_line50",
+   "error": "AssertionError()",
+   "t_total": 13.82
+  },
+  {
+   "id": "qaoa_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 316,
+   "final_swaps": 308,
+   "counted": 308,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 6.8,
+   "t_total": 6.87
+  }
+ ]
+}

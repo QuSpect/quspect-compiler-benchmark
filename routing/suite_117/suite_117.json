@@ -1,0 +1,1174 @@
+{
+ "cases": [
+  {
+   "id": "custom_simon_16_q20",
+   "qasm3_path": "circuits/custom_simon_16.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 18,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 29
+  },
+  {
+   "id": "custom_simon_16_willow",
+   "qasm3_path": "circuits/custom_simon_16.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 24,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 29
+  },
+  {
+   "id": "custom_simon_16_heron_fez",
+   "qasm3_path": "circuits/custom_simon_16.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 60,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 29
+  },
+  {
+   "id": "mqt_ae_8_q20",
+   "qasm3_path": "circuits/mqt_ae_8.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 21,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 74
+  },
+  {
+   "id": "mqt_ae_8_willow",
+   "qasm3_path": "circuits/mqt_ae_8.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 42,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 74
+  },
+  {
+   "id": "mqt_ae_8_heron_fez",
+   "qasm3_path": "circuits/mqt_ae_8.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 84,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 74
+  },
+  {
+   "id": "mqt_bmw_quark_cardinality_16_q20",
+   "qasm3_path": "circuits/mqt_bmw_quark_cardinality_16.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 0,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 90
+  },
+  {
+   "id": "mqt_bmw_quark_cardinality_16_willow",
+   "qasm3_path": "circuits/mqt_bmw_quark_cardinality_16.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 90
+  },
+  {
+   "id": "mqt_bmw_quark_cardinality_16_heron_fez",
+   "qasm3_path": "circuits/mqt_bmw_quark_cardinality_16.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 90
+  },
+  {
+   "id": "mqt_grover_7_q20",
+   "qasm3_path": "circuits/mqt_grover_7.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 495,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 7,
+   "n2q": 984
+  },
+  {
+   "id": "mqt_grover_7_willow",
+   "qasm3_path": "circuits/mqt_grover_7.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 852,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 7,
+   "n2q": 984
+  },
+  {
+   "id": "mqt_grover_7_heron_fez",
+   "qasm3_path": "circuits/mqt_grover_7.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 1380,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 7,
+   "n2q": 984
+  },
+  {
+   "id": "mqt_hhl_6_q20",
+   "qasm3_path": "circuits/mqt_hhl_6.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 12,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 6,
+   "n2q": 60
+  },
+  {
+   "id": "mqt_hhl_6_willow",
+   "qasm3_path": "circuits/mqt_hhl_6.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 30,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 6,
+   "n2q": 60
+  },
+  {
+   "id": "mqt_hhl_6_heron_fez",
+   "qasm3_path": "circuits/mqt_hhl_6.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 42,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 6,
+   "n2q": 60
+  },
+  {
+   "id": "mqt_modular_adder_12_q20",
+   "qasm3_path": "circuits/mqt_modular_adder_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 48,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 83
+  },
+  {
+   "id": "mqt_modular_adder_12_willow",
+   "qasm3_path": "circuits/mqt_modular_adder_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 78,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 83
+  },
+  {
+   "id": "mqt_modular_adder_12_heron_fez",
+   "qasm3_path": "circuits/mqt_modular_adder_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 144,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 83
+  },
+  {
+   "id": "mqt_multiplier_12_q20",
+   "qasm3_path": "circuits/mqt_multiplier_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 225,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 376
+  },
+  {
+   "id": "mqt_multiplier_12_willow",
+   "qasm3_path": "circuits/mqt_multiplier_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 381,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 376
+  },
+  {
+   "id": "mqt_multiplier_12_heron_fez",
+   "qasm3_path": "circuits/mqt_multiplier_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 567,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 376
+  },
+  {
+   "id": "mqt_qpeexact_10_q20",
+   "qasm3_path": "circuits/mqt_qpeexact_10.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 39,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 98
+  },
+  {
+   "id": "mqt_qpeexact_10_willow",
+   "qasm3_path": "circuits/mqt_qpeexact_10.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 72,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 98
+  },
+  {
+   "id": "mqt_qpeexact_10_heron_fez",
+   "qasm3_path": "circuits/mqt_qpeexact_10.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 126,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 98
+  },
+  {
+   "id": "mqt_qpeinexact_12_q20",
+   "qasm3_path": "circuits/mqt_qpeinexact_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 78,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 147
+  },
+  {
+   "id": "mqt_qpeinexact_12_willow",
+   "qasm3_path": "circuits/mqt_qpeinexact_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 123,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 147
+  },
+  {
+   "id": "mqt_qpeinexact_12_heron_fez",
+   "qasm3_path": "circuits/mqt_qpeinexact_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 228,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 147
+  },
+  {
+   "id": "mqt_qwalk_8_q20",
+   "qasm3_path": "circuits/mqt_qwalk_8.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 1062,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 1758
+  },
+  {
+   "id": "mqt_qwalk_8_willow",
+   "qasm3_path": "circuits/mqt_qwalk_8.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 1665,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 1758
+  },
+  {
+   "id": "mqt_qwalk_8_heron_fez",
+   "qasm3_path": "circuits/mqt_qwalk_8.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 2796,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 1758
+  },
+  {
+   "id": "mqt_wstate_20_q20",
+   "qasm3_path": "circuits/mqt_wstate_20.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 0,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 20,
+   "n2q": 38
+  },
+  {
+   "id": "mqt_wstate_20_willow",
+   "qasm3_path": "circuits/mqt_wstate_20.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 3,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 20,
+   "n2q": 38
+  },
+  {
+   "id": "mqt_wstate_20_heron_fez",
+   "qasm3_path": "circuits/mqt_wstate_20.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 20,
+   "n2q": 38
+  },
+  {
+   "id": "qasmbench_bigadder_18_q20",
+   "qasm3_path": "circuits/qasmbench_bigadder_18.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 33,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 18,
+   "n2q": 130
+  },
+  {
+   "id": "qasmbench_bigadder_18_willow",
+   "qasm3_path": "circuits/qasmbench_bigadder_18.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 102,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 18,
+   "n2q": 130
+  },
+  {
+   "id": "qasmbench_bigadder_18_heron_fez",
+   "qasm3_path": "circuits/qasmbench_bigadder_18.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 138,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 18,
+   "n2q": 130
+  },
+  {
+   "id": "qasmbench_dnn_16_q20",
+   "qasm3_path": "circuits/qasmbench_dnn_16.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 0,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 384
+  },
+  {
+   "id": "qasmbench_dnn_16_willow",
+   "qasm3_path": "circuits/qasmbench_dnn_16.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 384
+  },
+  {
+   "id": "qasmbench_dnn_16_heron_fez",
+   "qasm3_path": "circuits/qasmbench_dnn_16.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 30,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 384
+  },
+  {
+   "id": "qasmbench_multiplier_15_q20",
+   "qasm3_path": "circuits/qasmbench_multiplier_15.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 81,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 15,
+   "n2q": 246
+  },
+  {
+   "id": "qasmbench_multiplier_15_willow",
+   "qasm3_path": "circuits/qasmbench_multiplier_15.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 219,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 15,
+   "n2q": 246
+  },
+  {
+   "id": "qasmbench_multiplier_15_heron_fez",
+   "qasm3_path": "circuits/qasmbench_multiplier_15.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 291,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 15,
+   "n2q": 246
+  },
+  {
+   "id": "qasmbench_qec9xz_17_q20",
+   "qasm3_path": "circuits/qasmbench_qec9xz_17.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 24,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 17,
+   "n2q": 32
+  },
+  {
+   "id": "qasmbench_qec9xz_17_willow",
+   "qasm3_path": "circuits/qasmbench_qec9xz_17.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 39,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 17,
+   "n2q": 32
+  },
+  {
+   "id": "qasmbench_qec9xz_17_heron_fez",
+   "qasm3_path": "circuits/qasmbench_qec9xz_17.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 78,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 17,
+   "n2q": 32
+  },
+  {
+   "id": "qasmbench_qf21_15_q20",
+   "qasm3_path": "circuits/qasmbench_qf21_15.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 48,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 15,
+   "n2q": 115
+  },
+  {
+   "id": "qasmbench_qf21_15_willow",
+   "qasm3_path": "circuits/qasmbench_qf21_15.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 96,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 15,
+   "n2q": 115
+  },
+  {
+   "id": "qasmbench_qf21_15_heron_fez",
+   "qasm3_path": "circuits/qasmbench_qf21_15.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 156,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 15,
+   "n2q": 115
+  },
+  {
+   "id": "qasmbench_qpe_9_q20",
+   "qasm3_path": "circuits/qasmbench_qpe_9.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 9,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 43
+  },
+  {
+   "id": "qasmbench_qpe_9_willow",
+   "qasm3_path": "circuits/qasmbench_qpe_9.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 27,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 43
+  },
+  {
+   "id": "qasmbench_qpe_9_heron_fez",
+   "qasm3_path": "circuits/qasmbench_qpe_9.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 39,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 43
+  },
+  {
+   "id": "qasmbench_qram_20_q20",
+   "qasm3_path": "circuits/qasmbench_qram_20.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 90,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 20,
+   "n2q": 136
+  },
+  {
+   "id": "qasmbench_qram_20_willow",
+   "qasm3_path": "circuits/qasmbench_qram_20.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 129,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 20,
+   "n2q": 136
+  },
+  {
+   "id": "qasmbench_qram_20_heron_fez",
+   "qasm3_path": "circuits/qasmbench_qram_20.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 192,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 20,
+   "n2q": 136
+  },
+  {
+   "id": "qasmbench_sat_11_q20",
+   "qasm3_path": "circuits/qasmbench_sat_11.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 72,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 11,
+   "n2q": 252
+  },
+  {
+   "id": "qasmbench_sat_11_willow",
+   "qasm3_path": "circuits/qasmbench_sat_11.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 216,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 11,
+   "n2q": 252
+  },
+  {
+   "id": "qasmbench_sat_11_heron_fez",
+   "qasm3_path": "circuits/qasmbench_sat_11.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 285,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 11,
+   "n2q": 252
+  },
+  {
+   "id": "qiskit_draper_adder_12_q20",
+   "qasm3_path": "circuits/qiskit_draper_adder_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 54,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 102
+  },
+  {
+   "id": "qiskit_draper_adder_12_willow",
+   "qasm3_path": "circuits/qiskit_draper_adder_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 81,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 102
+  },
+  {
+   "id": "qiskit_draper_adder_12_heron_fez",
+   "qasm3_path": "circuits/qiskit_draper_adder_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 132,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 102
+  },
+  {
+   "id": "qiskit_efficient_su2_circular_16_q20",
+   "qasm3_path": "circuits/qiskit_efficient_su2_circular_16.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 0,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 48
+  },
+  {
+   "id": "qiskit_efficient_su2_circular_16_willow",
+   "qasm3_path": "circuits/qiskit_efficient_su2_circular_16.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 48
+  },
+  {
+   "id": "qiskit_efficient_su2_circular_16_heron_fez",
+   "qasm3_path": "circuits/qiskit_efficient_su2_circular_16.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 75,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 48
+  },
+  {
+   "id": "qiskit_exact_reciprocal_7_q20",
+   "qasm3_path": "circuits/qiskit_exact_reciprocal_7.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 0,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 7,
+   "n2q": 64
+  },
+  {
+   "id": "qiskit_exact_reciprocal_7_willow",
+   "qasm3_path": "circuits/qiskit_exact_reciprocal_7.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 21,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 7,
+   "n2q": 64
+  },
+  {
+   "id": "qiskit_exact_reciprocal_7_heron_fez",
+   "qasm3_path": "circuits/qiskit_exact_reciprocal_7.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 45,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 7,
+   "n2q": 64
+  },
+  {
+   "id": "qiskit_excitation_preserving_10_q20",
+   "qasm3_path": "circuits/qiskit_excitation_preserving_10.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 0,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 36
+  },
+  {
+   "id": "qiskit_excitation_preserving_10_willow",
+   "qasm3_path": "circuits/qiskit_excitation_preserving_10.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 36
+  },
+  {
+   "id": "qiskit_excitation_preserving_10_heron_fez",
+   "qasm3_path": "circuits/qiskit_excitation_preserving_10.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 36
+  },
+  {
+   "id": "qiskit_graph_state_gnp_16_q20",
+   "qasm3_path": "circuits/qiskit_graph_state_gnp_16.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 15,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 27
+  },
+  {
+   "id": "qiskit_graph_state_gnp_16_willow",
+   "qasm3_path": "circuits/qiskit_graph_state_gnp_16.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 36,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 27
+  },
+  {
+   "id": "qiskit_graph_state_gnp_16_heron_fez",
+   "qasm3_path": "circuits/qiskit_graph_state_gnp_16.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 90,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 27
+  },
+  {
+   "id": "qiskit_heisenberg_2d_trotter_9_q20",
+   "qasm3_path": "circuits/qiskit_heisenberg_2d_trotter_9.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 18,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 288
+  },
+  {
+   "id": "qiskit_heisenberg_2d_trotter_9_willow",
+   "qasm3_path": "circuits/qiskit_heisenberg_2d_trotter_9.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 288
+  },
+  {
+   "id": "qiskit_heisenberg_2d_trotter_9_heron_fez",
+   "qasm3_path": "circuits/qiskit_heisenberg_2d_trotter_9.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 102,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 288
+  },
+  {
+   "id": "qiskit_hidden_linear_function_14_q20",
+   "qasm3_path": "circuits/qiskit_hidden_linear_function_14.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 69,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 14,
+   "n2q": 54
+  },
+  {
+   "id": "qiskit_hidden_linear_function_14_willow",
+   "qasm3_path": "circuits/qiskit_hidden_linear_function_14.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 102,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 14,
+   "n2q": 54
+  },
+  {
+   "id": "qiskit_hidden_linear_function_14_heron_fez",
+   "qasm3_path": "circuits/qiskit_hidden_linear_function_14.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 171,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 14,
+   "n2q": 54
+  },
+  {
+   "id": "qiskit_hrs_multiplier_13_q20",
+   "qasm3_path": "circuits/qiskit_hrs_multiplier_13.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 462,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 13,
+   "n2q": 1170
+  },
+  {
+   "id": "qiskit_hrs_multiplier_13_willow",
+   "qasm3_path": "circuits/qiskit_hrs_multiplier_13.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 741,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 13,
+   "n2q": 1170
+  },
+  {
+   "id": "qiskit_hrs_multiplier_13_heron_fez",
+   "qasm3_path": "circuits/qiskit_hrs_multiplier_13.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 882,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 13,
+   "n2q": 1170
+  },
+  {
+   "id": "qiskit_iqp_12_q20",
+   "qasm3_path": "circuits/qiskit_iqp_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 54,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 100
+  },
+  {
+   "id": "qiskit_iqp_12_willow",
+   "qasm3_path": "circuits/qiskit_iqp_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 84,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 100
+  },
+  {
+   "id": "qiskit_iqp_12_heron_fez",
+   "qasm3_path": "circuits/qiskit_iqp_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 144,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 100
+  },
+  {
+   "id": "qiskit_poly_pauli_rot_9_q20",
+   "qasm3_path": "circuits/qiskit_poly_pauli_rot_9.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 648,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 1472
+  },
+  {
+   "id": "qiskit_poly_pauli_rot_9_willow",
+   "qasm3_path": "circuits/qiskit_poly_pauli_rot_9.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 1023,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 1472
+  },
+  {
+   "id": "qiskit_poly_pauli_rot_9_heron_fez",
+   "qasm3_path": "circuits/qiskit_poly_pauli_rot_9.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 1419,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 9,
+   "n2q": 1472
+  },
+  {
+   "id": "qiskit_qaoa_sk_10_q20",
+   "qasm3_path": "circuits/qiskit_qaoa_sk_10.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 81,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 180
+  },
+  {
+   "id": "qiskit_qaoa_sk_10_willow",
+   "qasm3_path": "circuits/qiskit_qaoa_sk_10.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 132,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 180
+  },
+  {
+   "id": "qiskit_qaoa_sk_10_heron_fez",
+   "qasm3_path": "circuits/qiskit_qaoa_sk_10.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 228,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 180
+  },
+  {
+   "id": "qiskit_qpe_random_u_8_q20",
+   "qasm3_path": "circuits/qiskit_qpe_random_u_8.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 18,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 2172
+  },
+  {
+   "id": "qiskit_qpe_random_u_8_willow",
+   "qasm3_path": "circuits/qiskit_qpe_random_u_8.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 1158,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 2172
+  },
+  {
+   "id": "qiskit_qpe_random_u_8_heron_fez",
+   "qasm3_path": "circuits/qiskit_qpe_random_u_8.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 1185,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 8,
+   "n2q": 2172
+  },
+  {
+   "id": "qiskit_quantum_volume_12_q20",
+   "qasm3_path": "circuits/qiskit_quantum_volume_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 84,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 216
+  },
+  {
+   "id": "qiskit_quantum_volume_12_willow",
+   "qasm3_path": "circuits/qiskit_quantum_volume_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 114,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 216
+  },
+  {
+   "id": "qiskit_quantum_volume_12_heron_fez",
+   "qasm3_path": "circuits/qiskit_quantum_volume_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 213,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 216
+  },
+  {
+   "id": "qiskit_real_amplitudes_full_12_q20",
+   "qasm3_path": "circuits/qiskit_real_amplitudes_full_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 246,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 198
+  },
+  {
+   "id": "qiskit_real_amplitudes_full_12_willow",
+   "qasm3_path": "circuits/qiskit_real_amplitudes_full_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 345,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 198
+  },
+  {
+   "id": "qiskit_real_amplitudes_full_12_heron_fez",
+   "qasm3_path": "circuits/qiskit_real_amplitudes_full_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 522,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 198
+  },
+  {
+   "id": "qiskit_rgqft_multiplier_12_q20",
+   "qasm3_path": "circuits/qiskit_rgqft_multiplier_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 228,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 384
+  },
+  {
+   "id": "qiskit_rgqft_multiplier_12_willow",
+   "qasm3_path": "circuits/qiskit_rgqft_multiplier_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 402,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 384
+  },
+  {
+   "id": "qiskit_rgqft_multiplier_12_heron_fez",
+   "qasm3_path": "circuits/qiskit_rgqft_multiplier_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 504,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 384
+  },
+  {
+   "id": "qiskit_tfim_2d_trotter_12_q20",
+   "qasm3_path": "circuits/qiskit_tfim_2d_trotter_12.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 24,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 204
+  },
+  {
+   "id": "qiskit_tfim_2d_trotter_12_willow",
+   "qasm3_path": "circuits/qiskit_tfim_2d_trotter_12.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 0,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 204
+  },
+  {
+   "id": "qiskit_tfim_2d_trotter_12_heron_fez",
+   "qasm3_path": "circuits/qiskit_tfim_2d_trotter_12.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 198,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 12,
+   "n2q": 204
+  },
+  {
+   "id": "qiskit_vbe_adder_13_q20",
+   "qasm3_path": "circuits/qiskit_vbe_adder_13.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 9,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 13,
+   "n2q": 100
+  },
+  {
+   "id": "qiskit_vbe_adder_13_willow",
+   "qasm3_path": "circuits/qiskit_vbe_adder_13.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 69,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 13,
+   "n2q": 100
+  },
+  {
+   "id": "qiskit_vbe_adder_13_heron_fez",
+   "qasm3_path": "circuits/qiskit_vbe_adder_13.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 90,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 13,
+   "n2q": 100
+  },
+  {
+   "id": "qiskit_weighted_adder_16_q20",
+   "qasm3_path": "circuits/qiskit_weighted_adder_16.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 501,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 662
+  },
+  {
+   "id": "qiskit_weighted_adder_16_willow",
+   "qasm3_path": "circuits/qiskit_weighted_adder_16.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 717,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 662
+  },
+  {
+   "id": "qiskit_weighted_adder_16_heron_fez",
+   "qasm3_path": "circuits/qiskit_weighted_adder_16.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 1206,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 16,
+   "n2q": 662
+  },
+  {
+   "id": "qiskit_xy_dipolar_trotter_10_q20",
+   "qasm3_path": "circuits/qiskit_xy_dipolar_trotter_10.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 108,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 224
+  },
+  {
+   "id": "qiskit_xy_dipolar_trotter_10_willow",
+   "qasm3_path": "circuits/qiskit_xy_dipolar_trotter_10.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 156,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 224
+  },
+  {
+   "id": "qiskit_xy_dipolar_trotter_10_heron_fez",
+   "qasm3_path": "circuits/qiskit_xy_dipolar_trotter_10.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 270,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 224
+  },
+  {
+   "id": "qiskit_zz_feature_map_full_10_q20",
+   "qasm3_path": "circuits/qiskit_zz_feature_map_full_10.qasm",
+   "topology_path": "topologies/q20.json",
+   "original_cnot_added": 81,
+   "weight": 0.2,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 180
+  },
+  {
+   "id": "qiskit_zz_feature_map_full_10_willow",
+   "qasm3_path": "circuits/qiskit_zz_feature_map_full_10.qasm",
+   "topology_path": "topologies/willow.json",
+   "original_cnot_added": 132,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 180
+  },
+  {
+   "id": "qiskit_zz_feature_map_full_10_heron_fez",
+   "qasm3_path": "circuits/qiskit_zz_feature_map_full_10.qasm",
+   "topology_path": "topologies/heron_fez.json",
+   "original_cnot_added": 228,
+   "weight": 0.4,
+   "seed": 42,
+   "n_log": 10,
+   "n2q": 180
+  }
+ ]
+}

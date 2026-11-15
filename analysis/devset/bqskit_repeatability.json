@@ -1,0 +1,326 @@
+{
+ "result_dirs": {
+  "repeated": [
+   "20261108-075553_devset-bqskit",
+   "20261108-091321_devset-bqskit-small"
+  ],
+  "earlier": [
+   "20261030-031712_previous-qasm-cz-ext",
+   "20261030-024700_previous-full-ext"
+  ]
+ },
+ "repeated_runs": 217,
+ "different_two_qubit_count": 44,
+ "repeat_lower": 16,
+ "repeat_higher": 28,
+ "rows": [
+  {
+   "circuit": "adder_16",
+   "topology": "grid_4x4",
+   "seed": 1,
+   "n_2q_repeat": 159,
+   "n_2q_earlier": 157
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "grid_4x4",
+   "seed": 2,
+   "n_2q_repeat": 147,
+   "n_2q_earlier": 145
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "heavy_hex_d3",
+   "seed": 1,
+   "n_2q_repeat": 161,
+   "n_2q_earlier": 155
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "heavy_hex_d3",
+   "seed": 2,
+   "n_2q_repeat": 160,
+   "n_2q_earlier": 158
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "line_16",
+   "seed": 0,
+   "n_2q_repeat": 126,
+   "n_2q_earlier": 124
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "line_16",
+   "seed": 1,
+   "n_2q_repeat": 110,
+   "n_2q_earlier": 109
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "line_16",
+   "seed": 2,
+   "n_2q_repeat": 118,
+   "n_2q_earlier": 117
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "ring_16",
+   "seed": 0,
+   "n_2q_repeat": 126,
+   "n_2q_earlier": 124
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "ring_16",
+   "seed": 1,
+   "n_2q_repeat": 110,
+   "n_2q_earlier": 109
+  },
+  {
+   "circuit": "adder_16",
+   "topology": "ring_16",
+   "seed": 2,
+   "n_2q_repeat": 118,
+   "n_2q_earlier": 117
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "full_7",
+   "seed": 0,
+   "n_2q_repeat": 952,
+   "n_2q_earlier": 950
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "full_7",
+   "seed": 2,
+   "n_2q_repeat": 955,
+   "n_2q_earlier": 953
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "grid_2x4",
+   "seed": 0,
+   "n_2q_repeat": 1659,
+   "n_2q_earlier": 1594
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "grid_2x4",
+   "seed": 1,
+   "n_2q_repeat": 1626,
+   "n_2q_earlier": 1583
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "grid_2x4",
+   "seed": 2,
+   "n_2q_repeat": 1602,
+   "n_2q_earlier": 1625
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "ring_7",
+   "seed": 0,
+   "n_2q_repeat": 1869,
+   "n_2q_earlier": 1872
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "ring_7",
+   "seed": 1,
+   "n_2q_repeat": 1735,
+   "n_2q_earlier": 1756
+  },
+  {
+   "circuit": "mqt_grover_7",
+   "topology": "ring_7",
+   "seed": 2,
+   "n_2q_repeat": 1903,
+   "n_2q_earlier": 1848
+  },
+  {
+   "circuit": "qaoa_16",
+   "topology": "ring_16",
+   "seed": 0,
+   "n_2q_repeat": 304,
+   "n_2q_earlier": 305
+  },
+  {
+   "circuit": "qasmbench_multiplier_15",
+   "topology": "line_15",
+   "seed": 0,
+   "n_2q_repeat": 495,
+   "n_2q_earlier": 610
+  },
+  {
+   "circuit": "qasmbench_multiplier_15",
+   "topology": "line_15",
+   "seed": 1,
+   "n_2q_repeat": 466,
+   "n_2q_earlier": 472
+  },
+  {
+   "circuit": "qasmbench_multiplier_15",
+   "topology": "line_15",
+   "seed": 2,
+   "n_2q_repeat": 539,
+   "n_2q_earlier": 531
+  },
+  {
+   "circuit": "qasmbench_multiplier_15",
+   "topology": "ring_15",
+   "seed": 0,
+   "n_2q_repeat": 442,
+   "n_2q_earlier": 527
+  },
+  {
+   "circuit": "qft_16",
+   "topology": "grid_4x4",
+   "seed": 1,
+   "n_2q_repeat": 565,
+   "n_2q_earlier": 557
+  },
+  {
+   "circuit": "qft_16",
+   "topology": "grid_4x4",
+   "seed": 2,
+   "n_2q_repeat": 485,
+   "n_2q_earlier": 600
+  },
+  {
+   "circuit": "qft_16",
+   "topology": "heavy_hex_d3",
+   "seed": 1,
+   "n_2q_repeat": 632,
+   "n_2q_earlier": 662
+  },
+  {
+   "circuit": "qft_16",
+   "topology": "line_16",
+   "seed": 1,
+   "n_2q_repeat": 752,
+   "n_2q_earlier": 779
+  },
+  {
+   "circuit": "qft_16",
+   "topology": "ring_16",
+   "seed": 0,
+   "n_2q_repeat": 598,
+   "n_2q_earlier": 542
+  },
+  {
+   "circuit": "qft_16",
+   "topology": "ring_16",
+   "seed": 1,
+   "n_2q_repeat": 554,
+   "n_2q_earlier": 601
+  },
+  {
+   "circuit": "qiskit_efficient_su2_circular_16",
+   "topology": "heavy_hex_d3",
+   "seed": 0,
+   "n_2q_repeat": 171,
+   "n_2q_earlier": 168
+  },
+  {
+   "circuit": "qiskit_efficient_su2_circular_16",
+   "topology": "line_16",
+   "seed": 0,
+   "n_2q_repeat": 195,
+   "n_2q_earlier": 193
+  },
+  {
+   "circuit": "qiskit_efficient_su2_circular_16",
+   "topology": "line_16",
+   "seed": 1,
+   "n_2q_repeat": 198,
+   "n_2q_earlier": 199
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "full_16",
+   "seed": 0,
+   "n_2q_repeat": 637,
+   "n_2q_earlier": 635
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "full_16",
+   "seed": 2,
+   "n_2q_repeat": 652,
+   "n_2q_earlier": 654
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "grid_4x4",
+   "seed": 0,
+   "n_2q_repeat": 1308,
+   "n_2q_earlier": 1283
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "grid_4x4",
+   "seed": 1,
+   "n_2q_repeat": 1290,
+   "n_2q_earlier": 1292
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "grid_4x4",
+   "seed": 2,
+   "n_2q_repeat": 1355,
+   "n_2q_earlier": 1311
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "heavy_hex_d3",
+   "seed": 0,
+   "n_2q_repeat": 1716,
+   "n_2q_earlier": 1549
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "line_16",
+   "seed": 0,
+   "n_2q_repeat": 2087,
+   "n_2q_earlier": 2083
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "line_16",
+   "seed": 1,
+   "n_2q_repeat": 2203,
+   "n_2q_earlier": 2202
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "line_16",
+   "seed": 2,
+   "n_2q_repeat": 2006,
+   "n_2q_earlier": 2065
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "ring_16",
+   "seed": 0,
+   "n_2q_repeat": 2000,
+   "n_2q_earlier": 1802
+  },
+  {
+   "circuit": "qiskit_weighted_adder_16",
+   "topology": "ring_16",
+   "seed": 1,
+   "n_2q_repeat": 2106,
+   "n_2q_earlier": 2104
+  },
+  {
+   "circuit": "random_16",
+   "topology": "heavy_hex_d3",
+   "seed": 0,
+   "n_2q_repeat": 424,
+   "n_2q_earlier": 425
+  }
+ ]
+}

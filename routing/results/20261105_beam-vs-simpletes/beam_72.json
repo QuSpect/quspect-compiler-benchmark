@@ -1,0 +1,773 @@
+{
+ "cfg": {
+  "dump": "dump_72",
+  "starts": 4,
+  "trials": 20,
+  "argv": [
+   "128",
+   "0",
+   "8",
+   "0.7",
+   "0.5",
+   "3.0",
+   "2",
+   "1"
+  ]
+ },
+ "wall": 97.5,
+ "cases": [
+  {
+   "id": "4gt13_92_q20",
+   "topology": "q20",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.08
+  },
+  {
+   "id": "4gt13_92_willow",
+   "topology": "willow",
+   "sabre_swaps": 12,
+   "final_swaps": 10,
+   "counted": 10,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.08,
+   "t_beam": 0.05
+  },
+  {
+   "id": "4gt13_92_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 15,
+   "final_swaps": 14,
+   "counted": 14,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.09,
+   "t_beam": 0.04
+  },
+  {
+   "id": "4mod5-v1_22_q20",
+   "topology": "q20",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.08
+  },
+  {
+   "id": "4mod5-v1_22_willow",
+   "topology": "willow",
+   "sabre_swaps": 4,
+   "final_swaps": 3,
+   "counted": 3,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.08,
+   "t_beam": 0.01
+  },
+  {
+   "id": "4mod5-v1_22_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 4,
+   "final_swaps": 3,
+   "counted": 3,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.08,
+   "t_beam": 0.0
+  },
+  {
+   "id": "9symml_195_q20",
+   "topology": "q20",
+   "sabre_swaps": 5134,
+   "final_swaps": 1098,
+   "counted": 1098,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.71,
+   "t_beam": 10.59
+  },
+  {
+   "id": "9symml_195_willow",
+   "topology": "willow",
+   "sabre_swaps": 8686,
+   "final_swaps": 6260,
+   "counted": 6260,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.76,
+   "t_beam": 50.77
+  },
+  {
+   "id": "9symml_195_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 10998,
+   "final_swaps": 9395,
+   "counted": 9395,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.71,
+   "t_beam": 47.09
+  },
+  {
+   "id": "adr4_197_q20",
+   "topology": "q20",
+   "sabre_swaps": 405,
+   "final_swaps": 114,
+   "counted": 114,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 1.21
+  },
+  {
+   "id": "adr4_197_willow",
+   "topology": "willow",
+   "sabre_swaps": 845,
+   "final_swaps": 617,
+   "counted": 617,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.07,
+   "t_beam": 5.17
+  },
+  {
+   "id": "adr4_197_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 1055,
+   "final_swaps": 909,
+   "counted": 909,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.08,
+   "t_beam": 4.66
+  },
+  {
+   "id": "alu-v0_27_q20",
+   "topology": "q20",
+   "sabre_swaps": 1,
+   "final_swaps": 1,
+   "counted": 1,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.0,
+   "t_beam": 0.0
+  },
+  {
+   "id": "alu-v0_27_willow",
+   "topology": "willow",
+   "sabre_swaps": 6,
+   "final_swaps": 5,
+   "counted": 5,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.02
+  },
+  {
+   "id": "alu-v0_27_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 8,
+   "final_swaps": 7,
+   "counted": 7,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.02
+  },
+  {
+   "id": "co14_215_q20",
+   "topology": "q20",
+   "sabre_swaps": 2834,
+   "final_swaps": 788,
+   "counted": 788,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.35,
+   "t_beam": 10.2
+  },
+  {
+   "id": "co14_215_willow",
+   "topology": "willow",
+   "sabre_swaps": 4566,
+   "final_swaps": 3318,
+   "counted": 3318,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.38,
+   "t_beam": 38.97
+  },
+  {
+   "id": "co14_215_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 5434,
+   "final_swaps": 4659,
+   "counted": 4659,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.36,
+   "t_beam": 32.3
+  },
+  {
+   "id": "cycle10_2_110_q20",
+   "topology": "q20",
+   "sabre_swaps": 899,
+   "final_swaps": 206,
+   "counted": 206,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.09,
+   "t_beam": 2.13
+  },
+  {
+   "id": "cycle10_2_110_willow",
+   "topology": "willow",
+   "sabre_swaps": 1466,
+   "final_swaps": 1071,
+   "counted": 1071,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.12,
+   "t_beam": 8.57
+  },
+  {
+   "id": "cycle10_2_110_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 1715,
+   "final_swaps": 1603,
+   "counted": 1603,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.12,
+   "t_beam": 7.99
+  },
+  {
+   "id": "decod24-v2_43_q20",
+   "topology": "q20",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "decod24-v2_43_willow",
+   "topology": "willow",
+   "sabre_swaps": 11,
+   "final_swaps": 9,
+   "counted": 9,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.03
+  },
+  {
+   "id": "decod24-v2_43_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 11,
+   "final_swaps": 11,
+   "counted": 11,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.02
+  },
+  {
+   "id": "ising_model_10_q20",
+   "topology": "q20",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "ising_model_10_willow",
+   "topology": "willow",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "ising_model_10_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.01
+  },
+  {
+   "id": "ising_model_13_q20",
+   "topology": "q20",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "ising_model_13_willow",
+   "topology": "willow",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "ising_model_13_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.01
+  },
+  {
+   "id": "ising_model_16_q20",
+   "topology": "q20",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "ising_model_16_willow",
+   "topology": "willow",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "ising_model_16_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.01
+  },
+  {
+   "id": "misex1_241_q20",
+   "topology": "q20",
+   "sabre_swaps": 437,
+   "final_swaps": 95,
+   "counted": 95,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.08,
+   "t_beam": 1.05
+  },
+  {
+   "id": "misex1_241_willow",
+   "topology": "willow",
+   "sabre_swaps": 1160,
+   "final_swaps": 849,
+   "counted": 849,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.09,
+   "t_beam": 6.64
+  },
+  {
+   "id": "misex1_241_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 1371,
+   "final_swaps": 1242,
+   "counted": 1242,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.1,
+   "t_beam": 5.99
+  },
+  {
+   "id": "mod5mils_65_q20",
+   "topology": "q20",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "valid": true,
+   "t": 0.0
+  },
+  {
+   "id": "mod5mils_65_willow",
+   "topology": "willow",
+   "sabre_swaps": 7,
+   "final_swaps": 6,
+   "counted": 6,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.02
+  },
+  {
+   "id": "mod5mils_65_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 7,
+   "final_swaps": 7,
+   "counted": 7,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.01
+  },
+  {
+   "id": "qft_10_q20",
+   "topology": "q20",
+   "sabre_swaps": 10,
+   "final_swaps": 9,
+   "counted": 9,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.1
+  },
+  {
+   "id": "qft_10_willow",
+   "topology": "willow",
+   "sabre_swaps": 20,
+   "final_swaps": 16,
+   "counted": 16,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.17
+  },
+  {
+   "id": "qft_10_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 32,
+   "final_swaps": 30,
+   "counted": 30,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.22
+  },
+  {
+   "id": "qft_16_q20",
+   "topology": "q20",
+   "sabre_swaps": 47,
+   "final_swaps": 36,
+   "counted": 36,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.66
+  },
+  {
+   "id": "qft_16_willow",
+   "topology": "willow",
+   "sabre_swaps": 62,
+   "final_swaps": 58,
+   "counted": 58,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.02,
+   "t_beam": 1.03
+  },
+  {
+   "id": "qft_16_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 110,
+   "final_swaps": 95,
+   "counted": 95,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.02,
+   "t_beam": 1.3
+  },
+  {
+   "id": "radd_250_q20",
+   "topology": "q20",
+   "sabre_swaps": 422,
+   "final_swaps": 124,
+   "counted": 124,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 1.29
+  },
+  {
+   "id": "radd_250_willow",
+   "topology": "willow",
+   "sabre_swaps": 787,
+   "final_swaps": 564,
+   "counted": 564,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.07,
+   "t_beam": 4.62
+  },
+  {
+   "id": "radd_250_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 960,
+   "final_swaps": 845,
+   "counted": 845,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.07,
+   "t_beam": 4.27
+  },
+  {
+   "id": "rd73_252_q20",
+   "topology": "q20",
+   "sabre_swaps": 729,
+   "final_swaps": 175,
+   "counted": 175,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.09,
+   "t_beam": 1.83
+  },
+  {
+   "id": "rd73_252_willow",
+   "topology": "willow",
+   "sabre_swaps": 1297,
+   "final_swaps": 943,
+   "counted": 943,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.11,
+   "t_beam": 7.1
+  },
+  {
+   "id": "rd73_252_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 1599,
+   "final_swaps": 1379,
+   "counted": 1379,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.1,
+   "t_beam": 6.52
+  },
+  {
+   "id": "rd84_142_q20",
+   "topology": "q20",
+   "sabre_swaps": 37,
+   "final_swaps": 17,
+   "counted": 17,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.24
+  },
+  {
+   "id": "rd84_142_willow",
+   "topology": "willow",
+   "sabre_swaps": 80,
+   "final_swaps": 60,
+   "counted": 60,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.01,
+   "t_beam": 0.8
+  },
+  {
+   "id": "rd84_142_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 99,
+   "final_swaps": 77,
+   "counted": 77,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.02,
+   "t_beam": 0.61
+  },
+  {
+   "id": "rd84_253_q20",
+   "topology": "q20",
+   "sabre_swaps": 1846,
+   "final_swaps": 510,
+   "counted": 510,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.23,
+   "t_beam": 5.43
+  },
+  {
+   "id": "rd84_253_willow",
+   "topology": "willow",
+   "sabre_swaps": 3432,
+   "final_swaps": 2435,
+   "counted": 2435,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.25,
+   "t_beam": 20.85
+  },
+  {
+   "id": "rd84_253_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 4348,
+   "final_swaps": 3740,
+   "counted": 3740,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.26,
+   "t_beam": 19.62
+  },
+  {
+   "id": "sqn_258_q20",
+   "topology": "q20",
+   "sabre_swaps": 1299,
+   "final_swaps": 320,
+   "counted": 320,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.18,
+   "t_beam": 2.97
+  },
+  {
+   "id": "sqn_258_willow",
+   "topology": "willow",
+   "sabre_swaps": 2471,
+   "final_swaps": 1799,
+   "counted": 1799,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.18,
+   "t_beam": 13.39
+  },
+  {
+   "id": "sqn_258_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 3014,
+   "final_swaps": 2623,
+   "counted": 2623,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.21,
+   "t_beam": 12.47
+  },
+  {
+   "id": "square_root_7_q20",
+   "topology": "q20",
+   "sabre_swaps": 856,
+   "final_swaps": 205,
+   "counted": 205,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.12,
+   "t_beam": 3.03
+  },
+  {
+   "id": "square_root_7_willow",
+   "topology": "willow",
+   "sabre_swaps": 1792,
+   "final_swaps": 1306,
+   "counted": 1306,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.14,
+   "t_beam": 14.2
+  },
+  {
+   "id": "square_root_7_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 2434,
+   "final_swaps": 2037,
+   "counted": 2037,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.15,
+   "t_beam": 13.94
+  },
+  {
+   "id": "sym6_145_q20",
+   "topology": "q20",
+   "sabre_swaps": 408,
+   "final_swaps": 115,
+   "counted": 115,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.07,
+   "t_beam": 0.81
+  },
+  {
+   "id": "sym6_145_willow",
+   "topology": "willow",
+   "sabre_swaps": 910,
+   "final_swaps": 675,
+   "counted": 675,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.07,
+   "t_beam": 4.15
+  },
+  {
+   "id": "sym6_145_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 1020,
+   "final_swaps": 941,
+   "counted": 941,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.07,
+   "t_beam": 3.59
+  },
+  {
+   "id": "sym9_193_q20",
+   "topology": "q20",
+   "sabre_swaps": 5134,
+   "final_swaps": 1098,
+   "counted": 1098,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.59,
+   "t_beam": 10.64
+  },
+  {
+   "id": "sym9_193_willow",
+   "topology": "willow",
+   "sabre_swaps": 8686,
+   "final_swaps": 6260,
+   "counted": 6260,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.64,
+   "t_beam": 51.29
+  },
+  {
+   "id": "sym9_193_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 10998,
+   "final_swaps": 9395,
+   "counted": 9395,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.69,
+   "t_beam": 47.32
+  },
+  {
+   "id": "z4_268_q20",
+   "topology": "q20",
+   "sabre_swaps": 402,
+   "final_swaps": 91,
+   "counted": 91,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 0.98
+  },
+  {
+   "id": "z4_268_willow",
+   "topology": "willow",
+   "sabre_swaps": 751,
+   "final_swaps": 539,
+   "counted": 539,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 4.19
+  },
+  {
+   "id": "z4_268_heron_fez",
+   "topology": "heron_fez",
+   "sabre_swaps": 928,
+   "final_swaps": 799,
+   "counted": 799,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 3.84
+  }
+ ]
+}

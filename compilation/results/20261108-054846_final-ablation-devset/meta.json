@@ -1,0 +1,6 @@
+{
+  "note": "The run was stopped manually after 13884 of 21195 compilations; results.csv contains only the (circuit, topology) cases for which all 27 configurations finished",
+  "complete_cases": 513,
+  "started_cases": 515,
+  "total_cases": 785
+}

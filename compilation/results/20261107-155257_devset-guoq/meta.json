@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-11-07T19:41:39",
+  "python": "3.13.5",
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu": "Apple M3 Ultra",
+  "cpu_count": 32,
+  "benchmark_commit": "6b2eedd",
+  "packages": {
+    "qiskit": "2.6.1",
+    "pytket": "2.18.5",
+    "pytket-qiskit": "0.79.0",
+    "bqskit": "1.2.1",
+    "bqskitrs": "0.4.1",
+    "mqt.qmap": "3.11.0",
+    "mqt.core": "3.11.0",
+    "cirq-core": "1.7.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "networkx": "3.7"
+  },
+  "argv": [
+    "--suite",
+    "devset",
+    "--seeds",
+    "0",
+    "--compilers",
+    "qiskit_O3_guoq",
+    "--timeout",
+    "900",
+    "--jobs",
+    "10",
+    "--no-report",
+    "--tag",
+    "devset-guoq",
+    "(SUPEROPT_SECONDS=300)"
+  ],
+  "stopped_manually": true,
+  "note": "GUOQ main shard (descending qubit count). Stopped manually after all cases with >= 8 qubits (350) were covered; the last 14 rows are repeated runs of 7-qubit cases (9 of them were terminated by the stop and recorded as error, exit code 143) and are not used in the summary; cases with <= 7 qubits are taken from the small / tiny shards",
+  "num_rows": 364,
+  "quspect_source": "quspect 9d58984 (v0.6.2); only the Qiskit O3 stage and GUOQ are used"
+}

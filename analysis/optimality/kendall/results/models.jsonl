@@ -1,0 +1,36 @@
+{"n": 6, "seed": 0, "blocks": 15, "layers": 6, "midpoint": 11, "network_ub": 75, "dp_opt": 7, "dp_seconds": 0.0, "greedy": 10, "async_opt": 7, "async_seconds": 1.2}
+{"n": 6, "seed": 1, "blocks": 17, "layers": 6, "midpoint": 16, "network_ub": 75, "dp_opt": 9, "dp_seconds": 0.0, "greedy": 10, "async_opt": 9, "async_seconds": 2.1}
+{"n": 6, "seed": 2, "blocks": 11, "layers": 4, "midpoint": 6, "network_ub": 45, "dp_opt": 5, "dp_seconds": 0.0, "greedy": 6, "async_opt": 5, "async_seconds": 0.6}
+{"n": 6, "seed": 3, "blocks": 16, "layers": 6, "midpoint": 12, "network_ub": 75, "dp_opt": 8, "dp_seconds": 0.0, "greedy": 13, "async_opt": 8, "async_seconds": 1.6}
+{"n": 6, "seed": 4, "blocks": 13, "layers": 5, "midpoint": 12, "network_ub": 60, "dp_opt": 6, "dp_seconds": 0.0, "greedy": 10, "async_opt": 6, "async_seconds": 1.0}
+{"n": 8, "seed": 0, "blocks": 29, "layers": 8, "midpoint": 31, "network_ub": 196, "dp_opt": 21, "dp_seconds": 0.1, "greedy": 32, "async_opt": null, "async_seconds": 34.7}
+{"n": 8, "seed": 1, "blocks": 27, "layers": 8, "midpoint": 23, "network_ub": 196, "dp_opt": 19, "dp_seconds": 0.1, "greedy": 31, "async_opt": null, "async_seconds": 34.2}
+{"n": 8, "seed": 2, "blocks": 31, "layers": 8, "midpoint": 33, "network_ub": 196, "dp_opt": 21, "dp_seconds": 0.1, "greedy": 32, "async_opt": null, "async_seconds": 34.8}
+{"n": 8, "seed": 3, "blocks": 29, "layers": 8, "midpoint": 34, "network_ub": 196, "dp_opt": 26, "dp_seconds": 0.2, "greedy": 35, "async_opt": null, "async_seconds": 36.5}
+{"n": 8, "seed": 4, "blocks": 28, "layers": 8, "midpoint": 23, "network_ub": 196, "dp_opt": 17, "dp_seconds": 0.1, "greedy": 19, "async_opt": null, "async_seconds": 33.7}
+{"n": 10, "seed": 0, "blocks": 38, "layers": 9, "midpoint": 62, "network_ub": 360, "dp_opt": 35, "dp_seconds": 20.1, "greedy": 60}
+{"n": 10, "seed": 1, "blocks": 47, "layers": 10, "midpoint": 87, "network_ub": 405, "dp_opt": 48, "dp_seconds": 27.5, "greedy": 73}
+{"n": 10, "seed": 2, "blocks": 40, "layers": 10, "midpoint": 77, "network_ub": 405, "dp_opt": 35, "dp_seconds": 26.1, "greedy": 58}
+{"n": 10, "seed": 3, "blocks": 41, "layers": 10, "midpoint": 61, "network_ub": 405, "dp_opt": 37, "dp_seconds": 24.8, "greedy": 54}
+{"n": 10, "seed": 4, "blocks": 44, "layers": 10, "midpoint": 71, "network_ub": 405, "dp_opt": 45, "dp_seconds": 27.9, "greedy": 71}
+{"n": 12, "seed": 0, "blocks": 68, "layers": 12, "midpoint": 125, "network_ub": 726}
+{"n": 12, "seed": 1, "blocks": 61, "layers": 12, "midpoint": 150, "network_ub": 726}
+{"n": 12, "seed": 2, "blocks": 69, "layers": 12, "midpoint": 138, "network_ub": 726}
+{"n": 12, "seed": 3, "blocks": 66, "layers": 12, "midpoint": 125, "network_ub": 726}
+{"n": 12, "seed": 4, "blocks": 63, "layers": 12, "midpoint": 112, "network_ub": 726}
+{"n": 16, "seed": 0, "blocks": 125, "layers": 16, "midpoint": 374, "network_ub": 1800}
+{"n": 16, "seed": 1, "blocks": 119, "layers": 16, "midpoint": 395, "network_ub": 1800}
+{"n": 16, "seed": 2, "blocks": 118, "layers": 16, "midpoint": 367, "network_ub": 1800}
+{"n": 16, "seed": 3, "blocks": 119, "layers": 16, "midpoint": 331, "network_ub": 1800}
+{"n": 16, "seed": 4, "blocks": 115, "layers": 16, "midpoint": 319, "network_ub": 1800}
+{"n": 20, "seed": 0, "blocks": 190, "layers": 20, "midpoint": 729, "network_ub": 3610}
+{"n": 20, "seed": 1, "blocks": 193, "layers": 20, "midpoint": 767, "network_ub": 3610}
+{"n": 20, "seed": 2, "blocks": 185, "layers": 20, "midpoint": 800, "network_ub": 3610}
+{"n": 20, "seed": 3, "blocks": 186, "layers": 20, "midpoint": 826, "network_ub": 3610}
+{"n": 20, "seed": 4, "blocks": 192, "layers": 20, "midpoint": 742, "network_ub": 3610}
+{"n": 32, "seed": 0, "blocks": 499, "layers": 32, "midpoint": 3510, "network_ub": 15376}
+{"n": 32, "seed": 1, "blocks": 496, "layers": 32, "midpoint": 3519, "network_ub": 15376}
+{"n": 32, "seed": 2, "blocks": 500, "layers": 32, "midpoint": 3530, "network_ub": 15376}
+{"n": 50, "seed": 0, "blocks": 1213, "layers": 50, "midpoint": 14340, "network_ub": 60025}
+{"n": 50, "seed": 1, "blocks": 1221, "layers": 50, "midpoint": 14208, "network_ub": 60025}
+{"n": 50, "seed": 2, "blocks": 1228, "layers": 50, "midpoint": 14034, "network_ub": 60025}

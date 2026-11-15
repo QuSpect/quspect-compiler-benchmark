@@ -1,0 +1,19 @@
+QZ01-repetition_code   bv_ones_10  quspect_O3  tvd=1.3e-15 fid=1.000000000000
+QZ01-repetition_code   bv_ones_10  qiskit_O3   tvd=1.1e-15 fid=1.000000000000
+QZ01-repetition_code   bv_ones_10  tket_O2     tvd=1.2e-15 fid=1.000000000000
+QZ01-repetition_code   iqft_6      quspect_O3  tvd=5.6e-16 fid=1.000000000000
+QZ01-repetition_code   iqft_6      qiskit_O3   tvd=2.2e-16 fid=1.000000000000
+QZ01-repetition_code   iqft_6      tket_O2     tvd=2.2e-16 fid=1.000000000000
+QZ01-repetition_code   adder_8     quspect_O3  tvd=0.0e+00 fid=1.000000000000
+QZ01-repetition_code   adder_8     qiskit_O3   tvd=3.3e-16 fid=1.000000000000
+QZ01-repetition_code   adder_8     tket_O2     tvd=1.9e-15 fid=1.000000000000
+QZ01-surface_code      bv_ones_10  quspect_O3  tvd=1.4e-15 fid=1.000000000000
+QZ01-surface_code      bv_ones_10  qiskit_O3   tvd=1.3e-15 fid=1.000000000000
+QZ01-surface_code      bv_ones_10  tket_O2     tvd=8.9e-16 fid=1.000000000000
+QZ01-surface_code      iqft_6      quspect_O3  tvd=6.7e-16 fid=1.000000000000
+QZ01-surface_code      iqft_6      qiskit_O3   tvd=0.0e+00 fid=1.000000000000
+QZ01-surface_code      iqft_6      tket_O2     tvd=8.9e-16 fid=1.000000000000
+QZ01-surface_code      adder_8     quspect_O3  tvd=2.2e-16 fid=1.000000000000
+QZ01-surface_code      adder_8     qiskit_O3   tvd=7.8e-16 fid=1.000000000000
+QZ01-surface_code      adder_8     tket_O2     tvd=1.0e-15 fid=1.000000000000
+all passed

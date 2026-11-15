@@ -1,0 +1,813 @@
+{
+  "run": "20261108_final-main",
+  "quspect_version": "final version be4ecda (circuits byte-identical to the compile-only recompilation); the Qiskit O3 / tket O2 circuits are those of the v0.6.0 run",
+  "date_utc": "2026-11-08 10:11-10:13",
+  "platform": "17-qubit superconducting chip QZ01 on its provider's cloud service (two coupling subgraphs of the same chip)",
+  "devices": {
+    "QZ01-repetition_code": "chain (16 couplers, Hamiltonian path)",
+    "QZ01-surface_code": "grid (24 couplers, surface-code layout)"
+  },
+  "calibration_note": "mean CZ fidelity ~ 0.994, T1 ~ 37 us, T2 ~ 9 us, T2* ~ 3 us (device averages; the calibration data are not published, see hardware/derived_calibration.json)",
+  "compilers": [
+    "quspect_O3",
+    "qiskit_O3",
+    "tket_O2"
+  ],
+  "workloads": {
+    "bv_ones_10": "BV-10",
+    "iqft_6": "IQFT-6",
+    "adder_8": "Adder-8"
+  },
+  "design": "per scenario the 3 compiled versions are submitted back to back; 3 rounds per chip with rotated order; 4000 shots per job; seed 0 fixed in advance",
+  "n_jobs": 55,
+  "headline": {
+    "cz_fewest_in_all_scenarios": true,
+    "cz_reduction_vs": {
+      "qiskit_O3": {
+        "min": 0.2889,
+        "max": 0.4667,
+        "mean": 0.3871
+      },
+      "tket_O2": {
+        "min": 0.1333,
+        "max": 0.5417,
+        "mean": 0.3628
+      }
+    },
+    "pairwise_quspect_higher": "11/12",
+    "pairwise_significant_bootstrap": "11/12",
+    "bv_line": "chain BV-10: quspect 0.579 vs Qiskit O3 0.039 (14.7x) vs tket O2 0.266 (2.2x)",
+    "spearman_logp_vs_depth": -0.8,
+    "spearman_logp_vs_cz": -0.64
+  },
+  "cells": [
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "bv_ones_10",
+      "workload_label": "BV-10",
+      "compiler": "quspect_O3",
+      "p": 0.5793,
+      "wilson_lo": 0.5705,
+      "wilson_hi": 0.5881,
+      "rep_p": [
+        0.5843,
+        0.5713,
+        0.5825
+      ],
+      "p_readout_corrected": 0.7347,
+      "esp": 0.7027,
+      "shots": 12000,
+      "n_cz": 16,
+      "depth_cz": 11,
+      "n_su2": 21,
+      "depth": 22
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "bv_ones_10",
+      "workload_label": "BV-10",
+      "compiler": "qiskit_O3",
+      "p": 0.0394,
+      "wilson_lo": 0.0361,
+      "wilson_hi": 0.043,
+      "rep_p": [
+        0.0535,
+        0.0333,
+        0.0315
+      ],
+      "p_readout_corrected": 0.0484,
+      "esp": 0.6262,
+      "shots": 12000,
+      "n_cz": 30,
+      "depth_cz": 30,
+      "n_su2": 61,
+      "depth": 60
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "bv_ones_10",
+      "workload_label": "BV-10",
+      "compiler": "tket_O2",
+      "p": 0.2657,
+      "wilson_lo": 0.2579,
+      "wilson_hi": 0.2737,
+      "rep_p": [
+        0.2795,
+        0.2587,
+        0.259
+      ],
+      "p_readout_corrected": 0.3374,
+      "esp": 0.6603,
+      "shots": 12000,
+      "n_cz": 25,
+      "depth_cz": 24,
+      "n_su2": 38,
+      "depth": 48
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "iqft_6",
+      "workload_label": "IQFT-6",
+      "compiler": "quspect_O3",
+      "p": 0.4514,
+      "wilson_lo": 0.4425,
+      "wilson_hi": 0.4603,
+      "rep_p": [
+        0.458,
+        0.441,
+        0.4552
+      ],
+      "p_readout_corrected": 0.4878,
+      "esp": 0.686,
+      "shots": 12000,
+      "n_cz": 39,
+      "depth_cz": 24,
+      "n_su2": 72,
+      "depth": 48
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "iqft_6",
+      "workload_label": "IQFT-6",
+      "compiler": "qiskit_O3",
+      "p": 0.192,
+      "wilson_lo": 0.1851,
+      "wilson_hi": 0.1991,
+      "rep_p": [
+        0.217,
+        0.176,
+        0.183
+      ],
+      "p_readout_corrected": 0.2067,
+      "esp": 0.6028,
+      "shots": 12000,
+      "n_cz": 57,
+      "depth_cz": 39,
+      "n_su2": 90,
+      "depth": 69
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "iqft_6",
+      "workload_label": "IQFT-6",
+      "compiler": "tket_O2",
+      "p": 0.3777,
+      "wilson_lo": 0.369,
+      "wilson_hi": 0.3864,
+      "rep_p": [
+        0.401,
+        0.3877,
+        0.3443
+      ],
+      "p_readout_corrected": 0.4134,
+      "esp": 0.64,
+      "shots": 12000,
+      "n_cz": 45,
+      "depth_cz": 28,
+      "n_su2": 80,
+      "depth": 53
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "adder_8",
+      "workload_label": "Adder-8",
+      "compiler": "quspect_O3",
+      "p": 0.2473,
+      "wilson_lo": 0.2397,
+      "wilson_hi": 0.2551,
+      "rep_p": [
+        0.2545,
+        0.2497,
+        0.2377
+      ],
+      "p_readout_corrected": 0.2631,
+      "esp": 0.6391,
+      "shots": 12000,
+      "n_cz": 45,
+      "depth_cz": 37,
+      "n_su2": 81,
+      "depth": 72
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "adder_8",
+      "workload_label": "Adder-8",
+      "compiler": "qiskit_O3",
+      "p": 0.0903,
+      "wilson_lo": 0.0853,
+      "wilson_hi": 0.0956,
+      "rep_p": [
+        0.0925,
+        0.0938,
+        0.0848
+      ],
+      "p_readout_corrected": 0.0948,
+      "esp": 0.4753,
+      "shots": 12000,
+      "n_cz": 82,
+      "depth_cz": 75,
+      "n_su2": 123,
+      "depth": 139
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "topology_label": "chain (16 couplers, Hamiltonian path)",
+      "workload": "adder_8",
+      "workload_label": "Adder-8",
+      "compiler": "tket_O2",
+      "p": 0.0468,
+      "wilson_lo": 0.0432,
+      "wilson_hi": 0.0508,
+      "rep_p": [
+        0.0587,
+        0.0512,
+        0.0305
+      ],
+      "p_readout_corrected": 0.0491,
+      "esp": 0.5277,
+      "shots": 12000,
+      "n_cz": 71,
+      "depth_cz": 63,
+      "n_su2": 120,
+      "depth": 125
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "bv_ones_10",
+      "workload_label": "BV-10",
+      "compiler": "quspect_O3",
+      "p": 0.4376,
+      "wilson_lo": 0.4287,
+      "wilson_hi": 0.4465,
+      "rep_p": [
+        0.4387,
+        0.4703,
+        0.4037
+      ],
+      "p_readout_corrected": 0.5302,
+      "esp": 0.7562,
+      "shots": 12000,
+      "n_cz": 11,
+      "depth_cz": 11,
+      "n_su2": 23,
+      "depth": 19
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "bv_ones_10",
+      "workload_label": "BV-10",
+      "compiler": "qiskit_O3",
+      "p": 0.3043,
+      "wilson_lo": 0.2962,
+      "wilson_hi": 0.3126,
+      "rep_p": [
+        0.3593,
+        0.2405,
+        0.3132
+      ],
+      "p_readout_corrected": 0.3822,
+      "esp": 0.7031,
+      "shots": 12000,
+      "n_cz": 18,
+      "depth_cz": 18,
+      "n_su2": 37,
+      "depth": 30
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "bv_ones_10",
+      "workload_label": "BV-10",
+      "compiler": "tket_O2",
+      "p": 0.3156,
+      "wilson_lo": 0.3073,
+      "wilson_hi": 0.324,
+      "rep_p": [
+        0.3212,
+        0.3225,
+        0.303
+      ],
+      "p_readout_corrected": 0.3973,
+      "esp": 0.6805,
+      "shots": 12000,
+      "n_cz": 24,
+      "depth_cz": 18,
+      "n_su2": 40,
+      "depth": 31
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "iqft_6",
+      "workload_label": "IQFT-6",
+      "compiler": "quspect_O3",
+      "p": 0.3819,
+      "wilson_lo": 0.3733,
+      "wilson_hi": 0.3906,
+      "rep_p": [
+        0.4012,
+        0.3812,
+        0.3633
+      ],
+      "p_readout_corrected": 0.4124,
+      "esp": 0.7415,
+      "shots": 12000,
+      "n_cz": 32,
+      "depth_cz": 28,
+      "n_su2": 51,
+      "depth": 52
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "iqft_6",
+      "workload_label": "IQFT-6",
+      "compiler": "qiskit_O3",
+      "p": 0.2649,
+      "wilson_lo": 0.2571,
+      "wilson_hi": 0.2729,
+      "rep_p": [
+        0.2948,
+        0.2375,
+        0.2625
+      ],
+      "p_readout_corrected": 0.3006,
+      "esp": 0.6712,
+      "shots": 12000,
+      "n_cz": 45,
+      "depth_cz": 40,
+      "n_su2": 63,
+      "depth": 70
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "iqft_6",
+      "workload_label": "IQFT-6",
+      "compiler": "tket_O2",
+      "p": 0.1568,
+      "wilson_lo": 0.1504,
+      "wilson_hi": 0.1634,
+      "rep_p": [
+        0.1545,
+        0.157,
+        0.159
+      ],
+      "p_readout_corrected": 0.169,
+      "esp": 0.6529,
+      "shots": 12000,
+      "n_cz": 51,
+      "depth_cz": 47,
+      "n_su2": 72,
+      "depth": 88
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "adder_8",
+      "workload_label": "Adder-8",
+      "compiler": "quspect_O3",
+      "p": 0.0887,
+      "wilson_lo": 0.0837,
+      "wilson_hi": 0.0939,
+      "rep_p": [
+        0.1025,
+        0.0943,
+        0.0693
+      ],
+      "p_readout_corrected": 0.0925,
+      "esp": 0.683,
+      "shots": 12000,
+      "n_cz": 43,
+      "depth_cz": 39,
+      "n_su2": 85,
+      "depth": 79
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "adder_8",
+      "workload_label": "Adder-8",
+      "compiler": "qiskit_O3",
+      "p": 0.1656,
+      "wilson_lo": 0.159,
+      "wilson_hi": 0.1723,
+      "rep_p": [
+        0.162,
+        0.1665,
+        0.1683
+      ],
+      "p_readout_corrected": 0.1743,
+      "esp": 0.5748,
+      "shots": 12000,
+      "n_cz": 73,
+      "depth_cz": 66,
+      "n_su2": 102,
+      "depth": 121
+    },
+    {
+      "device": "QZ01-surface_code",
+      "topology_label": "grid (24 couplers, surface-code layout)",
+      "workload": "adder_8",
+      "workload_label": "Adder-8",
+      "compiler": "tket_O2",
+      "p": 0.045,
+      "wilson_lo": 0.0414,
+      "wilson_hi": 0.0489,
+      "rep_p": [
+        0.0465,
+        0.047,
+        0.0415
+      ],
+      "p_readout_corrected": 0.0466,
+      "esp": 0.5618,
+      "shots": 12000,
+      "n_cz": 72,
+      "depth_cz": 59,
+      "n_su2": 113,
+      "depth": 114
+    }
+  ],
+  "comparisons": [
+    {
+      "device": "QZ01-repetition_code",
+      "workload": "bv_ones_10",
+      "baseline": "qiskit_O3",
+      "delta": 0.539917,
+      "ratio": 14.697674,
+      "boot_lo": 0.52675,
+      "boot_hi": 0.5535,
+      "boot_p": 0.0,
+      "z": 90.477086,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "workload": "bv_ones_10",
+      "baseline": "tket_O2",
+      "delta": 0.313583,
+      "ratio": 2.179994,
+      "boot_lo": 0.299,
+      "boot_hi": 0.328333,
+      "boot_p": 0.0,
+      "z": 49.173769,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "workload": "iqft_6",
+      "baseline": "qiskit_O3",
+      "delta": 0.259417,
+      "ratio": 2.351128,
+      "boot_lo": 0.239915,
+      "boot_hi": 0.277167,
+      "boot_p": 0.0,
+      "z": 43.016404,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "workload": "iqft_6",
+      "baseline": "tket_O2",
+      "delta": 0.07375,
+      "ratio": 1.195278,
+      "boot_lo": 0.046417,
+      "boot_hi": 0.109833,
+      "boot_p": 0.0,
+      "z": 11.595929,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "workload": "adder_8",
+      "baseline": "qiskit_O3",
+      "delta": 0.157,
+      "ratio": 2.738007,
+      "boot_lo": 0.146917,
+      "boot_hi": 0.167167,
+      "boot_p": 0.0,
+      "z": 32.464007,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-repetition_code",
+      "workload": "adder_8",
+      "baseline": "tket_O2",
+      "delta": 0.2005,
+      "ratio": 5.281139,
+      "boot_lo": 0.19025,
+      "boot_hi": 0.21075,
+      "boot_p": 0.0,
+      "z": 43.848523,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-surface_code",
+      "workload": "bv_ones_10",
+      "baseline": "qiskit_O3",
+      "delta": 0.13325,
+      "ratio": 1.437842,
+      "boot_lo": 0.075417,
+      "boot_hi": 0.226,
+      "boot_p": 0.0,
+      "z": 21.366853,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-surface_code",
+      "workload": "bv_ones_10",
+      "baseline": "tket_O2",
+      "delta": 0.122,
+      "ratio": 1.386586,
+      "boot_lo": 0.098248,
+      "boot_hi": 0.147833,
+      "boot_p": 0.0,
+      "z": 19.503641,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-surface_code",
+      "workload": "iqft_6",
+      "baseline": "qiskit_O3",
+      "delta": 0.117,
+      "ratio": 1.441648,
+      "boot_lo": 0.09525,
+      "boot_hi": 0.142833,
+      "boot_p": 0.0,
+      "z": 19.374015,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-surface_code",
+      "workload": "iqft_6",
+      "baseline": "tket_O2",
+      "delta": 0.225083,
+      "ratio": 2.435175,
+      "boot_lo": 0.203081,
+      "boot_hi": 0.247417,
+      "boot_p": 0.0,
+      "z": 39.300046,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-surface_code",
+      "workload": "adder_8",
+      "baseline": "qiskit_O3",
+      "delta": -0.076917,
+      "ratio": 0.535481,
+      "boot_lo": -0.098083,
+      "boot_hi": -0.057833,
+      "boot_p": 1.0,
+      "z": -17.885643,
+      "z_p": 1.0,
+      "rep_wins": "0/3",
+      "p_two_sided": 0.0,
+      "verdict": "lower",
+      "bh_two_sided": true
+    },
+    {
+      "device": "QZ01-surface_code",
+      "workload": "adder_8",
+      "baseline": "tket_O2",
+      "delta": 0.043667,
+      "ratio": 1.97037,
+      "boot_lo": 0.028665,
+      "boot_hi": 0.057419,
+      "boot_p": 0.0,
+      "z": 13.54408,
+      "z_p": 0.0,
+      "rep_wins": "3/3",
+      "p_two_sided": 0.0,
+      "verdict": "higher",
+      "bh_two_sided": true
+    }
+  ],
+  "source": "hardware/results/20261108_final-main/summary.json",
+  "recompile": {
+    "source": "compilation/results/20261108-010221_final-hw-recompile/hw_recompile.json",
+    "quspect_commit": "be4ecda",
+    "note": "compile only; the main experiment was then rerun on hardware with these circuits (hardware/results/20261108_final-main/)",
+    "main": [
+      {
+        "device": "QZ01-repetition_code",
+        "workload": "bv_ones_10",
+        "seed": 0,
+        "old": {
+          "n_cz": 16,
+          "depth": 22,
+          "depth_cz": 11,
+          "n_su2": 21
+        },
+        "new": {
+          "n_cz": 16,
+          "depth": 22,
+          "depth_cz": 11,
+          "n_su2": 21
+        },
+        "same_circuit": true,
+        "qiskit_O3": {
+          "n_cz": 30,
+          "depth": 60
+        },
+        "tket_O2": {
+          "n_cz": 25,
+          "depth": 48
+        }
+      },
+      {
+        "device": "QZ01-repetition_code",
+        "workload": "iqft_6",
+        "seed": 0,
+        "old": {
+          "n_cz": 40,
+          "depth": 48,
+          "depth_cz": 25,
+          "n_su2": 68
+        },
+        "new": {
+          "n_cz": 39,
+          "depth": 48,
+          "depth_cz": 24,
+          "n_su2": 72
+        },
+        "same_circuit": false,
+        "qiskit_O3": {
+          "n_cz": 57,
+          "depth": 69
+        },
+        "tket_O2": {
+          "n_cz": 45,
+          "depth": 53
+        }
+      },
+      {
+        "device": "QZ01-repetition_code",
+        "workload": "adder_8",
+        "seed": 0,
+        "old": {
+          "n_cz": 65,
+          "depth": 115,
+          "depth_cz": 59,
+          "n_su2": 105
+        },
+        "new": {
+          "n_cz": 45,
+          "depth": 72,
+          "depth_cz": 37,
+          "n_su2": 81
+        },
+        "same_circuit": false,
+        "qiskit_O3": {
+          "n_cz": 82,
+          "depth": 139
+        },
+        "tket_O2": {
+          "n_cz": 71,
+          "depth": 125
+        }
+      },
+      {
+        "device": "QZ01-surface_code",
+        "workload": "bv_ones_10",
+        "seed": 0,
+        "old": {
+          "n_cz": 13,
+          "depth": 21,
+          "depth_cz": 13,
+          "n_su2": 27
+        },
+        "new": {
+          "n_cz": 11,
+          "depth": 19,
+          "depth_cz": 11,
+          "n_su2": 23
+        },
+        "same_circuit": false,
+        "qiskit_O3": {
+          "n_cz": 18,
+          "depth": 30
+        },
+        "tket_O2": {
+          "n_cz": 24,
+          "depth": 31
+        }
+      },
+      {
+        "device": "QZ01-surface_code",
+        "workload": "iqft_6",
+        "seed": 0,
+        "old": {
+          "n_cz": 35,
+          "depth": 49,
+          "depth_cz": 32,
+          "n_su2": 45
+        },
+        "new": {
+          "n_cz": 32,
+          "depth": 52,
+          "depth_cz": 28,
+          "n_su2": 51
+        },
+        "same_circuit": false,
+        "qiskit_O3": {
+          "n_cz": 45,
+          "depth": 70
+        },
+        "tket_O2": {
+          "n_cz": 51,
+          "depth": 88
+        }
+      },
+      {
+        "device": "QZ01-surface_code",
+        "workload": "adder_8",
+        "seed": 0,
+        "old": {
+          "n_cz": 58,
+          "depth": 103,
+          "depth_cz": 51,
+          "n_su2": 95
+        },
+        "new": {
+          "n_cz": 43,
+          "depth": 79,
+          "depth_cz": 39,
+          "n_su2": 85
+        },
+        "same_circuit": false,
+        "qiskit_O3": {
+          "n_cz": 73,
+          "depth": 121
+        },
+        "tket_O2": {
+          "n_cz": 72,
+          "depth": 114
+        }
+      }
+    ],
+    "main_summary": {
+      "n": 6,
+      "cz_fewer": 5,
+      "cz_same": 1,
+      "cz_more": 0,
+      "identical_circuit": 1
+    },
+    "extended_summary": {
+      "n": 108,
+      "cz_fewer": 73,
+      "cz_same": 35,
+      "cz_more": 0,
+      "identical_circuit": 29
+    }
+  }
+}

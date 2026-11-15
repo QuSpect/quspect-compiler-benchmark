@@ -1,0 +1,3577 @@
+{
+ "version": "final",
+ "cz": {
+  "runs": [
+   "20261107-012945_previous-xl-cz-ext",
+   "20261107-165420_previous-xl-cz-bqskit",
+   "20261108-014553_final-xl-cz"
+  ],
+  "Large-20 / ibm_eagle_127": {
+   "cases": 19,
+   "quspect_O3": {
+    "n_2q": 0.7514032060022077,
+    "depth": 0.7013305247426813,
+    "depth_2q": 0.8072201638927501
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.2440528027357414,
+    "depth": 1.5531561166106822,
+    "depth_2q": 1.5098048111622622
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    18,
+    1,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    19,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    18,
+    1,
+    0
+   ],
+   "wtl_depth_vs_qiskit": [
+    16,
+    0,
+    3
+   ]
+  },
+  "Large-20 / ibm_heron_156": {
+   "cases": 20,
+   "quspect_O3": {
+    "n_2q": 0.754887896030585,
+    "depth": 0.6843205494564009,
+    "depth_2q": 0.7839856771183888
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.2131106180222309,
+    "depth": 1.6005832096008321,
+    "depth_2q": 1.5610150069742745
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    19,
+    1,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    20,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    19,
+    1,
+    0
+   ],
+   "wtl_depth_vs_qiskit": [
+    17,
+    0,
+    3
+   ]
+  },
+  "Large-20 / grid_12x12": {
+   "cases": 20,
+   "quspect_O3": {
+    "n_2q": 0.758665927748098,
+    "depth": 0.6600665382179536,
+    "depth_2q": 0.749379887072423
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.1090669970231255,
+    "depth": 1.2501344003170596,
+    "depth_2q": 1.2020994445046957
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    18,
+    2,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    19,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    17,
+    2,
+    1
+   ],
+   "wtl_depth_vs_qiskit": [
+    17,
+    1,
+    2
+   ]
+  },
+  "Large-20 / all topologies": {
+   "cases": 59,
+   "quspect_O3": {
+    "n_2q": 0.7550406196608546,
+    "depth": 0.6813668244609804,
+    "depth_2q": 0.779375288328293
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.1863751846522579,
+    "depth": 1.4577776730563643,
+    "depth_2q": 1.4134443859927743
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    55,
+    4,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    58,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    54,
+    4,
+    1
+   ],
+   "wtl_depth_vs_qiskit": [
+    50,
+    1,
+    8
+   ]
+  },
+  "XL-wide / ibm_eagle_127": {
+   "cases": 10,
+   "quspect_O3": {
+    "n_2q": 0.8065519516842555,
+    "depth": 0.7096355781882222,
+    "depth_2q": 0.8144010838649856
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.4790579706752067,
+    "depth": 1.5359995552490164,
+    "depth_2q": 1.5724265962964337
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    8,
+    0,
+    2
+   ],
+   "wtl_2q_vs_tket_O2": [
+    10,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    8,
+    0,
+    2
+   ],
+   "wtl_depth_vs_qiskit": [
+    7,
+    0,
+    3
+   ]
+  },
+  "XL-wide / ibm_heron_156": {
+   "cases": 28,
+   "quspect_O3": {
+    "n_2q": 0.7798231469280185,
+    "depth": 0.6402525758978663,
+    "depth_2q": 0.7185082947568723
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.3274060979383506,
+    "depth": 1.4524886331280291,
+    "depth_2q": 1.4921563601882064
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    20,
+    2,
+    6
+   ],
+   "wtl_2q_vs_tket_O2": [
+    27,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    19,
+    2,
+    7
+   ],
+   "wtl_depth_vs_qiskit": [
+    23,
+    1,
+    4
+   ]
+  },
+  "XL-wide / grid_12x12": {
+   "cases": 19,
+   "quspect_O3": {
+    "n_2q": 0.7877761604845652,
+    "depth": 0.6554175408090989,
+    "depth_2q": 0.7655415850962431
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.2776225509137167,
+    "depth": 1.123750355589826,
+    "depth_2q": 1.2210232082267025
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    11,
+    4,
+    4
+   ],
+   "wtl_2q_vs_tket_O2": [
+    19,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    11,
+    4,
+    4
+   ],
+   "wtl_depth_vs_qiskit": [
+    15,
+    2,
+    2
+   ]
+  },
+  "XL-wide / all topologies": {
+   "cases": 57,
+   "quspect_O3": {
+    "n_2q": 0.7871052056218217,
+    "depth": 0.6570214516313512,
+    "depth_2q": 0.7501632705468575
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.335710717250315,
+    "depth": 1.3465561513639575,
+    "depth_2q": 1.4085636762894331
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    39,
+    6,
+    12
+   ],
+   "wtl_2q_vs_tket_O2": [
+    56,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    38,
+    6,
+    13
+   ],
+   "wtl_depth_vs_qiskit": [
+    45,
+    3,
+    9
+   ]
+  },
+  "all / ibm_eagle_127": {
+   "cases": 29,
+   "quspect_O3": {
+    "n_2q": 0.7699804524290792,
+    "depth": 0.7041832989147263,
+    "depth_2q": 0.8096891624146043
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.3205393881816914,
+    "depth": 1.5472185216873566,
+    "depth_2q": 1.5311116664327105
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    26,
+    1,
+    2
+   ],
+   "wtl_2q_vs_tket_O2": [
+    29,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    26,
+    1,
+    2
+   ],
+   "wtl_depth_vs_qiskit": [
+    23,
+    0,
+    6
+   ]
+  },
+  "all / ibm_heron_156": {
+   "cases": 48,
+   "quspect_O3": {
+    "n_2q": 0.7693348930354549,
+    "depth": 0.658258441829139,
+    "depth_2q": 0.7450983393781007
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.2785294120289483,
+    "depth": 1.5124523697255718,
+    "depth_2q": 1.5204704272829839
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    39,
+    3,
+    6
+   ],
+   "wtl_2q_vs_tket_O2": [
+    47,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    38,
+    3,
+    7
+   ],
+   "wtl_depth_vs_qiskit": [
+    40,
+    1,
+    7
+   ]
+  },
+  "all / grid_12x12": {
+   "cases": 39,
+   "quspect_O3": {
+    "n_2q": 0.7727109431823108,
+    "depth": 0.6577975371511465,
+    "depth_2q": 0.7572104612451172
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.1882078622157006,
+    "depth": 1.1868796822747443,
+    "depth_2q": 1.2112817931635957
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    29,
+    6,
+    4
+   ],
+   "wtl_2q_vs_tket_O2": [
+    38,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    28,
+    6,
+    5
+   ],
+   "wtl_depth_vs_qiskit": [
+    32,
+    3,
+    4
+   ]
+  },
+  "all / all topologies": {
+   "cases": 116,
+   "quspect_O3": {
+    "n_2q": 0.770629872019257,
+    "depth": 0.6692933131376391,
+    "depth_2q": 0.7648816435822089
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.2575444646469858,
+    "depth": 1.4020225831625028,
+    "depth_2q": 1.4110439965124535
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    94,
+    10,
+    12
+   ],
+   "wtl_2q_vs_tket_O2": [
+    114,
+    0,
+    2
+   ],
+   "wtl_2q_vs_best": [
+    92,
+    10,
+    14
+   ],
+   "wtl_depth_vs_qiskit": [
+    95,
+    4,
+    17
+   ]
+  },
+  "bqskit / ibm_eagle_127": {
+   "cases": 3,
+   "quspect_O3": {
+    "n_2q": 0.7745756945815709,
+    "depth": 0.6753464509292206,
+    "depth_2q": 0.6966809236646644
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 2.5279356198260836,
+    "depth": 1.239358782667322,
+    "depth_2q": 1.100118184427656
+   },
+   "bqskit_O2": {
+    "n_2q": 2.8231148040571163,
+    "depth": 4.204882795735875,
+    "depth_2q": 2.0218535372186692
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    1,
+    1,
+    1
+   ],
+   "wtl_2q_vs_tket_O2": [
+    3,
+    0,
+    0
+   ],
+   "wtl_2q_vs_bqskit_O2": [
+    3,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    1,
+    1,
+    1
+   ],
+   "wtl_depth_vs_qiskit": [
+    2,
+    0,
+    1
+   ]
+  },
+  "bqskit / ibm_heron_156": {
+   "cases": 3,
+   "quspect_O3": {
+    "n_2q": 0.6799562093232139,
+    "depth": 0.592613614845453,
+    "depth_2q": 0.6319926697478894
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.7343633278077253,
+    "depth": 1.2272689881564487,
+    "depth_2q": 1.100560387773218
+   },
+   "bqskit_O2": {
+    "n_2q": 3.367890826532431,
+    "depth": 4.5820826238221155,
+    "depth_2q": 2.316126835338547
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    1,
+    2,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    3,
+    0,
+    0
+   ],
+   "wtl_2q_vs_bqskit_O2": [
+    3,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    1,
+    2,
+    0
+   ],
+   "wtl_depth_vs_qiskit": [
+    2,
+    1,
+    0
+   ]
+  },
+  "bqskit / grid_12x12": {
+   "cases": 6,
+   "quspect_O3": {
+    "n_2q": 0.7974550346720469,
+    "depth": 0.7097077251849786,
+    "depth_2q": 0.8442099744470976
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.4927063761708572,
+    "depth": 1.2996834856094357,
+    "depth_2q": 1.4218231157335286
+   },
+   "bqskit_O2": {
+    "n_2q": 1.850436523642545,
+    "depth": 2.688017199648913,
+    "depth_2q": 1.4734475603703103
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    3,
+    3,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    6,
+    0,
+    0
+   ],
+   "wtl_2q_vs_bqskit_O2": [
+    5,
+    1,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    3,
+    3,
+    0
+   ],
+   "wtl_depth_vs_qiskit": [
+    3,
+    2,
+    1
+   ]
+  },
+  "bqskit / all topologies": {
+   "cases": 12,
+   "quspect_O3": {
+    "n_2q": 0.7607453464918799,
+    "depth": 0.6700609796694468,
+    "depth_2q": 0.7484481677768697
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.7679245100928505,
+    "depth": 1.2660562529888038,
+    "depth_2q": 1.250794867491429
+   },
+   "bqskit_O2": {
+    "n_2q": 2.388684173194156,
+    "depth": 3.4349484552169285,
+    "depth_2q": 1.785645935928457
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    5,
+    6,
+    1
+   ],
+   "wtl_2q_vs_tket_O2": [
+    12,
+    0,
+    0
+   ],
+   "wtl_2q_vs_bqskit_O2": [
+    11,
+    1,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    5,
+    6,
+    1
+   ],
+   "wtl_depth_vs_qiskit": [
+    7,
+    3,
+    2
+   ]
+  },
+  "wtl_quspect_vs_bqskit": [
+   11,
+   1,
+   0
+  ],
+  "failures": [
+   {
+    "circuit": "qiskit_hidden_linear_function_60",
+    "topology": "ibm_eagle_127",
+    "compiler": "tket_O2",
+    "status": "invalid_coupling",
+    "error": "2 two-qubit gates not on a coupling edge"
+   },
+   {
+    "circuit": "qasmbench_qugan_71",
+    "topology": "grid_12x12",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qasmbench_qugan_71",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qasmbench_qugan_71",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_graph_state_gnp_80",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_graph_state_gnp_80",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_heisenberg_2d_trotter_64",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_heisenberg_2d_trotter_64",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_qaoa_3reg_64",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_qaoa_3reg_64",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_quantum_volume_48",
+    "topology": "grid_12x12",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_quantum_volume_48",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_quantum_volume_48",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_vbe_adder_73",
+    "topology": "grid_12x12",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_vbe_adder_73",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "qiskit_vbe_adder_73",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "xl_clifford_120",
+    "topology": "grid_12x12",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "xl_clifford_120",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "xl_clifford_120",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "xl_qaoa_3reg_120",
+    "topology": "grid_12x12",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "xl_qaoa_3reg_120",
+    "topology": "ibm_eagle_127",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   },
+   {
+    "circuit": "xl_qaoa_3reg_120",
+    "topology": "ibm_heron_156",
+    "compiler": "bqskit_O2",
+    "status": "timeout",
+    "error": ">900s"
+   }
+  ],
+  "per_case_n_2q": {
+   "custom_clifford_t_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 14913.0,
+    "quspect_O3": 13911.0,
+    "tket_O2": 18702.0
+   },
+   "custom_clifford_t_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 23101.0,
+    "quspect_O3": 21870.0,
+    "tket_O2": 29256.0
+   },
+   "custom_clifford_t_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 22817.0,
+    "quspect_O3": 21568.0,
+    "tket_O2": 29069.0
+   },
+   "mqt_qpeinexact_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4730.0,
+    "quspect_O3": 3872.0,
+    "tket_O2": 5115.0
+   },
+   "mqt_qpeinexact_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5753.0,
+    "quspect_O3": 4508.0,
+    "tket_O2": 8523.0
+   },
+   "mqt_qpeinexact_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5676.0,
+    "quspect_O3": 4673.0,
+    "tket_O2": 8446.0
+   },
+   "mqt_vqe_two_local_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 16175.0,
+    "quspect_O3": 12453.0,
+    "tket_O2": 18531.0
+   },
+   "mqt_vqe_two_local_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 16682.0,
+    "quspect_O3": 15026.0,
+    "tket_O2": 24517.0
+   },
+   "mqt_vqe_two_local_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 17839.0,
+    "quspect_O3": 15639.0,
+    "tket_O2": 27744.0
+   },
+   "qasmbench_multiplier_75|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 16992.0,
+    "quspect_O3": 13048.0,
+    "tket_O2": 18936.0
+   },
+   "qasmbench_multiplier_75|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 21465.0,
+    "quspect_O3": 17652.0,
+    "tket_O2": 24429.0
+   },
+   "qasmbench_multiplier_75|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 21310.0,
+    "quspect_O3": 17842.0,
+    "tket_O2": 28684.0
+   },
+   "qasmbench_qugan_71|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1065.0,
+    "quspect_O3": 599.0,
+    "tket_O2": 1119.0
+   },
+   "qasmbench_qugan_71|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1289.0,
+    "quspect_O3": 743.0,
+    "tket_O2": 1418.0
+   },
+   "qasmbench_qugan_71|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1343.0,
+    "quspect_O3": 736.0,
+    "tket_O2": 1295.0
+   },
+   "qasmbench_qv_100|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 68562.0,
+    "quspect_O3": 60248.0,
+    "tket_O2": 74301.0
+   },
+   "qasmbench_qv_100|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 98178.0,
+    "quspect_O3": 90719.0,
+    "tket_O2": 119904.0
+   },
+   "qasmbench_qv_100|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 98280.0,
+    "quspect_O3": 91430.0,
+    "tket_O2": 119526.0
+   },
+   "qasmbench_wstate_76|grid_12x12": {
+    "bqskit_O2": 458.0,
+    "qiskit_O3": 150.0,
+    "quspect_O3": 150.0,
+    "tket_O2": 186.0
+   },
+   "qasmbench_wstate_76|ibm_eagle_127": {
+    "bqskit_O2": 762.0,
+    "qiskit_O3": 150.0,
+    "quspect_O3": 150.0,
+    "tket_O2": 309.0
+   },
+   "qasmbench_wstate_76|ibm_heron_156": {
+    "bqskit_O2": 794.0,
+    "qiskit_O3": 150.0,
+    "quspect_O3": 150.0,
+    "tket_O2": 171.0
+   },
+   "qiskit_aqft_80|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5352.0,
+    "quspect_O3": 4214.0,
+    "tket_O2": 4191.0
+   },
+   "qiskit_aqft_80|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6929.0,
+    "quspect_O3": 5234.0,
+    "tket_O2": 5933.0
+   },
+   "qiskit_aqft_80|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6795.0,
+    "quspect_O3": 5382.0,
+    "tket_O2": 6154.0
+   },
+   "qiskit_draper_adder_64|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5974.0,
+    "quspect_O3": 4991.0,
+    "tket_O2": 5599.0
+   },
+   "qiskit_draper_adder_64|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 7582.0,
+    "quspect_O3": 5499.0,
+    "tket_O2": 8053.0
+   },
+   "qiskit_draper_adder_64|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 7686.0,
+    "quspect_O3": 5952.0,
+    "tket_O2": 7010.0
+   },
+   "qiskit_graph_state_gnp_80|grid_12x12": {
+    "bqskit_O2": 1535.0,
+    "qiskit_O3": 995.0,
+    "quspect_O3": 828.0,
+    "tket_O2": 1352.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1664.0,
+    "quspect_O3": 1392.0,
+    "tket_O2": 2374.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1671.0,
+    "quspect_O3": 1296.0,
+    "tket_O2": 2441.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|grid_12x12": {
+    "bqskit_O2": 1008.0,
+    "qiskit_O3": 1008.0,
+    "quspect_O3": 1008.0,
+    "tket_O2": 1827.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2733.0,
+    "quspect_O3": 2278.0,
+    "tket_O2": 3519.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2718.0,
+    "quspect_O3": 2297.0,
+    "tket_O2": 3207.0
+   },
+   "qiskit_hidden_linear_function_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3988.0,
+    "quspect_O3": 2639.0,
+    "tket_O2": 4433.0
+   },
+   "qiskit_hidden_linear_function_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6046.0,
+    "quspect_O3": 5084.0,
+    "tket_O2": NaN
+   },
+   "qiskit_hidden_linear_function_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6076.0,
+    "quspect_O3": 5028.0,
+    "tket_O2": 7271.0
+   },
+   "qiskit_hrs_multiplier_41|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 21151.0,
+    "quspect_O3": 14264.0,
+    "tket_O2": 18126.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 21654.0,
+    "quspect_O3": 16753.0,
+    "tket_O2": 21140.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 22137.0,
+    "quspect_O3": 16692.0,
+    "tket_O2": 19223.0
+   },
+   "qiskit_qaoa_3reg_64|grid_12x12": {
+    "bqskit_O2": 2014.0,
+    "qiskit_O3": 1534.0,
+    "quspect_O3": 1376.0,
+    "tket_O2": 2233.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2487.0,
+    "quspect_O3": 2232.0,
+    "tket_O2": 3646.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2485.0,
+    "quspect_O3": 2224.0,
+    "tket_O2": 3592.0
+   },
+   "qiskit_qaoa_sk_40|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5906.0,
+    "quspect_O3": 5375.0,
+    "tket_O2": 5730.0
+   },
+   "qiskit_qaoa_sk_40|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6432.0,
+    "quspect_O3": 5252.0,
+    "tket_O2": 6231.0
+   },
+   "qiskit_qaoa_sk_40|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6549.0,
+    "quspect_O3": 5672.0,
+    "tket_O2": 8417.0
+   },
+   "qiskit_qpe_random_u_42|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3077.0,
+    "quspect_O3": 2305.0,
+    "tket_O2": 3351.0
+   },
+   "qiskit_qpe_random_u_42|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3598.0,
+    "quspect_O3": 2724.0,
+    "tket_O2": 5292.0
+   },
+   "qiskit_qpe_random_u_42|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3679.0,
+    "quspect_O3": 2803.0,
+    "tket_O2": 5449.0
+   },
+   "qiskit_quantum_volume_48|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3225.0,
+    "quspect_O3": 2916.0,
+    "tket_O2": 3993.0
+   },
+   "qiskit_quantum_volume_48|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4608.0,
+    "quspect_O3": 4338.0,
+    "tket_O2": 6516.0
+   },
+   "qiskit_quantum_volume_48|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4731.0,
+    "quspect_O3": 4353.0,
+    "tket_O2": 6060.0
+   },
+   "qiskit_rgqft_multiplier_40|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 21023.0,
+    "quspect_O3": 9058.0,
+    "tket_O2": 15865.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 26702.0,
+    "quspect_O3": 13836.0,
+    "tket_O2": 20326.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 26584.0,
+    "quspect_O3": 13527.0,
+    "tket_O2": 21175.0
+   },
+   "qiskit_tfim_2d_trotter_49|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1332.0,
+    "quspect_O3": 838.0,
+    "tket_O2": 1324.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4093.0,
+    "quspect_O3": 2056.0,
+    "tket_O2": 5178.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4608.0,
+    "quspect_O3": 2199.0,
+    "tket_O2": 5192.0
+   },
+   "qiskit_vbe_adder_73|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1212.0,
+    "quspect_O3": 592.0,
+    "tket_O2": 1598.0
+   },
+   "qiskit_vbe_adder_73|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1393.0,
+    "quspect_O3": 519.0,
+    "tket_O2": 2191.0
+   },
+   "qiskit_vbe_adder_73|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1356.0,
+    "quspect_O3": 508.0,
+    "tket_O2": 2602.0
+   },
+   "xl_aqft_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5790.0,
+    "quspect_O3": 4258.0,
+    "tket_O2": 4853.0
+   },
+   "xl_aqft_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 8065.0,
+    "quspect_O3": 5686.0,
+    "tket_O2": 5907.0
+   },
+   "xl_aqft_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 8122.0,
+    "quspect_O3": 5983.0,
+    "tket_O2": 5843.0
+   },
+   "xl_aqft_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 7102.0,
+    "quspect_O3": 5104.0,
+    "tket_O2": 6007.0
+   },
+   "xl_aqft_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 9275.0,
+    "quspect_O3": 7079.0,
+    "tket_O2": 7169.0
+   },
+   "xl_aqft_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 11107.0,
+    "quspect_O3": 7976.0,
+    "tket_O2": 8338.0
+   },
+   "xl_bv_120|grid_12x12": {
+    "bqskit_O2": 309.0,
+    "qiskit_O3": 238.0,
+    "quspect_O3": 82.0,
+    "tket_O2": 262.0
+   },
+   "xl_bv_120|ibm_eagle_127": {
+    "bqskit_O2": 410.0,
+    "qiskit_O3": 301.0,
+    "quspect_O3": 118.0,
+    "tket_O2": 1090.0
+   },
+   "xl_bv_120|ibm_heron_156": {
+    "bqskit_O2": 471.0,
+    "qiskit_O3": 334.0,
+    "quspect_O3": 105.0,
+    "tket_O2": 645.0
+   },
+   "xl_bv_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 354.0,
+    "quspect_O3": 115.0,
+    "tket_O2": 314.0
+   },
+   "xl_bv_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 396.0,
+    "quspect_O3": 207.0,
+    "tket_O2": 876.0
+   },
+   "xl_bv_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 408.0,
+    "quspect_O3": 215.0,
+    "tket_O2": 451.0
+   },
+   "xl_clifford_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6345.0,
+    "quspect_O3": 6599.0,
+    "tket_O2": 7609.0
+   },
+   "xl_clifford_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 9799.0,
+    "quspect_O3": 9690.0,
+    "tket_O2": 13806.0
+   },
+   "xl_clifford_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 9974.0,
+    "quspect_O3": 10063.0,
+    "tket_O2": 13759.0
+   },
+   "xl_clifford_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 8186.0,
+    "quspect_O3": 8600.0,
+    "tket_O2": 9012.0
+   },
+   "xl_clifford_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 12255.0,
+    "quspect_O3": 12634.0,
+    "tket_O2": 17848.0
+   },
+   "xl_clifford_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 14687.0,
+    "quspect_O3": 15477.0,
+    "tket_O2": 22441.0
+   },
+   "xl_clifford_t_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 14375.0,
+    "quspect_O3": 14478.0,
+    "tket_O2": 16607.0
+   },
+   "xl_clifford_t_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 21703.0,
+    "quspect_O3": 22093.0,
+    "tket_O2": 28851.0
+   },
+   "xl_clifford_t_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 21560.0,
+    "quspect_O3": 22247.0,
+    "tket_O2": 28181.0
+   },
+   "xl_clifford_t_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 18662.0,
+    "quspect_O3": 19338.0,
+    "tket_O2": 21631.0
+   },
+   "xl_clifford_t_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 28154.0,
+    "quspect_O3": 29326.0,
+    "tket_O2": 37239.0
+   },
+   "xl_clifford_t_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 33629.0,
+    "quspect_O3": 35580.0,
+    "tket_O2": 44359.0
+   },
+   "xl_ghz_120|grid_12x12": {
+    "bqskit_O2": 595.0,
+    "qiskit_O3": 119.0,
+    "quspect_O3": 119.0,
+    "tket_O2": 269.0
+   },
+   "xl_ghz_120|ibm_eagle_127": {
+    "bqskit_O2": 491.0,
+    "qiskit_O3": 151.0,
+    "quspect_O3": 179.0,
+    "tket_O2": 327.0
+   },
+   "xl_ghz_120|ibm_heron_156": {
+    "bqskit_O2": 609.0,
+    "qiskit_O3": 119.0,
+    "quspect_O3": 119.0,
+    "tket_O2": 282.0
+   },
+   "xl_ghz_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 139.0,
+    "quspect_O3": 139.0,
+    "tket_O2": 391.0
+   },
+   "xl_ghz_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 371.0,
+    "quspect_O3": 195.0,
+    "tket_O2": 386.0
+   },
+   "xl_ghz_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 515.0,
+    "quspect_O3": 309.0,
+    "tket_O2": 642.0
+   },
+   "xl_heisenberg_1d_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1071.0,
+    "quspect_O3": 1071.0,
+    "tket_O2": 1113.0
+   },
+   "xl_heisenberg_1d_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1269.0,
+    "quspect_O3": 1247.0,
+    "tket_O2": 1581.0
+   },
+   "xl_heisenberg_1d_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1071.0,
+    "quspect_O3": 1071.0,
+    "tket_O2": 1422.0
+   },
+   "xl_heisenberg_1d_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1251.0,
+    "quspect_O3": 1251.0,
+    "tket_O2": 1293.0
+   },
+   "xl_heisenberg_1d_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1773.0,
+    "quspect_O3": 1478.0,
+    "tket_O2": 1776.0
+   },
+   "xl_heisenberg_1d_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2532.0,
+    "quspect_O3": 1925.0,
+    "tket_O2": 2586.0
+   },
+   "xl_qaoa_3reg_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1182.0,
+    "quspect_O3": 1059.0,
+    "tket_O2": 1635.0
+   },
+   "xl_qaoa_3reg_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1840.0,
+    "quspect_O3": 1769.0,
+    "tket_O2": 2664.0
+   },
+   "xl_qaoa_3reg_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1916.0,
+    "quspect_O3": 1800.0,
+    "tket_O2": 2525.0
+   },
+   "xl_qaoa_3reg_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1618.0,
+    "quspect_O3": 1545.0,
+    "tket_O2": 2187.0
+   },
+   "xl_qaoa_3reg_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2623.0,
+    "quspect_O3": 2466.0,
+    "tket_O2": 3415.0
+   },
+   "xl_qaoa_3reg_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2687.0,
+    "quspect_O3": 2675.0,
+    "tket_O2": 3781.0
+   },
+   "xl_qft_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 10792.0,
+    "quspect_O3": 8358.0,
+    "tket_O2": 11223.0
+   },
+   "xl_qft_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 13870.0,
+    "quspect_O3": 9026.0,
+    "tket_O2": 15511.0
+   },
+   "xl_qft_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 13935.0,
+    "quspect_O3": 9868.0,
+    "tket_O2": 15656.0
+   },
+   "xl_qv_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2997.0,
+    "quspect_O3": 2645.0,
+    "tket_O2": 4290.0
+   },
+   "xl_qv_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4104.0,
+    "quspect_O3": 3915.0,
+    "tket_O2": 6957.0
+   },
+   "xl_qv_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4197.0,
+    "quspect_O3": 3843.0,
+    "tket_O2": 7254.0
+   },
+   "xl_qv_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3684.0,
+    "quspect_O3": 3324.0,
+    "tket_O2": 5649.0
+   },
+   "xl_qv_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5457.0,
+    "quspect_O3": 5058.0,
+    "tket_O2": 9219.0
+   },
+   "xl_qv_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6252.0,
+    "quspect_O3": 5775.0,
+    "tket_O2": 10290.0
+   },
+   "xl_tfim_2d_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1740.0,
+    "quspect_O3": 1306.0,
+    "tket_O2": 4727.0
+   },
+   "xl_tfim_2d_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 7299.0,
+    "quspect_O3": 4396.0,
+    "tket_O2": 9941.0
+   },
+   "xl_tfim_2d_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 7127.0,
+    "quspect_O3": 4133.0,
+    "tket_O2": 10501.0
+   },
+   "xl_tfim_2d_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5044.0,
+    "quspect_O3": 2031.0,
+    "tket_O2": 5471.0
+   },
+   "xl_tfim_2d_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 8155.0,
+    "quspect_O3": 4937.0,
+    "tket_O2": 14195.0
+   },
+   "xl_tfim_2d_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 10554.0,
+    "quspect_O3": 6689.0,
+    "tket_O2": 15235.0
+   }
+  },
+  "per_case_depth": {
+   "custom_clifford_t_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5686.0,
+    "quspect_O3": 4675.0,
+    "tket_O2": 7545.0
+   },
+   "custom_clifford_t_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6464.0,
+    "quspect_O3": 6395.0,
+    "tket_O2": 11749.0
+   },
+   "custom_clifford_t_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6915.0,
+    "quspect_O3": 5937.0,
+    "tket_O2": 12207.0
+   },
+   "mqt_qpeinexact_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3627.0,
+    "quspect_O3": 2458.0,
+    "tket_O2": 4191.0
+   },
+   "mqt_qpeinexact_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3198.0,
+    "quspect_O3": 2728.0,
+    "tket_O2": 6204.0
+   },
+   "mqt_qpeinexact_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3719.0,
+    "quspect_O3": 2431.0,
+    "tket_O2": 6729.0
+   },
+   "mqt_vqe_two_local_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4782.0,
+    "quspect_O3": 3216.0,
+    "tket_O2": 8659.0
+   },
+   "mqt_vqe_two_local_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2841.0,
+    "quspect_O3": 4164.0,
+    "tket_O2": 10685.0
+   },
+   "mqt_vqe_two_local_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2525.0,
+    "quspect_O3": 3963.0,
+    "tket_O2": 11312.0
+   },
+   "qasmbench_multiplier_75|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 20478.0,
+    "quspect_O3": 15204.0,
+    "tket_O2": 28210.0
+   },
+   "qasmbench_multiplier_75|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 23342.0,
+    "quspect_O3": 19263.0,
+    "tket_O2": 33780.0
+   },
+   "qasmbench_multiplier_75|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 23918.0,
+    "quspect_O3": 19825.0,
+    "tket_O2": 35937.0
+   },
+   "qasmbench_qugan_71|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1182.0,
+    "quspect_O3": 712.0,
+    "tket_O2": 1389.0
+   },
+   "qasmbench_qugan_71|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1357.0,
+    "quspect_O3": 677.0,
+    "tket_O2": 1551.0
+   },
+   "qasmbench_qugan_71|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1186.0,
+    "quspect_O3": 655.0,
+    "tket_O2": 1378.0
+   },
+   "qasmbench_qv_100|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 35884.0,
+    "quspect_O3": 23559.0,
+    "tket_O2": 36610.0
+   },
+   "qasmbench_qv_100|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 32807.0,
+    "quspect_O3": 24872.0,
+    "tket_O2": 58714.0
+   },
+   "qasmbench_qv_100|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 34121.0,
+    "quspect_O3": 23624.0,
+    "tket_O2": 57613.0
+   },
+   "qasmbench_wstate_76|grid_12x12": {
+    "bqskit_O2": 1046.0,
+    "qiskit_O3": 381.0,
+    "quspect_O3": 306.0,
+    "tket_O2": 545.0
+   },
+   "qasmbench_wstate_76|ibm_eagle_127": {
+    "bqskit_O2": 1672.0,
+    "qiskit_O3": 381.0,
+    "quspect_O3": 306.0,
+    "tket_O2": 557.0
+   },
+   "qasmbench_wstate_76|ibm_heron_156": {
+    "bqskit_O2": 1839.0,
+    "qiskit_O3": 381.0,
+    "quspect_O3": 306.0,
+    "tket_O2": 557.0
+   },
+   "qiskit_aqft_80|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4190.0,
+    "quspect_O3": 2421.0,
+    "tket_O2": 3732.0
+   },
+   "qiskit_aqft_80|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3653.0,
+    "quspect_O3": 3030.0,
+    "tket_O2": 4905.0
+   },
+   "qiskit_aqft_80|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3889.0,
+    "quspect_O3": 2852.0,
+    "tket_O2": 5882.0
+   },
+   "qiskit_draper_adder_64|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3947.0,
+    "quspect_O3": 2910.0,
+    "tket_O2": 4535.0
+   },
+   "qiskit_draper_adder_64|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3350.0,
+    "quspect_O3": 2249.0,
+    "tket_O2": 5330.0
+   },
+   "qiskit_draper_adder_64|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4212.0,
+    "quspect_O3": 2872.0,
+    "tket_O2": 4247.0
+   },
+   "qiskit_graph_state_gnp_80|grid_12x12": {
+    "bqskit_O2": 1383.0,
+    "qiskit_O3": 403.0,
+    "quspect_O3": 403.0,
+    "tket_O2": 629.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 510.0,
+    "quspect_O3": 676.0,
+    "tket_O2": 1042.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 563.0,
+    "quspect_O3": 418.0,
+    "tket_O2": 1166.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|grid_12x12": {
+    "bqskit_O2": 653.0,
+    "qiskit_O3": 909.0,
+    "quspect_O3": 368.0,
+    "tket_O2": 1522.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2274.0,
+    "quspect_O3": 1056.0,
+    "tket_O2": 2465.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2270.0,
+    "quspect_O3": 1306.0,
+    "tket_O2": 2248.0
+   },
+   "qiskit_hidden_linear_function_60|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1370.0,
+    "quspect_O3": 2252.0,
+    "tket_O2": 2592.0
+   },
+   "qiskit_hidden_linear_function_60|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2014.0,
+    "quspect_O3": 2913.0,
+    "tket_O2": NaN
+   },
+   "qiskit_hidden_linear_function_60|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1899.0,
+    "quspect_O3": 2790.0,
+    "tket_O2": 3828.0
+   },
+   "qiskit_hrs_multiplier_41|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 50341.0,
+    "quspect_O3": 32937.0,
+    "tket_O2": 50482.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 52587.0,
+    "quspect_O3": 34012.0,
+    "tket_O2": 56018.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 52891.0,
+    "quspect_O3": 33689.0,
+    "tket_O2": 55656.0
+   },
+   "qiskit_qaoa_3reg_64|grid_12x12": {
+    "bqskit_O2": 1582.0,
+    "qiskit_O3": 463.0,
+    "quspect_O3": 512.0,
+    "tket_O2": 796.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 697.0,
+    "quspect_O3": 896.0,
+    "tket_O2": 1602.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 689.0,
+    "quspect_O3": 521.0,
+    "tket_O2": 1482.0
+   },
+   "qiskit_qaoa_sk_40|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2524.0,
+    "quspect_O3": 2123.0,
+    "tket_O2": 3488.0
+   },
+   "qiskit_qaoa_sk_40|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2033.0,
+    "quspect_O3": 1798.0,
+    "tket_O2": 2934.0
+   },
+   "qiskit_qaoa_sk_40|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1821.0,
+    "quspect_O3": 1969.0,
+    "tket_O2": 5551.0
+   },
+   "qiskit_qpe_random_u_42|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3796.0,
+    "quspect_O3": 1977.0,
+    "tket_O2": 3563.0
+   },
+   "qiskit_qpe_random_u_42|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3517.0,
+    "quspect_O3": 2103.0,
+    "tket_O2": 5072.0
+   },
+   "qiskit_qpe_random_u_42|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3192.0,
+    "quspect_O3": 2125.0,
+    "tket_O2": 4901.0
+   },
+   "qiskit_quantum_volume_48|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2696.0,
+    "quspect_O3": 2337.0,
+    "tket_O2": 2406.0
+   },
+   "qiskit_quantum_volume_48|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2819.0,
+    "quspect_O3": 2162.0,
+    "tket_O2": 3923.0
+   },
+   "qiskit_quantum_volume_48|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2856.0,
+    "quspect_O3": 1722.0,
+    "tket_O2": 3679.0
+   },
+   "qiskit_rgqft_multiplier_40|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 39113.0,
+    "quspect_O3": 8598.0,
+    "tket_O2": 35423.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 43745.0,
+    "quspect_O3": 11244.0,
+    "tket_O2": 39915.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 43999.0,
+    "quspect_O3": 10721.0,
+    "tket_O2": 38642.0
+   },
+   "qiskit_tfim_2d_trotter_49|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1047.0,
+    "quspect_O3": 348.0,
+    "tket_O2": 1035.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2718.0,
+    "quspect_O3": 936.0,
+    "tket_O2": 3804.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3132.0,
+    "quspect_O3": 1193.0,
+    "tket_O2": 4083.0
+   },
+   "qiskit_vbe_adder_73|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2018.0,
+    "quspect_O3": 989.0,
+    "tket_O2": 2958.0
+   },
+   "qiskit_vbe_adder_73|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2459.0,
+    "quspect_O3": 916.0,
+    "tket_O2": 4296.0
+   },
+   "qiskit_vbe_adder_73|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2530.0,
+    "quspect_O3": 940.0,
+    "tket_O2": 5072.0
+   },
+   "xl_aqft_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5988.0,
+    "quspect_O3": 4686.0,
+    "tket_O2": 4900.0
+   },
+   "xl_aqft_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6225.0,
+    "quspect_O3": 5963.0,
+    "tket_O2": 5769.0
+   },
+   "xl_aqft_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6217.0,
+    "quspect_O3": 6723.0,
+    "tket_O2": 5808.0
+   },
+   "xl_aqft_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 7077.0,
+    "quspect_O3": 5640.0,
+    "tket_O2": 5780.0
+   },
+   "xl_aqft_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 7057.0,
+    "quspect_O3": 8024.0,
+    "tket_O2": 6668.0
+   },
+   "xl_aqft_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 8425.0,
+    "quspect_O3": 7843.0,
+    "tket_O2": 7597.0
+   },
+   "xl_bv_120|grid_12x12": {
+    "bqskit_O2": 722.0,
+    "qiskit_O3": 408.0,
+    "quspect_O3": 145.0,
+    "tket_O2": 277.0
+   },
+   "xl_bv_120|ibm_eagle_127": {
+    "bqskit_O2": 1003.0,
+    "qiskit_O3": 480.0,
+    "quspect_O3": 151.0,
+    "tket_O2": 437.0
+   },
+   "xl_bv_120|ibm_heron_156": {
+    "bqskit_O2": 1147.0,
+    "qiskit_O3": 575.0,
+    "quspect_O3": 149.0,
+    "tket_O2": 566.0
+   },
+   "xl_bv_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 585.0,
+    "quspect_O3": 201.0,
+    "tket_O2": 454.0
+   },
+   "xl_bv_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 705.0,
+    "quspect_O3": 268.0,
+    "tket_O2": 622.0
+   },
+   "xl_bv_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 749.0,
+    "quspect_O3": 243.0,
+    "tket_O2": 689.0
+   },
+   "xl_clifford_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1500.0,
+    "quspect_O3": 1482.0,
+    "tket_O2": 1874.0
+   },
+   "xl_clifford_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1671.0,
+    "quspect_O3": 1693.0,
+    "tket_O2": 4047.0
+   },
+   "xl_clifford_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1805.0,
+    "quspect_O3": 1503.0,
+    "tket_O2": 3817.0
+   },
+   "xl_clifford_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1782.0,
+    "quspect_O3": 1592.0,
+    "tket_O2": 2154.0
+   },
+   "xl_clifford_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2107.0,
+    "quspect_O3": 2025.0,
+    "tket_O2": 4671.0
+   },
+   "xl_clifford_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2192.0,
+    "quspect_O3": 2123.0,
+    "tket_O2": 5964.0
+   },
+   "xl_clifford_t_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3344.0,
+    "quspect_O3": 3696.0,
+    "tket_O2": 4543.0
+   },
+   "xl_clifford_t_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4298.0,
+    "quspect_O3": 4027.0,
+    "tket_O2": 8147.0
+   },
+   "xl_clifford_t_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3893.0,
+    "quspect_O3": 3964.0,
+    "tket_O2": 9460.0
+   },
+   "xl_clifford_t_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3957.0,
+    "quspect_O3": 4334.0,
+    "tket_O2": 4801.0
+   },
+   "xl_clifford_t_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4868.0,
+    "quspect_O3": 4615.0,
+    "tket_O2": 10254.0
+   },
+   "xl_clifford_t_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5070.0,
+    "quspect_O3": 5218.0,
+    "tket_O2": 12196.0
+   },
+   "xl_ghz_120|grid_12x12": {
+    "bqskit_O2": 2203.0,
+    "qiskit_O3": 239.0,
+    "quspect_O3": 239.0,
+    "tket_O2": 264.0
+   },
+   "xl_ghz_120|ibm_eagle_127": {
+    "bqskit_O2": 2035.0,
+    "qiskit_O3": 251.0,
+    "quspect_O3": 306.0,
+    "tket_O2": 359.0
+   },
+   "xl_ghz_120|ibm_heron_156": {
+    "bqskit_O2": 2388.0,
+    "qiskit_O3": 239.0,
+    "quspect_O3": 239.0,
+    "tket_O2": 307.0
+   },
+   "xl_ghz_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 279.0,
+    "quspect_O3": 279.0,
+    "tket_O2": 379.0
+   },
+   "xl_ghz_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 605.0,
+    "quspect_O3": 350.0,
+    "tket_O2": 494.0
+   },
+   "xl_ghz_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 788.0,
+    "quspect_O3": 445.0,
+    "tket_O2": 663.0
+   },
+   "xl_heisenberg_1d_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3302.0,
+    "quspect_O3": 1351.0,
+    "tket_O2": 1656.0
+   },
+   "xl_heisenberg_1d_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3800.0,
+    "quspect_O3": 1536.0,
+    "tket_O2": 2656.0
+   },
+   "xl_heisenberg_1d_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3302.0,
+    "quspect_O3": 1351.0,
+    "tket_O2": 2127.0
+   },
+   "xl_heisenberg_1d_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3842.0,
+    "quspect_O3": 1571.0,
+    "tket_O2": 1916.0
+   },
+   "xl_heisenberg_1d_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6411.0,
+    "quspect_O3": 1786.0,
+    "tket_O2": 2706.0
+   },
+   "xl_heisenberg_1d_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 9542.0,
+    "quspect_O3": 2456.0,
+    "tket_O2": 3218.0
+   },
+   "xl_qaoa_3reg_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 265.0,
+    "quspect_O3": 218.0,
+    "tket_O2": 541.0
+   },
+   "xl_qaoa_3reg_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 330.0,
+    "quspect_O3": 381.0,
+    "tket_O2": 935.0
+   },
+   "xl_qaoa_3reg_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 453.0,
+    "quspect_O3": 296.0,
+    "tket_O2": 1017.0
+   },
+   "xl_qaoa_3reg_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 398.0,
+    "quspect_O3": 258.0,
+    "tket_O2": 675.0
+   },
+   "xl_qaoa_3reg_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 489.0,
+    "quspect_O3": 406.0,
+    "tket_O2": 980.0
+   },
+   "xl_qaoa_3reg_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 553.0,
+    "quspect_O3": 433.0,
+    "tket_O2": 1773.0
+   },
+   "xl_qft_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6763.0,
+    "quspect_O3": 4115.0,
+    "tket_O2": 7626.0
+   },
+   "xl_qft_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 6186.0,
+    "quspect_O3": 3141.0,
+    "tket_O2": 10336.0
+   },
+   "xl_qft_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 5913.0,
+    "quspect_O3": 4244.0,
+    "tket_O2": 10662.0
+   },
+   "xl_qv_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 917.0,
+    "quspect_O3": 596.0,
+    "tket_O2": 1481.0
+   },
+   "xl_qv_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 991.0,
+    "quspect_O3": 740.0,
+    "tket_O2": 2548.0
+   },
+   "xl_qv_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 997.0,
+    "quspect_O3": 602.0,
+    "tket_O2": 2578.0
+   },
+   "xl_qv_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1233.0,
+    "quspect_O3": 699.0,
+    "tket_O2": 1845.0
+   },
+   "xl_qv_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1124.0,
+    "quspect_O3": 795.0,
+    "tket_O2": 3232.0
+   },
+   "xl_qv_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 1204.0,
+    "quspect_O3": 787.0,
+    "tket_O2": 3834.0
+   },
+   "xl_tfim_2d_120|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 839.0,
+    "quspect_O3": 469.0,
+    "tket_O2": 2195.0
+   },
+   "xl_tfim_2d_120|ibm_eagle_127": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3142.0,
+    "quspect_O3": 1649.0,
+    "tket_O2": 4873.0
+   },
+   "xl_tfim_2d_120|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3281.0,
+    "quspect_O3": 1620.0,
+    "tket_O2": 6016.0
+   },
+   "xl_tfim_2d_140|grid_12x12": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 2288.0,
+    "quspect_O3": 821.0,
+    "tket_O2": 2586.0
+   },
+   "xl_tfim_2d_140|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 3117.0,
+    "quspect_O3": 1715.0,
+    "tket_O2": 6504.0
+   },
+   "xl_tfim_2d_156|ibm_heron_156": {
+    "bqskit_O2": NaN,
+    "qiskit_O3": 4104.0,
+    "quspect_O3": 2487.0,
+    "tket_O2": 7459.0
+   }
+  }
+ },
+ "ibm": {
+  "runs": [
+   "20261107-012017_previous-xl-ibm-ext",
+   "20261108-014948_final-xl-ibm"
+  ],
+  "Large-20 / ibm_eagle_127": {
+   "cases": 19,
+   "quspect_O3": {
+    "n_2q": 0.8618783694878076,
+    "depth": 0.7452603002756203,
+    "depth_2q": 0.9057802834283991
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.4457728111524284,
+    "depth": 1.4781729424943912,
+    "depth_2q": 1.7108917300340238
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    14,
+    1,
+    4
+   ],
+   "wtl_2q_vs_tket_O2": [
+    19,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    14,
+    1,
+    4
+   ],
+   "wtl_depth_vs_qiskit": [
+    13,
+    0,
+    6
+   ]
+  },
+  "Large-20 / ibm_heron_156": {
+   "cases": 20,
+   "quspect_O3": {
+    "n_2q": 0.8621004824767092,
+    "depth": 0.7265731233105948,
+    "depth_2q": 0.8658455327324224
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.3910717709777287,
+    "depth": 1.4974940700931658,
+    "depth_2q": 1.748357127982993
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    16,
+    1,
+    3
+   ],
+   "wtl_2q_vs_tket_O2": [
+    20,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    16,
+    1,
+    3
+   ],
+   "wtl_depth_vs_qiskit": [
+    16,
+    0,
+    4
+   ]
+  },
+  "Large-20 / all topologies": {
+   "cases": 39,
+   "quspect_O3": {
+    "n_2q": 0.8619922664352598,
+    "depth": 0.7356178600675775,
+    "depth_2q": 0.8850760415067506
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.4174574967800946,
+    "depth": 1.4880498683902343,
+    "depth_2q": 1.7300033667024872
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    30,
+    2,
+    7
+   ],
+   "wtl_2q_vs_tket_O2": [
+    39,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    30,
+    2,
+    7
+   ],
+   "wtl_depth_vs_qiskit": [
+    29,
+    0,
+    10
+   ]
+  },
+  "XL-wide / ibm_eagle_127": {
+   "cases": 10,
+   "quspect_O3": {
+    "n_2q": 0.8519056603878067,
+    "depth": 0.7683001922012128,
+    "depth_2q": 0.8625780614420276
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.5650101652272137,
+    "depth": 1.517438476203849,
+    "depth_2q": 1.6710785760167468
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    6,
+    0,
+    4
+   ],
+   "wtl_2q_vs_tket_O2": [
+    10,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    6,
+    0,
+    4
+   ],
+   "wtl_depth_vs_qiskit": [
+    7,
+    1,
+    2
+   ]
+  },
+  "XL-wide / ibm_heron_156": {
+   "cases": 28,
+   "quspect_O3": {
+    "n_2q": 0.8155167499733496,
+    "depth": 0.7247825881387733,
+    "depth_2q": 0.7582849786877347
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.3893123255647815,
+    "depth": 1.5072910529724408,
+    "depth_2q": 1.5672508870906086
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    19,
+    2,
+    7
+   ],
+   "wtl_2q_vs_tket_O2": [
+    27,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    18,
+    2,
+    8
+   ],
+   "wtl_depth_vs_qiskit": [
+    22,
+    0,
+    6
+   ]
+  },
+  "XL-wide / all topologies": {
+   "cases": 38,
+   "quspect_O3": {
+    "n_2q": 0.8249393033357253,
+    "depth": 0.7359897210446725,
+    "depth_2q": 0.7844410925082765
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.433539610787618,
+    "depth": 1.509954829890897,
+    "depth_2q": 1.593931554517235
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    25,
+    2,
+    11
+   ],
+   "wtl_2q_vs_tket_O2": [
+    37,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    24,
+    2,
+    12
+   ],
+   "wtl_depth_vs_qiskit": [
+    29,
+    1,
+    8
+   ]
+  },
+  "all / ibm_eagle_127": {
+   "cases": 29,
+   "quspect_O3": {
+    "n_2q": 0.8584263855153866,
+    "depth": 0.7531259753481085,
+    "depth_2q": 0.8906438747359591
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.4858262339796295,
+    "depth": 1.4915966568794152,
+    "depth_2q": 1.6970570368935327
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    20,
+    1,
+    8
+   ],
+   "wtl_2q_vs_tket_O2": [
+    29,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    20,
+    1,
+    8
+   ],
+   "wtl_depth_vs_qiskit": [
+    20,
+    1,
+    8
+   ]
+  },
+  "all / ibm_heron_156": {
+   "cases": 48,
+   "quspect_O3": {
+    "n_2q": 0.8346126634818426,
+    "depth": 0.7255281075920197,
+    "depth_2q": 0.8013749683751726
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.39004515721436,
+    "depth": 1.5032012115010633,
+    "depth_2q": 1.6403129026571037
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    35,
+    3,
+    10
+   ],
+   "wtl_2q_vs_tket_O2": [
+    47,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    34,
+    3,
+    11
+   ],
+   "wtl_depth_vs_qiskit": [
+    38,
+    0,
+    10
+   ]
+  },
+  "all / all topologies": {
+   "cases": 77,
+   "quspect_O3": {
+    "n_2q": 0.8435029145676484,
+    "depth": 0.7358013523870265,
+    "depth_2q": 0.8338940048653715
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.4253714493779557,
+    "depth": 1.49882010438714,
+    "depth_2q": 1.6614578560446678
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    55,
+    4,
+    18
+   ],
+   "wtl_2q_vs_tket_O2": [
+    76,
+    0,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    54,
+    4,
+    19
+   ],
+   "wtl_depth_vs_qiskit": [
+    58,
+    1,
+    18
+   ]
+  },
+  "failures": [
+   {
+    "circuit": "qiskit_hidden_linear_function_60",
+    "topology": "ibm_eagle_127",
+    "compiler": "tket_O2",
+    "status": "invalid_coupling",
+    "error": "2 two-qubit gates not on a coupling edge"
+   }
+  ],
+  "per_case_n_2q": {
+   "custom_clifford_t_60|ibm_eagle_127": {
+    "qiskit_O3": 22643.0,
+    "quspect_O3": 21866.0,
+    "tket_O2": 29256.0
+   },
+   "custom_clifford_t_60|ibm_heron_156": {
+    "qiskit_O3": 22361.0,
+    "quspect_O3": 21564.0,
+    "tket_O2": 29069.0
+   },
+   "mqt_qpeinexact_60|ibm_eagle_127": {
+    "qiskit_O3": 4165.0,
+    "quspect_O3": 4508.0,
+    "tket_O2": 8523.0
+   },
+   "mqt_qpeinexact_60|ibm_heron_156": {
+    "qiskit_O3": 4674.0,
+    "quspect_O3": 4673.0,
+    "tket_O2": 8446.0
+   },
+   "mqt_vqe_two_local_60|ibm_eagle_127": {
+    "qiskit_O3": 12456.0,
+    "quspect_O3": 15026.0,
+    "tket_O2": 24517.0
+   },
+   "mqt_vqe_two_local_60|ibm_heron_156": {
+    "qiskit_O3": 10983.0,
+    "quspect_O3": 15639.0,
+    "tket_O2": 27744.0
+   },
+   "qasmbench_multiplier_75|ibm_eagle_127": {
+    "qiskit_O3": 19066.0,
+    "quspect_O3": 17652.0,
+    "tket_O2": 24429.0
+   },
+   "qasmbench_multiplier_75|ibm_heron_156": {
+    "qiskit_O3": 19618.0,
+    "quspect_O3": 17842.0,
+    "tket_O2": 28684.0
+   },
+   "qasmbench_qugan_71|ibm_eagle_127": {
+    "qiskit_O3": 1071.0,
+    "quspect_O3": 743.0,
+    "tket_O2": 1832.0
+   },
+   "qasmbench_qugan_71|ibm_heron_156": {
+    "qiskit_O3": 1032.0,
+    "quspect_O3": 737.0,
+    "tket_O2": 1354.0
+   },
+   "qasmbench_qv_100|ibm_eagle_127": {
+    "qiskit_O3": 96095.0,
+    "quspect_O3": 90719.0,
+    "tket_O2": 119904.0
+   },
+   "qasmbench_qv_100|ibm_heron_156": {
+    "qiskit_O3": 96368.0,
+    "quspect_O3": 91430.0,
+    "tket_O2": 119526.0
+   },
+   "qasmbench_wstate_76|ibm_eagle_127": {
+    "qiskit_O3": 150.0,
+    "quspect_O3": 150.0,
+    "tket_O2": 309.0
+   },
+   "qasmbench_wstate_76|ibm_heron_156": {
+    "qiskit_O3": 150.0,
+    "quspect_O3": 150.0,
+    "tket_O2": 171.0
+   },
+   "qiskit_aqft_80|ibm_eagle_127": {
+    "qiskit_O3": 5319.0,
+    "quspect_O3": 5234.0,
+    "tket_O2": 5933.0
+   },
+   "qiskit_aqft_80|ibm_heron_156": {
+    "qiskit_O3": 5463.0,
+    "quspect_O3": 5382.0,
+    "tket_O2": 6154.0
+   },
+   "qiskit_draper_adder_64|ibm_eagle_127": {
+    "qiskit_O3": 5608.0,
+    "quspect_O3": 5499.0,
+    "tket_O2": 8053.0
+   },
+   "qiskit_draper_adder_64|ibm_heron_156": {
+    "qiskit_O3": 6206.0,
+    "quspect_O3": 5952.0,
+    "tket_O2": 7010.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_eagle_127": {
+    "qiskit_O3": 1598.0,
+    "quspect_O3": 1402.0,
+    "tket_O2": 2374.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_heron_156": {
+    "qiskit_O3": 1623.0,
+    "quspect_O3": 1295.0,
+    "tket_O2": 2441.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_eagle_127": {
+    "qiskit_O3": 2655.0,
+    "quspect_O3": 2279.0,
+    "tket_O2": 3369.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_heron_156": {
+    "qiskit_O3": 2634.0,
+    "quspect_O3": 2292.0,
+    "tket_O2": 3207.0
+   },
+   "qiskit_hidden_linear_function_60|ibm_eagle_127": {
+    "qiskit_O3": 5594.0,
+    "quspect_O3": 5084.0,
+    "tket_O2": NaN
+   },
+   "qiskit_hidden_linear_function_60|ibm_heron_156": {
+    "qiskit_O3": 5556.0,
+    "quspect_O3": 5028.0,
+    "tket_O2": 7271.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_eagle_127": {
+    "qiskit_O3": 18742.0,
+    "quspect_O3": 16753.0,
+    "tket_O2": 21140.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_heron_156": {
+    "qiskit_O3": 19257.0,
+    "quspect_O3": 16692.0,
+    "tket_O2": 19223.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_eagle_127": {
+    "qiskit_O3": 2455.0,
+    "quspect_O3": 2229.0,
+    "tket_O2": 3646.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_heron_156": {
+    "qiskit_O3": 2439.0,
+    "quspect_O3": 2225.0,
+    "tket_O2": 3592.0
+   },
+   "qiskit_qaoa_sk_40|ibm_eagle_127": {
+    "qiskit_O3": 5062.0,
+    "quspect_O3": 5252.0,
+    "tket_O2": 6231.0
+   },
+   "qiskit_qaoa_sk_40|ibm_heron_156": {
+    "qiskit_O3": 5033.0,
+    "quspect_O3": 5668.0,
+    "tket_O2": 8417.0
+   },
+   "qiskit_qpe_random_u_42|ibm_eagle_127": {
+    "qiskit_O3": 2678.0,
+    "quspect_O3": 2722.0,
+    "tket_O2": 5292.0
+   },
+   "qiskit_qpe_random_u_42|ibm_heron_156": {
+    "qiskit_O3": 2777.0,
+    "quspect_O3": 2803.0,
+    "tket_O2": 5449.0
+   },
+   "qiskit_quantum_volume_48|ibm_eagle_127": {
+    "qiskit_O3": 4476.0,
+    "quspect_O3": 4338.0,
+    "tket_O2": 6516.0
+   },
+   "qiskit_quantum_volume_48|ibm_heron_156": {
+    "qiskit_O3": 4593.0,
+    "quspect_O3": 4353.0,
+    "tket_O2": 6060.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_eagle_127": {
+    "qiskit_O3": 22565.0,
+    "quspect_O3": 13832.0,
+    "tket_O2": 20326.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_heron_156": {
+    "qiskit_O3": 22413.0,
+    "quspect_O3": 13525.0,
+    "tket_O2": 21175.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_eagle_127": {
+    "qiskit_O3": 3917.0,
+    "quspect_O3": 2056.0,
+    "tket_O2": 5178.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_heron_156": {
+    "qiskit_O3": 4454.0,
+    "quspect_O3": 2197.0,
+    "tket_O2": 5192.0
+   },
+   "qiskit_vbe_adder_73|ibm_eagle_127": {
+    "qiskit_O3": 1244.0,
+    "quspect_O3": 498.0,
+    "tket_O2": 2191.0
+   },
+   "qiskit_vbe_adder_73|ibm_heron_156": {
+    "qiskit_O3": 1216.0,
+    "quspect_O3": 491.0,
+    "tket_O2": 2602.0
+   },
+   "xl_aqft_120|ibm_eagle_127": {
+    "qiskit_O3": 7049.0,
+    "quspect_O3": 5686.0,
+    "tket_O2": 5907.0
+   },
+   "xl_aqft_120|ibm_heron_156": {
+    "qiskit_O3": 7202.0,
+    "quspect_O3": 5983.0,
+    "tket_O2": 5843.0
+   },
+   "xl_aqft_140|ibm_heron_156": {
+    "qiskit_O3": 7995.0,
+    "quspect_O3": 7079.0,
+    "tket_O2": 7169.0
+   },
+   "xl_aqft_156|ibm_heron_156": {
+    "qiskit_O3": 9799.0,
+    "quspect_O3": 7976.0,
+    "tket_O2": 8338.0
+   },
+   "xl_bv_120|ibm_eagle_127": {
+    "qiskit_O3": 289.0,
+    "quspect_O3": 118.0,
+    "tket_O2": 1090.0
+   },
+   "xl_bv_120|ibm_heron_156": {
+    "qiskit_O3": 322.0,
+    "quspect_O3": 105.0,
+    "tket_O2": 645.0
+   },
+   "xl_bv_140|ibm_heron_156": {
+    "qiskit_O3": 376.0,
+    "quspect_O3": 207.0,
+    "tket_O2": 876.0
+   },
+   "xl_bv_156|ibm_heron_156": {
+    "qiskit_O3": 348.0,
+    "quspect_O3": 215.0,
+    "tket_O2": 451.0
+   },
+   "xl_clifford_120|ibm_eagle_127": {
+    "qiskit_O3": 9661.0,
+    "quspect_O3": 9690.0,
+    "tket_O2": 13806.0
+   },
+   "xl_clifford_120|ibm_heron_156": {
+    "qiskit_O3": 9846.0,
+    "quspect_O3": 10061.0,
+    "tket_O2": 13759.0
+   },
+   "xl_clifford_140|ibm_heron_156": {
+    "qiskit_O3": 12077.0,
+    "quspect_O3": 12634.0,
+    "tket_O2": 17848.0
+   },
+   "xl_clifford_156|ibm_heron_156": {
+    "qiskit_O3": 14531.0,
+    "quspect_O3": 15477.0,
+    "tket_O2": 22441.0
+   },
+   "xl_clifford_t_120|ibm_eagle_127": {
+    "qiskit_O3": 21427.0,
+    "quspect_O3": 22091.0,
+    "tket_O2": 28851.0
+   },
+   "xl_clifford_t_120|ibm_heron_156": {
+    "qiskit_O3": 21284.0,
+    "quspect_O3": 22247.0,
+    "tket_O2": 28181.0
+   },
+   "xl_clifford_t_140|ibm_heron_156": {
+    "qiskit_O3": 27836.0,
+    "quspect_O3": 29324.0,
+    "tket_O2": 37239.0
+   },
+   "xl_clifford_t_156|ibm_heron_156": {
+    "qiskit_O3": 33235.0,
+    "quspect_O3": 35580.0,
+    "tket_O2": 44359.0
+   },
+   "xl_ghz_120|ibm_eagle_127": {
+    "qiskit_O3": 151.0,
+    "quspect_O3": 176.0,
+    "tket_O2": 327.0
+   },
+   "xl_ghz_120|ibm_heron_156": {
+    "qiskit_O3": 119.0,
+    "quspect_O3": 119.0,
+    "tket_O2": 282.0
+   },
+   "xl_ghz_140|ibm_heron_156": {
+    "qiskit_O3": 371.0,
+    "quspect_O3": 196.0,
+    "tket_O2": 386.0
+   },
+   "xl_ghz_156|ibm_heron_156": {
+    "qiskit_O3": 515.0,
+    "quspect_O3": 307.0,
+    "tket_O2": 642.0
+   },
+   "xl_heisenberg_1d_120|ibm_eagle_127": {
+    "qiskit_O3": 1209.0,
+    "quspect_O3": 1246.0,
+    "tket_O2": 1581.0
+   },
+   "xl_heisenberg_1d_120|ibm_heron_156": {
+    "qiskit_O3": 1071.0,
+    "quspect_O3": 1071.0,
+    "tket_O2": 1422.0
+   },
+   "xl_heisenberg_1d_140|ibm_heron_156": {
+    "qiskit_O3": 1719.0,
+    "quspect_O3": 1450.0,
+    "tket_O2": 1776.0
+   },
+   "xl_heisenberg_1d_156|ibm_heron_156": {
+    "qiskit_O3": 2436.0,
+    "quspect_O3": 1925.0,
+    "tket_O2": 2586.0
+   },
+   "xl_qaoa_3reg_120|ibm_eagle_127": {
+    "qiskit_O3": 1802.0,
+    "quspect_O3": 1769.0,
+    "tket_O2": 2664.0
+   },
+   "xl_qaoa_3reg_120|ibm_heron_156": {
+    "qiskit_O3": 1866.0,
+    "quspect_O3": 1801.0,
+    "tket_O2": 2525.0
+   },
+   "xl_qaoa_3reg_140|ibm_heron_156": {
+    "qiskit_O3": 2569.0,
+    "quspect_O3": 2466.0,
+    "tket_O2": 3415.0
+   },
+   "xl_qaoa_3reg_156|ibm_heron_156": {
+    "qiskit_O3": 2651.0,
+    "quspect_O3": 2669.0,
+    "tket_O2": 3781.0
+   },
+   "xl_qft_120|ibm_eagle_127": {
+    "qiskit_O3": 10838.0,
+    "quspect_O3": 9026.0,
+    "tket_O2": 15511.0
+   },
+   "xl_qft_120|ibm_heron_156": {
+    "qiskit_O3": 10455.0,
+    "quspect_O3": 9868.0,
+    "tket_O2": 15656.0
+   },
+   "xl_qv_120|ibm_eagle_127": {
+    "qiskit_O3": 4014.0,
+    "quspect_O3": 3915.0,
+    "tket_O2": 6957.0
+   },
+   "xl_qv_120|ibm_heron_156": {
+    "qiskit_O3": 4110.0,
+    "quspect_O3": 3843.0,
+    "tket_O2": 7254.0
+   },
+   "xl_qv_140|ibm_heron_156": {
+    "qiskit_O3": 5319.0,
+    "quspect_O3": 5058.0,
+    "tket_O2": 9219.0
+   },
+   "xl_qv_156|ibm_heron_156": {
+    "qiskit_O3": 6141.0,
+    "quspect_O3": 5775.0,
+    "tket_O2": 10290.0
+   },
+   "xl_tfim_2d_120|ibm_eagle_127": {
+    "qiskit_O3": 7123.0,
+    "quspect_O3": 4396.0,
+    "tket_O2": 9941.0
+   },
+   "xl_tfim_2d_120|ibm_heron_156": {
+    "qiskit_O3": 6897.0,
+    "quspect_O3": 4133.0,
+    "tket_O2": 10501.0
+   },
+   "xl_tfim_2d_140|ibm_heron_156": {
+    "qiskit_O3": 7971.0,
+    "quspect_O3": 4935.0,
+    "tket_O2": 14195.0
+   },
+   "xl_tfim_2d_156|ibm_heron_156": {
+    "qiskit_O3": 10316.0,
+    "quspect_O3": 6687.0,
+    "tket_O2": 15235.0
+   }
+  },
+  "per_case_depth": {
+   "custom_clifford_t_60|ibm_eagle_127": {
+    "qiskit_O3": 3721.0,
+    "quspect_O3": 3795.0,
+    "tket_O2": 6427.0
+   },
+   "custom_clifford_t_60|ibm_heron_156": {
+    "qiskit_O3": 3975.0,
+    "quspect_O3": 3559.0,
+    "tket_O2": 6621.0
+   },
+   "mqt_qpeinexact_60|ibm_eagle_127": {
+    "qiskit_O3": 1875.0,
+    "quspect_O3": 1839.0,
+    "tket_O2": 3624.0
+   },
+   "mqt_qpeinexact_60|ibm_heron_156": {
+    "qiskit_O3": 2144.0,
+    "quspect_O3": 1654.0,
+    "tket_O2": 3876.0
+   },
+   "mqt_vqe_two_local_60|ibm_eagle_127": {
+    "qiskit_O3": 2347.0,
+    "quspect_O3": 3288.0,
+    "tket_O2": 6363.0
+   },
+   "mqt_vqe_two_local_60|ibm_heron_156": {
+    "qiskit_O3": 1883.0,
+    "quspect_O3": 3142.0,
+    "tket_O2": 6575.0
+   },
+   "qasmbench_multiplier_75|ibm_eagle_127": {
+    "qiskit_O3": 15832.0,
+    "quspect_O3": 11650.0,
+    "tket_O2": 19695.0
+   },
+   "qasmbench_multiplier_75|ibm_heron_156": {
+    "qiskit_O3": 16154.0,
+    "quspect_O3": 12155.0,
+    "tket_O2": 20837.0
+   },
+   "qasmbench_qugan_71|ibm_eagle_127": {
+    "qiskit_O3": 781.0,
+    "quspect_O3": 453.0,
+    "tket_O2": 1133.0
+   },
+   "qasmbench_qugan_71|ibm_heron_156": {
+    "qiskit_O3": 834.0,
+    "quspect_O3": 419.0,
+    "tket_O2": 981.0
+   },
+   "qasmbench_qv_100|ibm_eagle_127": {
+    "qiskit_O3": 16758.0,
+    "quspect_O3": 16952.0,
+    "tket_O2": 36829.0
+   },
+   "qasmbench_qv_100|ibm_heron_156": {
+    "qiskit_O3": 17415.0,
+    "quspect_O3": 16184.0,
+    "tket_O2": 36331.0
+   },
+   "qasmbench_wstate_76|ibm_eagle_127": {
+    "qiskit_O3": 456.0,
+    "quspect_O3": 229.0,
+    "tket_O2": 316.0
+   },
+   "qasmbench_wstate_76|ibm_heron_156": {
+    "qiskit_O3": 456.0,
+    "quspect_O3": 229.0,
+    "tket_O2": 316.0
+   },
+   "qiskit_aqft_80|ibm_eagle_127": {
+    "qiskit_O3": 2157.0,
+    "quspect_O3": 2077.0,
+    "tket_O2": 2963.0
+   },
+   "qiskit_aqft_80|ibm_heron_156": {
+    "qiskit_O3": 2202.0,
+    "quspect_O3": 1954.0,
+    "tket_O2": 3461.0
+   },
+   "qiskit_draper_adder_64|ibm_eagle_127": {
+    "qiskit_O3": 2004.0,
+    "quspect_O3": 1517.0,
+    "tket_O2": 3171.0
+   },
+   "qiskit_draper_adder_64|ibm_heron_156": {
+    "qiskit_O3": 2387.0,
+    "quspect_O3": 1930.0,
+    "tket_O2": 2544.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_eagle_127": {
+    "qiskit_O3": 366.0,
+    "quspect_O3": 399.0,
+    "tket_O2": 568.0
+   },
+   "qiskit_graph_state_gnp_80|ibm_heron_156": {
+    "qiskit_O3": 398.0,
+    "quspect_O3": 282.0,
+    "tket_O2": 631.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_eagle_127": {
+    "qiskit_O3": 897.0,
+    "quspect_O3": 781.0,
+    "tket_O2": 1286.0
+   },
+   "qiskit_heisenberg_2d_trotter_64|ibm_heron_156": {
+    "qiskit_O3": 928.0,
+    "quspect_O3": 952.0,
+    "tket_O2": 1340.0
+   },
+   "qiskit_hidden_linear_function_60|ibm_eagle_127": {
+    "qiskit_O3": 1734.0,
+    "quspect_O3": 2193.0,
+    "tket_O2": NaN
+   },
+   "qiskit_hidden_linear_function_60|ibm_heron_156": {
+    "qiskit_O3": 1579.0,
+    "quspect_O3": 2073.0,
+    "tket_O2": 2146.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_eagle_127": {
+    "qiskit_O3": 39319.0,
+    "quspect_O3": 22760.0,
+    "tket_O2": 39931.0
+   },
+   "qiskit_hrs_multiplier_41|ibm_heron_156": {
+    "qiskit_O3": 39450.0,
+    "quspect_O3": 22697.0,
+    "tket_O2": 39668.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_eagle_127": {
+    "qiskit_O3": 442.0,
+    "quspect_O3": 660.0,
+    "tket_O2": 945.0
+   },
+   "qiskit_qaoa_3reg_64|ibm_heron_156": {
+    "qiskit_O3": 424.0,
+    "quspect_O3": 395.0,
+    "tket_O2": 885.0
+   },
+   "qiskit_qaoa_sk_40|ibm_eagle_127": {
+    "qiskit_O3": 1336.0,
+    "quspect_O3": 1271.0,
+    "tket_O2": 1784.0
+   },
+   "qiskit_qaoa_sk_40|ibm_heron_156": {
+    "qiskit_O3": 1257.0,
+    "quspect_O3": 1319.0,
+    "tket_O2": 3284.0
+   },
+   "qiskit_qpe_random_u_42|ibm_eagle_127": {
+    "qiskit_O3": 2134.0,
+    "quspect_O3": 1402.0,
+    "tket_O2": 3087.0
+   },
+   "qiskit_qpe_random_u_42|ibm_heron_156": {
+    "qiskit_O3": 1928.0,
+    "quspect_O3": 1428.0,
+    "tket_O2": 2988.0
+   },
+   "qiskit_quantum_volume_48|ibm_eagle_127": {
+    "qiskit_O3": 1410.0,
+    "quspect_O3": 1538.0,
+    "tket_O2": 2562.0
+   },
+   "qiskit_quantum_volume_48|ibm_heron_156": {
+    "qiskit_O3": 1429.0,
+    "quspect_O3": 1263.0,
+    "tket_O2": 2429.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_eagle_127": {
+    "qiskit_O3": 26578.0,
+    "quspect_O3": 6007.0,
+    "tket_O2": 23838.0
+   },
+   "qiskit_rgqft_multiplier_40|ibm_heron_156": {
+    "qiskit_O3": 26720.0,
+    "quspect_O3": 5818.0,
+    "tket_O2": 23057.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_eagle_127": {
+    "qiskit_O3": 1621.0,
+    "quspect_O3": 607.0,
+    "tket_O2": 2243.0
+   },
+   "qiskit_tfim_2d_trotter_49|ibm_heron_156": {
+    "qiskit_O3": 1892.0,
+    "quspect_O3": 865.0,
+    "tket_O2": 2425.0
+   },
+   "qiskit_vbe_adder_73|ibm_eagle_127": {
+    "qiskit_O3": 1681.0,
+    "quspect_O3": 601.0,
+    "tket_O2": 2479.0
+   },
+   "qiskit_vbe_adder_73|ibm_heron_156": {
+    "qiskit_O3": 1721.0,
+    "quspect_O3": 567.0,
+    "tket_O2": 2882.0
+   },
+   "xl_aqft_120|ibm_eagle_127": {
+    "qiskit_O3": 3617.0,
+    "quspect_O3": 3564.0,
+    "tket_O2": 3537.0
+   },
+   "xl_aqft_120|ibm_heron_156": {
+    "qiskit_O3": 3571.0,
+    "quspect_O3": 3994.0,
+    "tket_O2": 3560.0
+   },
+   "xl_aqft_140|ibm_heron_156": {
+    "qiskit_O3": 4105.0,
+    "quspect_O3": 4738.0,
+    "tket_O2": 4098.0
+   },
+   "xl_aqft_156|ibm_heron_156": {
+    "qiskit_O3": 4856.0,
+    "quspect_O3": 4684.0,
+    "tket_O2": 4615.0
+   },
+   "xl_bv_120|ibm_eagle_127": {
+    "qiskit_O3": 313.0,
+    "quspect_O3": 94.0,
+    "tket_O2": 248.0
+   },
+   "xl_bv_120|ibm_heron_156": {
+    "qiskit_O3": 371.0,
+    "quspect_O3": 84.0,
+    "tket_O2": 313.0
+   },
+   "xl_bv_140|ibm_heron_156": {
+    "qiskit_O3": 465.0,
+    "quspect_O3": 165.0,
+    "tket_O2": 355.0
+   },
+   "xl_bv_156|ibm_heron_156": {
+    "qiskit_O3": 524.0,
+    "quspect_O3": 144.0,
+    "tket_O2": 408.0
+   },
+   "xl_clifford_120|ibm_eagle_127": {
+    "qiskit_O3": 926.0,
+    "quspect_O3": 1070.0,
+    "tket_O2": 2154.0
+   },
+   "xl_clifford_120|ibm_heron_156": {
+    "qiskit_O3": 995.0,
+    "quspect_O3": 915.0,
+    "tket_O2": 2037.0
+   },
+   "xl_clifford_140|ibm_heron_156": {
+    "qiskit_O3": 1165.0,
+    "quspect_O3": 1187.0,
+    "tket_O2": 2488.0
+   },
+   "xl_clifford_156|ibm_heron_156": {
+    "qiskit_O3": 1226.0,
+    "quspect_O3": 1279.0,
+    "tket_O2": 3145.0
+   },
+   "xl_clifford_t_120|ibm_eagle_127": {
+    "qiskit_O3": 2423.0,
+    "quspect_O3": 2171.0,
+    "tket_O2": 4329.0
+   },
+   "xl_clifford_t_120|ibm_heron_156": {
+    "qiskit_O3": 2177.0,
+    "quspect_O3": 2120.0,
+    "tket_O2": 5035.0
+   },
+   "xl_clifford_t_140|ibm_heron_156": {
+    "qiskit_O3": 2692.0,
+    "quspect_O3": 2802.0,
+    "tket_O2": 5409.0
+   },
+   "xl_clifford_t_156|ibm_heron_156": {
+    "qiskit_O3": 2819.0,
+    "quspect_O3": 3152.0,
+    "tket_O2": 6443.0
+   },
+   "xl_ghz_120|ibm_eagle_127": {
+    "qiskit_O3": 288.0,
+    "quspect_O3": 163.0,
+    "tket_O2": 184.0
+   },
+   "xl_ghz_120|ibm_heron_156": {
+    "qiskit_O3": 122.0,
+    "quspect_O3": 121.0,
+    "tket_O2": 156.0
+   },
+   "xl_ghz_140|ibm_heron_156": {
+    "qiskit_O3": 453.0,
+    "quspect_O3": 185.0,
+    "tket_O2": 255.0
+   },
+   "xl_ghz_156|ibm_heron_156": {
+    "qiskit_O3": 601.0,
+    "quspect_O3": 248.0,
+    "tket_O2": 341.0
+   },
+   "xl_heisenberg_1d_120|ibm_eagle_127": {
+    "qiskit_O3": 1251.0,
+    "quspect_O3": 1072.0,
+    "tket_O2": 1716.0
+   },
+   "xl_heisenberg_1d_120|ibm_heron_156": {
+    "qiskit_O3": 986.0,
+    "quspect_O3": 980.0,
+    "tket_O2": 1399.0
+   },
+   "xl_heisenberg_1d_140|ibm_heron_156": {
+    "qiskit_O3": 2052.0,
+    "quspect_O3": 1249.0,
+    "tket_O2": 1795.0
+   },
+   "xl_heisenberg_1d_156|ibm_heron_156": {
+    "qiskit_O3": 3197.0,
+    "quspect_O3": 1740.0,
+    "tket_O2": 2079.0
+   },
+   "xl_qaoa_3reg_120|ibm_eagle_127": {
+    "qiskit_O3": 205.0,
+    "quspect_O3": 269.0,
+    "tket_O2": 546.0
+   },
+   "xl_qaoa_3reg_120|ibm_heron_156": {
+    "qiskit_O3": 264.0,
+    "quspect_O3": 188.0,
+    "tket_O2": 580.0
+   },
+   "xl_qaoa_3reg_140|ibm_heron_156": {
+    "qiskit_O3": 291.0,
+    "quspect_O3": 255.0,
+    "tket_O2": 553.0
+   },
+   "xl_qaoa_3reg_156|ibm_heron_156": {
+    "qiskit_O3": 312.0,
+    "quspect_O3": 305.0,
+    "tket_O2": 991.0
+   },
+   "xl_qft_120|ibm_eagle_127": {
+    "qiskit_O3": 3250.0,
+    "quspect_O3": 2025.0,
+    "tket_O2": 6065.0
+   },
+   "xl_qft_120|ibm_heron_156": {
+    "qiskit_O3": 3217.0,
+    "quspect_O3": 2863.0,
+    "tket_O2": 6237.0
+   },
+   "xl_qv_120|ibm_eagle_127": {
+    "qiskit_O3": 519.0,
+    "quspect_O3": 519.0,
+    "tket_O2": 1588.0
+   },
+   "xl_qv_120|ibm_heron_156": {
+    "qiskit_O3": 527.0,
+    "quspect_O3": 435.0,
+    "tket_O2": 1553.0
+   },
+   "xl_qv_140|ibm_heron_156": {
+    "qiskit_O3": 596.0,
+    "quspect_O3": 573.0,
+    "tket_O2": 1894.0
+   },
+   "xl_qv_156|ibm_heron_156": {
+    "qiskit_O3": 633.0,
+    "quspect_O3": 548.0,
+    "tket_O2": 2266.0
+   },
+   "xl_tfim_2d_120|ibm_eagle_127": {
+    "qiskit_O3": 1863.0,
+    "quspect_O3": 1099.0,
+    "tket_O2": 2810.0
+   },
+   "xl_tfim_2d_120|ibm_heron_156": {
+    "qiskit_O3": 1973.0,
+    "quspect_O3": 1098.0,
+    "tket_O2": 3449.0
+   },
+   "xl_tfim_2d_140|ibm_heron_156": {
+    "qiskit_O3": 1856.0,
+    "quspect_O3": 1124.0,
+    "tket_O2": 3707.0
+   },
+   "xl_tfim_2d_156|ibm_heron_156": {
+    "qiskit_O3": 2438.0,
+    "quspect_O3": 1410.0,
+    "tket_O2": 4246.0
+   }
+  }
+ },
+ "large20_small_topologies": {
+  "line": {
+   "cases": 20,
+   "quspect_O3": {
+    "n_2q": 0.6941350636615862,
+    "depth": 0.5540492131967966,
+    "depth_2q": 0.5889663512331961
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.367331968756732,
+    "depth": 1.8673985056655298,
+    "depth_2q": 1.788904915011292
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    19,
+    1,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    20,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    19,
+    1,
+    0
+   ],
+   "wtl_depth_vs_qiskit": [
+    19,
+    0,
+    1
+   ]
+  },
+  "grid": {
+   "cases": 20,
+   "quspect_O3": {
+    "n_2q": 0.7411149364128395,
+    "depth": 0.5988858924118904,
+    "depth_2q": 0.6696031474632581
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.1164660738895436,
+    "depth": 1.19577516714679,
+    "depth_2q": 1.1507178280894352
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    18,
+    2,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    20,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    18,
+    2,
+    0
+   ],
+   "wtl_depth_vs_qiskit": [
+    19,
+    0,
+    1
+   ]
+  },
+  "heavy_hex": {
+   "cases": 19,
+   "quspect_O3": {
+    "n_2q": 0.73892064802401,
+    "depth": 0.6362742994630147,
+    "depth_2q": 0.7122934023959712
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 1.2784815073451485,
+    "depth": 1.504832052306173,
+    "depth_2q": 1.4286635883254983
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    18,
+    1,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    19,
+    0,
+    0
+   ],
+   "wtl_2q_vs_best": [
+    18,
+    1,
+    0
+   ],
+   "wtl_depth_vs_qiskit": [
+    16,
+    0,
+    3
+   ]
+  },
+  "full": {
+   "cases": 20,
+   "quspect_O3": {
+    "n_2q": 0.8596764031085028,
+    "depth": 0.6132375299662234,
+    "depth_2q": 0.8019263264425808
+   },
+   "qiskit_O3": {
+    "n_2q": 1.0,
+    "depth": 1.0,
+    "depth_2q": 1.0
+   },
+   "tket_O2": {
+    "n_2q": 0.9952280336296786,
+    "depth": 0.9653107973123887,
+    "depth_2q": 0.9936463459610065
+   },
+   "wtl_2q_vs_qiskit_O3": [
+    14,
+    6,
+    0
+   ],
+   "wtl_2q_vs_tket_O2": [
+    12,
+    7,
+    1
+   ],
+   "wtl_2q_vs_best": [
+    12,
+    7,
+    1
+   ],
+   "wtl_depth_vs_qiskit": [
+    17,
+    1,
+    2
+   ]
+  }
+ },
+ "embedding_ratio_vs_min_topology": {
+  "quspect_O3": [
+   1.0161194268300917,
+   1.0278135870987022,
+   1.0195486916834668
+  ],
+  "qiskit_O3": [
+   1.0039106658653938,
+   1.0164791337464933,
+   0.9959624337547307
+  ],
+  "tket_O2": [
+   0.9708835758729049,
+   0.9655312894558176,
+   0.9893619621633789
+  ]
+ },
+ "clifford_check": [
+  {
+   "basis": "cz",
+   "compiler": "qiskit_O3",
+   "status": "equivalent",
+   "n": 24
+  },
+  {
+   "basis": "cz",
+   "compiler": "quspect_O3",
+   "status": "equivalent",
+   "n": 24
+  },
+  {
+   "basis": "cz",
+   "compiler": "tket_O2",
+   "status": "equivalent",
+   "n": 23
+  },
+  {
+   "basis": "ibm",
+   "compiler": "qiskit_O3",
+   "status": "equivalent",
+   "n": 16
+  },
+  {
+   "basis": "ibm",
+   "compiler": "quspect_O3",
+   "status": "equivalent",
+   "n": 16
+  },
+  {
+   "basis": "ibm",
+   "compiler": "tket_O2",
+   "status": "equivalent",
+   "n": 15
+  }
+ ]
+}

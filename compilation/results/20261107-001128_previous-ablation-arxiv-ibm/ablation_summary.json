@@ -1,0 +1,185 @@
+{
+ "result_dir": "20261107-001128_previous-ablation-arxiv-ibm",
+ "baseline_cases": 275,
+ "status": {
+  "quspect_O3": {
+   "ok": 825
+  },
+  "quspect_O3_no_orient": {
+   "ok": 825
+  },
+  "quspect_O3_no_orient_dual": {
+   "ok": 825
+  },
+  "quspect_O3_no_stab": {
+   "ok": 825
+  }
+ },
+ "configs": {
+  "orient": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0137744448211423,
+    "better": 0,
+    "same": 215,
+    "worse": 60
+   },
+   "depth_2q": {
+    "ratio": 1.0006079125464244,
+    "better": 2,
+    "same": 268,
+    "worse": 5
+   },
+   "n_1q": {
+    "ratio": 1.019233658850748,
+    "better": 2,
+    "same": 200,
+    "worse": 73
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_highest_bit_const_adder_uncompute_6|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "orient_dual": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 275,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0137744448211423,
+    "better": 0,
+    "same": 215,
+    "worse": 60
+   },
+   "depth_2q": {
+    "ratio": 1.0006079125464244,
+    "better": 2,
+    "same": 268,
+    "worse": 5
+   },
+   "n_1q": {
+    "ratio": 1.019233658850748,
+    "better": 2,
+    "same": 200,
+    "worse": 73
+   },
+   "top_worse": [
+    [
+     "arxiv2608.09578_highest_bit_const_adder_uncompute_6|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "arxiv2608.09578_mch_dirty_ancilla_9|line_9",
+     1.0
+    ],
+    [
+     "arxiv2610.37247_elastic_wave_directional_block_3d_4|ring_4",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2607.01180_cz02_routed_transpiled_3|full_3",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|ring_6",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_complementary_pair_cswap_network_n5_10|full_10",
+     1.0
+    ]
+   ]
+  },
+  "stab": {
+   "cases": 275,
+   "n_2q": {
+    "ratio": 1.0098468606517892,
+    "better": 1,
+    "same": 244,
+    "worse": 30
+   },
+   "depth": {
+    "ratio": 1.0379282792836906,
+    "better": 28,
+    "same": 133,
+    "worse": 114
+   },
+   "depth_2q": {
+    "ratio": 1.0131800926024972,
+    "better": 4,
+    "same": 223,
+    "worse": 48
+   },
+   "n_1q": {
+    "ratio": 1.0652390060353272,
+    "better": 17,
+    "same": 129,
+    "worse": 129
+   },
+   "top_worse": [
+    [
+     "arxiv2607.28499_wave2d_bright_flux_rotation_Rx_5|full_5",
+     1.1764705882352942
+    ],
+    [
+     "arxiv2607.27915_mvc_constrained_walk_4vertex_4|heavy_hex_d3",
+     1.3076923076923077
+    ],
+    [
+     "arxiv2607.27915_mvc_constrained_walk_4vertex_4|full_4",
+     1.5555555555555556
+    ]
+   ],
+   "top_better": [
+    [
+     "arxiv2608.09509_boson_sampling_4mode_2photon_5|heavy_hex_d3",
+     0.978494623655914
+    ],
+    [
+     "arxiv2610.01446_off_diagonal_ansatz_layer_n4_4|ring_4",
+     1.0
+    ],
+    [
+     "arxiv2610.03686_aim_onebody_target_action_6|full_6",
+     1.0
+    ]
+   ]
+  }
+ }
+}

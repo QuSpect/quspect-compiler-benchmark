@@ -1,0 +1,5871 @@
+{
+ "round": 2,
+ "shots": 4000,
+ "versions": {
+  "quspect_commit": "3b849e14e42baf762f8b89309b4b0ab6036ccc4c",
+  "quspect_describe": "v0.6.0",
+  "qiskit": "2.6.1",
+  "pytket": "2.18.5",
+  "lqcloud": "0.4.2"
+ },
+ "jobs": [
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_250791abefd044e4",
+   "submitted_at": "2026-11-07T09:51:00.754323+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_250791abefd044e4",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_9dc0820dc8ea45e6",
+   "submitted_at": "2026-11-07T09:51:01.144483+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_9dc0820dc8ea45e6",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_89b056c44d3a4d14",
+   "submitted_at": "2026-11-07T09:51:02.974813+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_89b056c44d3a4d14",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_3f6cd46ab8ec41f4",
+   "submitted_at": "2026-11-07T09:51:05.056110+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_3f6cd46ab8ec41f4",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_fa9db0a1849a494d",
+   "submitted_at": "2026-11-07T09:51:07.220800+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_fa9db0a1849a494d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_64ac4e9f9211454c",
+   "submitted_at": "2026-11-07T09:51:08.953097+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_64ac4e9f9211454c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_51ce643a340f4971",
+   "submitted_at": "2026-11-07T09:51:10.682528+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_51ce643a340f4971",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_2dd8c3c293d14cbd",
+   "submitted_at": "2026-11-07T09:51:11.519919+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_2dd8c3c293d14cbd",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      7,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b5ab43ed05c34896",
+   "submitted_at": "2026-11-07T09:51:13.258649+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b5ab43ed05c34896",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_b0537595ca2147cf",
+   "submitted_at": "2026-11-07T09:51:14.989331+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_b0537595ca2147cf",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_2b17a2b6541045ae",
+   "submitted_at": "2026-11-07T09:51:15.829105+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_2b17a2b6541045ae",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_76ea4a97fb7741e0",
+   "submitted_at": "2026-11-07T09:51:18.049571+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_76ea4a97fb7741e0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_4192cf09e5f64358",
+   "submitted_at": "2026-11-07T09:51:18.445649+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_4192cf09e5f64358",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_40e67b7ee9f14d0a",
+   "submitted_at": "2026-11-07T09:51:21.089218+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_40e67b7ee9f14d0a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_e929ca7276924d9c",
+   "submitted_at": "2026-11-07T09:51:22.827030+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_e929ca7276924d9c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_37af2a085ab14546",
+   "submitted_at": "2026-11-07T09:51:24.564567+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_37af2a085ab14546",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_799e0238f4354fcf",
+   "submitted_at": "2026-11-07T09:51:26.293436+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_799e0238f4354fcf",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      7,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_faf74c0a8ea4469f",
+   "submitted_at": "2026-11-07T09:51:28.222587+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_faf74c0a8ea4469f",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|w8_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_1952ba4993d24230",
+   "submitted_at": "2026-11-07T09:51:29.958212+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_1952ba4993d24230",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|w8_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_95011b049c214775",
+   "submitted_at": "2026-11-07T09:51:31.681986+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_95011b049c214775",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|w8_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_b263cbd73a8e496b",
+   "submitted_at": "2026-11-07T09:51:34.045950+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_b263cbd73a8e496b",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_02e355b8c99c48dd",
+   "submitted_at": "2026-11-07T09:51:35.767339+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_02e355b8c99c48dd",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      7,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_d2643ec061e94deb",
+   "submitted_at": "2026-11-07T09:51:36.595611+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_d2643ec061e94deb",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      7,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_b|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_ababf0da3ea44770",
+   "submitted_at": "2026-11-07T09:51:38.326954+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_ababf0da3ea44770",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      7,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_68f2881dd7224306",
+   "submitted_at": "2026-11-07T09:51:39.350521+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_68f2881dd7224306",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b89d47764428493c",
+   "submitted_at": "2026-11-07T09:51:39.735961+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b89d47764428493c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      7,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_b|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_4b25e9a0640148e0",
+   "submitted_at": "2026-11-07T09:51:41.461092+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_4b25e9a0640148e0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      7,
+      7
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|w8_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_25dfcf0f598c4b74",
+   "submitted_at": "2026-11-07T09:51:43.628850+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_25dfcf0f598c4b74",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|w8_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_764c7ec9de84452e",
+   "submitted_at": "2026-11-07T09:51:44.457515+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_764c7ec9de84452e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|w8_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_bc695359fad64b34",
+   "submitted_at": "2026-11-07T09:51:46.180568+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_bc695359fad64b34",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_c97e14c7319d43a3",
+   "submitted_at": "2026-11-07T09:51:47.907097+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_c97e14c7319d43a3",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_8345714fb53c4b1c",
+   "submitted_at": "2026-11-07T09:51:50.072291+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_8345714fb53c4b1c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_4264ded79b154252",
+   "submitted_at": "2026-11-07T09:51:51.801317+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_4264ded79b154252",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      9,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b7f2cceb8df54711",
+   "submitted_at": "2026-11-07T09:51:53.529396+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b7f2cceb8df54711",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      9,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b3abbddbf18b4f99",
+   "submitted_at": "2026-11-07T09:51:55.252713+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b3abbddbf18b4f99",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|w8_a|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_d860474fa9e942b0",
+   "submitted_at": "2026-11-07T09:51:57.883488+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_d860474fa9e942b0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      9,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_aab3a10654dc43c4",
+   "submitted_at": "2026-11-07T09:51:59.864573+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_aab3a10654dc43c4",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_9a81976d21b74b3e",
+   "submitted_at": "2026-11-07T09:52:02.041226+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_9a81976d21b74b3e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_2deb606fafe2479e",
+   "submitted_at": "2026-11-07T09:52:03.777643+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_2deb606fafe2479e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_59c4efe5a8b442b0",
+   "submitted_at": "2026-11-07T09:52:05.508944+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_59c4efe5a8b442b0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_ac85a7a0767b452e",
+   "submitted_at": "2026-11-07T09:52:08.136106+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_ac85a7a0767b452e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_ffa4ed7c67e3456d",
+   "submitted_at": "2026-11-07T09:52:09.873718+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_ffa4ed7c67e3456d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      11,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_f773baaa0edf40cf",
+   "submitted_at": "2026-11-07T09:52:11.597584+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_f773baaa0edf40cf",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_e2a9f5f5381f4f7b",
+   "submitted_at": "2026-11-07T09:52:13.342317+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_e2a9f5f5381f4f7b",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_9824b76a102c426d",
+   "submitted_at": "2026-11-07T09:52:15.070320+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_9824b76a102c426d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_b|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_29565ee0c7154f6d",
+   "submitted_at": "2026-11-07T09:52:16.791209+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_29565ee0c7154f6d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_0d6243cd78f743b1",
+   "submitted_at": "2026-11-07T09:52:18.593882+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_0d6243cd78f743b1",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_1d67d70f9d584c96",
+   "submitted_at": "2026-11-07T09:52:20.518795+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_1d67d70f9d584c96",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_cee22ea31d0b4ca9",
+   "submitted_at": "2026-11-07T09:52:20.909444+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_cee22ea31d0b4ca9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_df7d4ecd38fc450a",
+   "submitted_at": "2026-11-07T09:52:22.650152+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_df7d4ecd38fc450a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_9855a72492bb45cd",
+   "submitted_at": "2026-11-07T09:52:23.486971+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_9855a72492bb45cd",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_33eca7fb25824748",
+   "submitted_at": "2026-11-07T09:52:25.214794+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_33eca7fb25824748",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_60cb94f2a2d3439e",
+   "submitted_at": "2026-11-07T09:52:26.949714+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_60cb94f2a2d3439e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_db1b2cc2cc9f4194",
+   "submitted_at": "2026-11-07T09:52:28.684464+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_db1b2cc2cc9f4194",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      11,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_392b5d311b81485c",
+   "submitted_at": "2026-11-07T09:52:30.441647+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_392b5d311b81485c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_43d1a33dc5c84ff0",
+   "submitted_at": "2026-11-07T09:52:32.366079+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_43d1a33dc5c84ff0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_18c1f19b05a44e9f",
+   "submitted_at": "2026-11-07T09:52:33.208364+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_18c1f19b05a44e9f",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b258bb8e10144de0",
+   "submitted_at": "2026-11-07T09:52:34.946348+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b258bb8e10144de0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_2fcec200ea754bf3",
+   "submitted_at": "2026-11-07T09:52:35.788308+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_2fcec200ea754bf3",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|draper6_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_5c2ee010be6d458f",
+   "submitted_at": "2026-11-07T09:52:37.521534+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_5c2ee010be6d458f",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_5049e64e02a24741",
+   "submitted_at": "2026-11-07T09:52:39.256839+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_5049e64e02a24741",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_a751e657cf744693",
+   "submitted_at": "2026-11-07T09:52:40.545480+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_a751e657cf744693",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_129235ca75bd4b75",
+   "submitted_at": "2026-11-07T09:52:42.468449+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_129235ca75bd4b75",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_130cb7c4764c45fa",
+   "submitted_at": "2026-11-07T09:52:44.656596+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_130cb7c4764c45fa",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_07c03beca6b741ae",
+   "submitted_at": "2026-11-07T09:52:45.863101+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_07c03beca6b741ae",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_13ff7159206e4bd5",
+   "submitted_at": "2026-11-07T09:52:47.609160+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_13ff7159206e4bd5",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      11,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_c6ef5fb04b774d08",
+   "submitted_at": "2026-11-07T09:52:49.450590+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_c6ef5fb04b774d08",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      3,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_f66ead189cbc4df0",
+   "submitted_at": "2026-11-07T09:52:51.182337+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_f66ead189cbc4df0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      3,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_c4b797514f6349f1",
+   "submitted_at": "2026-11-07T09:52:52.917718+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_c4b797514f6349f1",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_eb6b5e68dbf84a65",
+   "submitted_at": "2026-11-07T09:52:55.184557+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_eb6b5e68dbf84a65",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      3,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_faf4cecb585e4d25",
+   "submitted_at": "2026-11-07T09:52:55.730561+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_faf4cecb585e4d25",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_15ddce091912453f",
+   "submitted_at": "2026-11-07T09:52:57.460917+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_15ddce091912453f",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_eee1d8dc26bc4170",
+   "submitted_at": "2026-11-07T09:52:59.633437+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_eee1d8dc26bc4170",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_39d6d9abb91b410e",
+   "submitted_at": "2026-11-07T09:53:01.386509+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_39d6d9abb91b410e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_62e0530ef63a4f51",
+   "submitted_at": "2026-11-07T09:53:03.117101+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_62e0530ef63a4f51",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_678df9dc86824db7",
+   "submitted_at": "2026-11-07T09:53:03.848330+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_678df9dc86824db7",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      11,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_8a2de1a167404397",
+   "submitted_at": "2026-11-07T09:53:05.581056+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_8a2de1a167404397",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      3,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_a4371a70461d4d33",
+   "submitted_at": "2026-11-07T09:53:07.310424+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_a4371a70461d4d33",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      3,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_be063249fc734d09",
+   "submitted_at": "2026-11-07T09:53:09.388092+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_be063249fc734d09",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_9baca5c3a4184394",
+   "submitted_at": "2026-11-07T09:53:11.286702+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_9baca5c3a4184394",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      3,
+      3
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_6d340e9653654af8",
+   "submitted_at": "2026-11-07T09:53:13.221773+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_6d340e9653654af8",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_888de109a8bf4c41",
+   "submitted_at": "2026-11-07T09:53:14.942363+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_888de109a8bf4c41",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_bbec7a7592dc4971",
+   "submitted_at": "2026-11-07T09:53:16.669663+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_bbec7a7592dc4971",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_9c75d78bd5d74b27",
+   "submitted_at": "2026-11-07T09:53:17.493973+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_9c75d78bd5d74b27",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_af41c04ee28d45c1",
+   "submitted_at": "2026-11-07T09:53:18.770006+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_af41c04ee28d45c1",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_fbcfcf18c61f4b0b",
+   "submitted_at": "2026-11-07T09:53:20.679185+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_fbcfcf18c61f4b0b",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_003b42d3175542d8",
+   "submitted_at": "2026-11-07T09:53:21.514388+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_003b42d3175542d8",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_15db4c19ac5c40d9",
+   "submitted_at": "2026-11-07T09:53:23.698896+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_15db4c19ac5c40d9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_f9ddb494502d4fd3",
+   "submitted_at": "2026-11-07T09:53:25.866689+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_f9ddb494502d4fd3",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b2c13529b73b4529",
+   "submitted_at": "2026-11-07T09:53:27.593661+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b2c13529b73b4529",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b091e689b3614b29",
+   "submitted_at": "2026-11-07T09:53:28.430669+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b091e689b3614b29",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_b|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_78acae0d9dbe4e15",
+   "submitted_at": "2026-11-07T09:53:30.159536+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_78acae0d9dbe4e15",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_b|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_02ab043bee4e4a17",
+   "submitted_at": "2026-11-07T09:53:31.891752+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_02ab043bee4e4a17",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_aaea6a0e82484831",
+   "submitted_at": "2026-11-07T09:53:33.635058+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_aaea6a0e82484831",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_9832ae859ae74f2e",
+   "submitted_at": "2026-11-07T09:53:34.927387+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_9832ae859ae74f2e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|ghz10_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_bf097c7928ce4033",
+   "submitted_at": "2026-11-07T09:53:36.227574+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_bf097c7928ce4033",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_69ce768bd8af44ef",
+   "submitted_at": "2026-11-07T09:53:37.959329+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_69ce768bd8af44ef",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_f2e4cc66df2f4279",
+   "submitted_at": "2026-11-07T09:53:38.797698+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_f2e4cc66df2f4279",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_7013ac04e73b498a",
+   "submitted_at": "2026-11-07T09:53:39.717022+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_7013ac04e73b498a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_7abf30103a1d4df1",
+   "submitted_at": "2026-11-07T09:53:41.450489+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_7abf30103a1d4df1",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_148257a38f1542ff",
+   "submitted_at": "2026-11-07T09:53:43.185227+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_148257a38f1542ff",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      11,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_a|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_a41a3f3591c14691",
+   "submitted_at": "2026-11-07T09:53:45.377033+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_a41a3f3591c14691",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|ghz10_a|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_84c09bddaa9c4d08",
+   "submitted_at": "2026-11-07T09:53:47.102090+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_84c09bddaa9c4d08",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      11,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_1490c64010754092",
+   "submitted_at": "2026-11-07T09:53:47.939726+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_1490c64010754092",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_17340c455d2243dc",
+   "submitted_at": "2026-11-07T09:53:49.687022+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_17340c455d2243dc",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_205d89bd870b428b",
+   "submitted_at": "2026-11-07T09:53:51.410882+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_205d89bd870b428b",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_a1da6f3e379740ae",
+   "submitted_at": "2026-11-07T09:53:53.143522+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_a1da6f3e379740ae",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_791582f7696f4d3b",
+   "submitted_at": "2026-11-07T09:53:54.874692+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_791582f7696f4d3b",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_50fde0cb674749a9",
+   "submitted_at": "2026-11-07T09:53:56.596729+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_50fde0cb674749a9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_025bcf4f2051470c",
+   "submitted_at": "2026-11-07T09:53:58.322410+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_025bcf4f2051470c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_72b1a6474c264116",
+   "submitted_at": "2026-11-07T09:54:00.068193+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_72b1a6474c264116",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_b|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_40a4862637c74ab9",
+   "submitted_at": "2026-11-07T09:54:01.803037+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_40a4862637c74ab9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_21b57796768c4a96",
+   "submitted_at": "2026-11-07T09:54:03.536780+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_21b57796768c4a96",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      9,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_0fac37c855644f99",
+   "submitted_at": "2026-11-07T09:54:05.275198+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_0fac37c855644f99",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_b|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b2be2aa9ef3e4b64",
+   "submitted_at": "2026-11-07T09:54:07.013120+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b2be2aa9ef3e4b64",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_b|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_a5c2389796364ec2",
+   "submitted_at": "2026-11-07T09:54:08.743924+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_a5c2389796364ec2",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_1f8ca2a43db549e4",
+   "submitted_at": "2026-11-07T09:54:10.474531+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_1f8ca2a43db549e4",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_0ebac39d7be84f05",
+   "submitted_at": "2026-11-07T09:54:12.396374+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_0ebac39d7be84f05",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_1fd1267904de4d0e",
+   "submitted_at": "2026-11-07T09:54:14.565627+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_1fd1267904de4d0e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_55cea3a2e1914d11",
+   "submitted_at": "2026-11-07T09:54:17.182424+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_55cea3a2e1914d11",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_252535ae8ea9403a",
+   "submitted_at": "2026-11-07T09:54:18.912599+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_252535ae8ea9403a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_33469c3dc3ee4696",
+   "submitted_at": "2026-11-07T09:54:20.640814+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_33469c3dc3ee4696",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_10f17dd1ba204706",
+   "submitted_at": "2026-11-07T09:54:22.377365+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_10f17dd1ba204706",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_2af8fa8755ea488e",
+   "submitted_at": "2026-11-07T09:54:23.207457+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_2af8fa8755ea488e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_f96bf6a99b7c4bed",
+   "submitted_at": "2026-11-07T09:54:25.390744+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_f96bf6a99b7c4bed",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_3202f49e0eef4110",
+   "submitted_at": "2026-11-07T09:54:27.126498+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_3202f49e0eef4110",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_83ad7b22d5fa4123",
+   "submitted_at": "2026-11-07T09:54:28.861957+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_83ad7b22d5fa4123",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_c8b5b8b6c50f4f9d",
+   "submitted_at": "2026-11-07T09:54:30.768015+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_c8b5b8b6c50f4f9d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_38a25faec2ad40a0",
+   "submitted_at": "2026-11-07T09:54:32.500121+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_38a25faec2ad40a0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_24a8c2cb3ae94898",
+   "submitted_at": "2026-11-07T09:54:34.680019+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_24a8c2cb3ae94898",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_583c29db1dcf441d",
+   "submitted_at": "2026-11-07T09:54:35.893689+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_583c29db1dcf441d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_f2113077ad94491a",
+   "submitted_at": "2026-11-07T09:54:37.633198+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_f2113077ad94491a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_a121429fb6284994",
+   "submitted_at": "2026-11-07T09:54:39.375031+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_a121429fb6284994",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_729d0dff1abd40d3",
+   "submitted_at": "2026-11-07T09:54:41.124212+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_729d0dff1abd40d3",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_806056c32eb34e40",
+   "submitted_at": "2026-11-07T09:54:42.860549+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_806056c32eb34e40",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_5794f651be304a55",
+   "submitted_at": "2026-11-07T09:54:44.666594+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_5794f651be304a55",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_a47da2aff3924ebf",
+   "submitted_at": "2026-11-07T09:54:46.399339+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_a47da2aff3924ebf",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_23c16b134eec4fa9",
+   "submitted_at": "2026-11-07T09:54:47.517332+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_23c16b134eec4fa9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_ee13f12f956e42da",
+   "submitted_at": "2026-11-07T09:54:48.623583+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_ee13f12f956e42da",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_278bcffca7874965",
+   "submitted_at": "2026-11-07T09:54:49.720033+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_278bcffca7874965",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_a0954326e09e4ff0",
+   "submitted_at": "2026-11-07T09:54:50.431713+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_a0954326e09e4ff0",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_6699217733274fc4",
+   "submitted_at": "2026-11-07T09:54:52.160058+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_6699217733274fc4",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_62c513d9b2ba4e56",
+   "submitted_at": "2026-11-07T09:54:54.081422+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_62c513d9b2ba4e56",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_0b50587cacaf42f9",
+   "submitted_at": "2026-11-07T09:54:55.049450+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_0b50587cacaf42f9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_f2069a384f39462e",
+   "submitted_at": "2026-11-07T09:54:55.458677+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_f2069a384f39462e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_3508ab43179c4f6f",
+   "submitted_at": "2026-11-07T09:54:56.553746+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_3508ab43179c4f6f",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_597e2818eede4e9c",
+   "submitted_at": "2026-11-07T09:54:57.667517+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_597e2818eede4e9c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_99551f235aae4ae9",
+   "submitted_at": "2026-11-07T09:54:59.406952+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_99551f235aae4ae9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_4af2d492c00e419e",
+   "submitted_at": "2026-11-07T09:55:00.548661+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_4af2d492c00e419e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_af54d8dd5ded4f19",
+   "submitted_at": "2026-11-07T09:55:01.272398+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_af54d8dd5ded4f19",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_4567b9b62f7d4085",
+   "submitted_at": "2026-11-07T09:55:03.003982+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_4567b9b62f7d4085",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_aa62d6adc784444e",
+   "submitted_at": "2026-11-07T09:55:04.109275+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_aa62d6adc784444e",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      8,
+      8
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_559e897f90a34775",
+   "submitted_at": "2026-11-07T09:55:06.046100+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_559e897f90a34775",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_8534496b8f524dc8",
+   "submitted_at": "2026-11-07T09:55:08.126137+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_8534496b8f524dc8",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_98ad26bf5cda45ec",
+   "submitted_at": "2026-11-07T09:55:09.861642+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_98ad26bf5cda45ec",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_ef794a89232f4921",
+   "submitted_at": "2026-11-07T09:55:11.603399+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_ef794a89232f4921",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_5aff6e1e454e4548",
+   "submitted_at": "2026-11-07T09:55:12.325397+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_5aff6e1e454e4548",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_a0e2d70a3f1f48c9",
+   "submitted_at": "2026-11-07T09:55:14.058224+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_a0e2d70a3f1f48c9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_3fe6d7095bf7444a",
+   "submitted_at": "2026-11-07T09:55:15.790285+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_3fe6d7095bf7444a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_cbbd59c4aa6c42bb",
+   "submitted_at": "2026-11-07T09:55:16.664632+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_cbbd59c4aa6c42bb",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_45f12891488e44a8",
+   "submitted_at": "2026-11-07T09:55:17.758678+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_45f12891488e44a8",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_b|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_6d262b81dede4f9a",
+   "submitted_at": "2026-11-07T09:55:19.552375+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_6d262b81dede4f9a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_6f271c822c5a4acb",
+   "submitted_at": "2026-11-07T09:55:21.477372+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_6f271c822c5a4acb",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      9,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_6a8595a6117740c8",
+   "submitted_at": "2026-11-07T09:55:23.212331+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_6a8595a6117740c8",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_3f719065d96b49a5",
+   "submitted_at": "2026-11-07T09:55:25.121007+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_3f719065d96b49a5",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_80b5a0022d194207",
+   "submitted_at": "2026-11-07T09:55:25.836131+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_80b5a0022d194207",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_503866704a2a4588",
+   "submitted_at": "2026-11-07T09:55:27.568685+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_503866704a2a4588",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_c534537df3ef44be",
+   "submitted_at": "2026-11-07T09:55:29.489585+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_c534537df3ef44be",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_4bac974f488e4bca",
+   "submitted_at": "2026-11-07T09:55:30.629332+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_4bac974f488e4bca",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_9b3d0f9c888d41e5",
+   "submitted_at": "2026-11-07T09:55:32.351341+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_9b3d0f9c888d41e5",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|iqft6_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_c00f7f66388b4093",
+   "submitted_at": "2026-11-07T09:55:34.082312+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_c00f7f66388b4093",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_6a2d67ffe0f649f3",
+   "submitted_at": "2026-11-07T09:55:35.808343+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_6a2d67ffe0f649f3",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_ee548c4db9534929",
+   "submitted_at": "2026-11-07T09:55:37.545018+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_ee548c4db9534929",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_760045fd6966492c",
+   "submitted_at": "2026-11-07T09:55:40.218180+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_760045fd6966492c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_034b5a9a2eb04c2f",
+   "submitted_at": "2026-11-07T09:55:41.960659+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_034b5a9a2eb04c2f",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      9,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|iqft6_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_8f7b534837614100",
+   "submitted_at": "2026-11-07T09:55:43.700112+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_8f7b534837614100",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      6,
+      6
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_f388c090264d4191",
+   "submitted_at": "2026-11-07T09:55:44.487088+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_f388c090264d4191",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_e1c0b84cf5c0411c",
+   "submitted_at": "2026-11-07T09:55:46.302035+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_e1c0b84cf5c0411c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_ba017267dc724e76",
+   "submitted_at": "2026-11-07T09:55:48.024840+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_ba017267dc724e76",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_f134fba390a64b2a",
+   "submitted_at": "2026-11-07T09:55:49.755979+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_f134fba390a64b2a",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_2cdd16cdab40424d",
+   "submitted_at": "2026-11-07T09:55:51.907946+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_2cdd16cdab40424d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_eb05661b1d3e42fe",
+   "submitted_at": "2026-11-07T09:55:52.731322+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_eb05661b1d3e42fe",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_d9f31a591fe6432c",
+   "submitted_at": "2026-11-07T09:55:54.907016+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_d9f31a591fe6432c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_5cd9d5310c1541c4",
+   "submitted_at": "2026-11-07T09:55:56.641967+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_5cd9d5310c1541c4",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      11,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_7b0ed30d7bbe4ea1",
+   "submitted_at": "2026-11-07T09:55:58.375947+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_7b0ed30d7bbe4ea1",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      16,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_b|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_69eefc3d715f45d2",
+   "submitted_at": "2026-11-07T09:56:00.116648+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_69eefc3d715f45d2",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_4945b8b9c1cc4827",
+   "submitted_at": "2026-11-07T09:56:01.852418+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_4945b8b9c1cc4827",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_b1e3e380161b4c1b",
+   "submitted_at": "2026-11-07T09:56:02.685801+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_b1e3e380161b4c1b",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_b|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_1ca47dcc165f46bb",
+   "submitted_at": "2026-11-07T09:56:04.410091+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_1ca47dcc165f46bb",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_b|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_394c1d775a03416c",
+   "submitted_at": "2026-11-07T09:56:06.632307+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_394c1d775a03416c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_41d4c33ea5ff41a7",
+   "submitted_at": "2026-11-07T09:56:07.024338+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_41d4c33ea5ff41a7",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_1e26092caebc45d3",
+   "submitted_at": "2026-11-07T09:56:08.772450+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_1e26092caebc45d3",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      12,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_9269b42b450347c7",
+   "submitted_at": "2026-11-07T09:56:10.499803+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_9269b42b450347c7",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_4cdfa7a26b0c454c",
+   "submitted_at": "2026-11-07T09:56:11.375408+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_4cdfa7a26b0c454c",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "job_id": "task_8359bfaae0084b8d",
+   "submitted_at": "2026-11-07T09:56:13.325328+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_8359bfaae0084b8d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "job_id": "task_978caa2c0b1e4743",
+   "submitted_at": "2026-11-07T09:56:15.060728+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_978caa2c0b1e4743",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|bv10_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "job_id": "task_776f3bcef5714990",
+   "submitted_at": "2026-11-07T09:56:16.362028+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-surface_code",
+    "job_id": "task_776f3bcef5714990",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      17,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_ec83886487154460",
+   "submitted_at": "2026-11-07T09:56:18.086557+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_ec83886487154460",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_30dd97d82014419d",
+   "submitted_at": "2026-11-07T09:56:18.946345+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_30dd97d82014419d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      14,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_056b867da96c4100",
+   "submitted_at": "2026-11-07T09:56:21.329625+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_056b867da96c4100",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      13,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_a|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_7105578880404e1d",
+   "submitted_at": "2026-11-07T09:56:22.188189+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_7105578880404e1d",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      15,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|bv10_a|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "job_id": "task_94a903b6f6594dc9",
+   "submitted_at": "2026-11-07T09:56:23.041829+00:00",
+   "reference": {
+    "platform": "logicalqubit",
+    "backend_name": "QZ01-repetition_code",
+    "job_id": "task_94a903b6f6594dc9",
+    "base_url": "redacted",
+    "transport": "async",
+    "batch_size": null,
+    "labels": [
+     "circuit"
+    ],
+    "experiment_shapes": [
+     [
+      10,
+      10
+     ]
+    ],
+    "shots": 4000,
+    "result_format": "counts",
+    "workload_id": null,
+    "child_job_ids": [],
+    "child_batch_sizes": []
+   },
+   "status": "submitted"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv*/
+.pytest_cache/
+routing/beam_route
+routing/dump*/
+routing/suite_117/topologies/

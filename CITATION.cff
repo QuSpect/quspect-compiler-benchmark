@@ -1,0 +1,54 @@
+# Draft: the paper's journal / arXiv identifier is still to be added.
+cff-version: 1.2.0
+message: "If you use this benchmark package, please cite the paper below."
+title: "Benchmark data and code for: Circuit compilation in the quspect quantum SDK"
+type: dataset
+authors:
+  - family-names: Xu
+    given-names: Xusheng
+    affiliation: "QuSpect Technology Co., Ltd., Beijing, China"
+  - family-names: Zhang
+    given-names: Runqing
+    affiliation: "QuSpect Technology Co., Ltd., Beijing, China"
+  - family-names: Xue
+    given-names: Hongtao
+    affiliation: "QuSpect Technology Co., Ltd., Beijing, China"
+  - family-names: Han
+    given-names: Jize
+    affiliation: "China Mobile (Suzhou) Software Technology Co., Ltd., Suzhou, China"
+  - family-names: Wen
+    given-names: Jingwei
+    affiliation: "China Mobile (Suzhou) Software Technology Co., Ltd., Suzhou, China"
+  - family-names: Zhou
+    given-names: Ruoyu
+    affiliation: "QuSpect Technology Co., Ltd., Beijing, China"
+  - family-names: Hu
+    given-names: Xiaoxiao
+    affiliation: "QuSpect Technology Co., Ltd., Beijing, China"
+  - family-names: Long
+    given-names: Guilu
+    affiliation: "Department of Physics, Tsinghua University, Beijing, China"
+repository-code: "https://github.com/QuSpect/quspect-compiler-benchmark"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Circuit compilation in the quspect quantum SDK: selecting routings after coupling-constrained resynthesis"
+  authors:
+    - {family-names: Xu, given-names: Xusheng}
+    - {family-names: Zhang, given-names: Runqing}
+    - {family-names: Xue, given-names: Hongtao}
+    - {family-names: Han, given-names: Jize}
+    - {family-names: Wen, given-names: Jingwei}
+    - {family-names: Zhou, given-names: Ruoyu}
+    - {family-names: Hu, given-names: Xiaoxiao}
+    - {family-names: Long, given-names: Guilu}
+  year: 2026
+  # journal / arXiv identifier: to be filled in
+references:
+  - type: software
+    title: "quspect"
+    version: "0.6.3"
+    doi: 10.5281/zenodo.24157320
+    url: "https://github.com/QuSpect/quspect"

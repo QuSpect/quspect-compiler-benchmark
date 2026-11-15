@@ -1,0 +1,288 @@
+{
+ "default": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5773,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5773,
+  "delta": 0.0,
+  "wtl": [
+   0,
+   39,
+   0
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 26.95
+ },
+ "w1": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 6921,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 6921,
+  "delta": 0.19885674692534216,
+  "wtl": [
+   0,
+   8,
+   31
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 4.73
+ },
+ "w8": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 6014,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 6014,
+  "delta": 0.04174605924129571,
+  "wtl": [
+   0,
+   20,
+   19
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 5.72
+ },
+ "nodedup": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 6553,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 6553,
+  "delta": 0.13511172700502327,
+  "wtl": [
+   1,
+   14,
+   24
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 26.0
+ },
+ "novalve": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5773,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5773,
+  "delta": 0.0,
+  "wtl": [
+   0,
+   39,
+   0
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 25.76
+ },
+ "noiter": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5841,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5841,
+  "delta": 0.011778971072232913,
+  "wtl": [
+   0,
+   23,
+   16
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 9.06
+ },
+ "ident": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5842,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5842,
+  "delta": 0.01195219123505975,
+  "wtl": [
+   5,
+   16,
+   18
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 9.52
+ },
+ "nodecay": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5754,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5754,
+  "delta": -0.0032911830937121245,
+  "wtl": [
+   9,
+   24,
+   6
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 23.51
+ },
+ "novalve_nodecay": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5754,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5754,
+  "delta": -0.0032911830937121245,
+  "wtl": [
+   9,
+   24,
+   6
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 24.79
+ },
+ "nodedup_nodecay": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 6508,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 6508,
+  "delta": 0.1273168196778105,
+  "wtl": [
+   1,
+   14,
+   24
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 23.19
+ },
+ "nolook": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5818,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5818,
+  "delta": 0.0077949073272129965,
+  "wtl": [
+   4,
+   20,
+   15
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 24.53
+ },
+ "roll_w8": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 5970,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 5970,
+  "delta": 0.03412437207690977,
+  "wtl": [
+   0,
+   18,
+   21
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 20.24
+ },
+ "qiu": {
+  "per": {
+   "q20": 0,
+   "willow": 0,
+   "heron_fez": 0,
+   "line20": 6697,
+   "line32": 0,
+   "line50": 0,
+   "other": 0
+  },
+  "total": 6697,
+  "delta": 0.16005543045210469,
+  "wtl": [
+   0,
+   3,
+   36
+  ],
+  "failed": 0,
+  "stuck": 0,
+  "failed_ids": [],
+  "t_beam": 4.97
+ }
+}

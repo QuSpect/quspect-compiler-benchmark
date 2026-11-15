@@ -1,0 +1,1641 @@
+{
+ "note": "Entries with \"redistributed\": false (14 nam_* and 28 revlib_* circuits taken from the GUOQ repository, licence not stated upstream) are not part of this package; recreate them with `python -m compilation.qasm_devset.fetch_external <GUOQ checkout at 8c4c3a5>`, which verifies the sha256 values below.",
+ "circuits": [
+  {
+   "name": "custom_hidden_shift_16",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/custom_hidden_shift_16.qasm",
+   "n": 16,
+   "n_2q": 16,
+   "n_ccx": 0,
+   "n_gates": 80,
+   "sha256": "f9f55956e84692c9d0a98dd76a5013c41c8699d4778cd1c303bd2755dd9c8eee"
+  },
+  {
+   "name": "custom_simon_16",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/custom_simon_16.qasm",
+   "n": 16,
+   "n_2q": 29,
+   "n_ccx": 0,
+   "n_gates": 45,
+   "sha256": "ce2e71735072fc3d43933603e308bb32b7624b0a83129ae96ec801ab2477b92d"
+  },
+  {
+   "name": "mqt_ae_8",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_ae_8.qasm",
+   "n": 8,
+   "n_2q": 41,
+   "n_ccx": 0,
+   "n_gates": 97,
+   "sha256": "eb36bb567f1d2ca92bfe66389d293c6821144d6efe29c13b649c79076eebbd54"
+  },
+  {
+   "name": "mqt_bmw_quark_cardinality_16",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_bmw_quark_cardinality_16.qasm",
+   "n": 16,
+   "n_2q": 90,
+   "n_ccx": 0,
+   "n_gates": 427,
+   "sha256": "5cbbbdec8202085a7843d8bbf628aa08171a37165e5b7c474724addcc004de09"
+  },
+  {
+   "name": "mqt_grover_7",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_grover_7.qasm",
+   "n": 7,
+   "n_2q": 618,
+   "n_ccx": 0,
+   "n_gates": 1897,
+   "sha256": "0fa3f10e3232fd42a052550f6c15c36949239554ea319b8262cf1854a9aa2a2a"
+  },
+  {
+   "name": "mqt_hhl_6",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_hhl_6.qasm",
+   "n": 6,
+   "n_2q": 28,
+   "n_ccx": 0,
+   "n_gates": 53,
+   "sha256": "6b6b8a330fe1290c69dfb98c11e21c8ca622b790255855e92df67046b4a2d826"
+  },
+  {
+   "name": "mqt_modular_adder_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_modular_adder_12.qasm",
+   "n": 12,
+   "n_2q": 83,
+   "n_ccx": 0,
+   "n_gates": 143,
+   "sha256": "06d6feb908516e880a41cd922cd1fd082f1bb2a429f80db75dfcb44762ba818a"
+  },
+  {
+   "name": "mqt_multiplier_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_multiplier_12.qasm",
+   "n": 12,
+   "n_2q": 196,
+   "n_ccx": 30,
+   "n_gates": 521,
+   "sha256": "5c4f4d7041bacd4acc2d1aaa4c0ecad341f813353f2bb63a1ebbc75d7a5e5ee5"
+  },
+  {
+   "name": "mqt_qnn_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_qnn_12.qasm",
+   "n": 12,
+   "n_2q": 11,
+   "n_ccx": 0,
+   "n_gates": 83,
+   "sha256": "b80caf858290c202efab86211cd5a428ffb1e7b186bf2b90fa9e5a22a5423b48"
+  },
+  {
+   "name": "mqt_qpeexact_10",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_qpeexact_10.qasm",
+   "n": 10,
+   "n_2q": 47,
+   "n_ccx": 0,
+   "n_gates": 66,
+   "sha256": "5a313780eed5036f940d80b88712e9d19bf4ddb755923147e229885285499fa8"
+  },
+  {
+   "name": "mqt_qpeinexact_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_qpeinexact_12.qasm",
+   "n": 12,
+   "n_2q": 71,
+   "n_ccx": 0,
+   "n_gates": 94,
+   "sha256": "c27f8fb7a0b059b87f28cf28f9e57b39d5a6893ba978802289a769328a69acf5"
+  },
+  {
+   "name": "mqt_qwalk_8",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/mqt_qwalk_8.qasm",
+   "n": 8,
+   "n_2q": 1212,
+   "n_ccx": 6,
+   "n_gates": 3405,
+   "sha256": "006ebf20e77f0bf0b6ac66eb8aec9828713c72dce7956031b5aec61a6ad584d6"
+  },
+  {
+   "name": "qasmbench_dnn_16",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qasmbench_dnn_16.qasm",
+   "n": 16,
+   "n_2q": 384,
+   "n_ccx": 0,
+   "n_gates": 2016,
+   "sha256": "ea9d3b073188ed509939d44a97004d552f285c31bb2bdaf77a65ef045a6e0e3a"
+  },
+  {
+   "name": "qasmbench_multiplier_15",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qasmbench_multiplier_15.qasm",
+   "n": 15,
+   "n_2q": 30,
+   "n_ccx": 36,
+   "n_gates": 70,
+   "sha256": "57e3e99b9311adae6cbc670088eca6cb03f0d2ce67d0a2cd22f1d1e00dcbb9b7"
+  },
+  {
+   "name": "qasmbench_qf21_15",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qasmbench_qf21_15.qasm",
+   "n": 15,
+   "n_2q": 91,
+   "n_ccx": 4,
+   "n_gates": 253,
+   "sha256": "a3fa4a2a9bd13cec6795d9cd78f5381b8c7e4718a69cceb501048dfe84c00b8b"
+  },
+  {
+   "name": "qasmbench_qpe_9",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qasmbench_qpe_9.qasm",
+   "n": 9,
+   "n_2q": 31,
+   "n_ccx": 2,
+   "n_gates": 93,
+   "sha256": "839f49e3d72ba55e30281062458133645343860d2e6e02d83fa45dd3f60f6e6e"
+  },
+  {
+   "name": "qasmbench_sat_11",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qasmbench_sat_11.qasm",
+   "n": 11,
+   "n_2q": 0,
+   "n_ccx": 42,
+   "n_gates": 91,
+   "sha256": "7276352e3e03d9f07aef618fe2d268f54b688a42d0495f1027c32140f4cb4ee0"
+  },
+  {
+   "name": "qiskit_draper_adder_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_draper_adder_12.qasm",
+   "n": 12,
+   "n_2q": 51,
+   "n_ccx": 0,
+   "n_gates": 63,
+   "sha256": "6a46d56defd751984af4d31c752add3b8af8ae6adb859845b5d885201ee69393"
+  },
+  {
+   "name": "qiskit_efficient_su2_circular_16",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_efficient_su2_circular_16.qasm",
+   "n": 16,
+   "n_2q": 48,
+   "n_ccx": 0,
+   "n_gates": 176,
+   "sha256": "9c9a3d1377cf6bbed1aade602a7e8995c93c421be8ffed44866b5e0d73b40d04"
+  },
+  {
+   "name": "qiskit_exact_reciprocal_7",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_exact_reciprocal_7.qasm",
+   "n": 7,
+   "n_2q": 64,
+   "n_ccx": 0,
+   "n_gates": 128,
+   "sha256": "af2904d0d6d4e16f3ea6402815817c2ab20b3a719254fd8eaa105dbb84bd7a44"
+  },
+  {
+   "name": "qiskit_excitation_preserving_10",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_excitation_preserving_10.qasm",
+   "n": 10,
+   "n_2q": 36,
+   "n_ccx": 0,
+   "n_gates": 282,
+   "sha256": "fb0b3e8f72ada6d5bc5bf8809c2df771803af3eb961aeb01b37349fc804777c4"
+  },
+  {
+   "name": "qiskit_graph_state_gnp_16",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_graph_state_gnp_16.qasm",
+   "n": 16,
+   "n_2q": 27,
+   "n_ccx": 0,
+   "n_gates": 43,
+   "sha256": "1d64cb15ee730a7c4700b2893945a78bd65647513cce229499a7ec6d77919cc8"
+  },
+  {
+   "name": "qiskit_heisenberg_2d_trotter_9",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_heisenberg_2d_trotter_9.qasm",
+   "n": 9,
+   "n_2q": 240,
+   "n_ccx": 0,
+   "n_gates": 852,
+   "sha256": "4dc7ab6e803c379b132cde98fc36e03d5c7f9b0147b134a1acad82ca24cf91ba"
+  },
+  {
+   "name": "qiskit_hidden_linear_function_14",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_hidden_linear_function_14.qasm",
+   "n": 14,
+   "n_2q": 54,
+   "n_ccx": 0,
+   "n_gates": 90,
+   "sha256": "4ad090d34843405ad46f0e41f62f2460873b3ced8c8abe4e8f0a9d3ecdc457c2"
+  },
+  {
+   "name": "qiskit_hrs_multiplier_13",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_hrs_multiplier_13.qasm",
+   "n": 13,
+   "n_2q": 162,
+   "n_ccx": 147,
+   "n_gates": 525,
+   "sha256": "138b0af43a398b82ff8f073a2dec16e07dcc149fd1939d02fa616629993a02ec"
+  },
+  {
+   "name": "qiskit_iqp_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_iqp_12.qasm",
+   "n": 12,
+   "n_2q": 50,
+   "n_ccx": 0,
+   "n_gates": 86,
+   "sha256": "adbd8559fb1afc731b83d5e60dfb0aa88451061f5520b84fd2c65803469c146c"
+  },
+  {
+   "name": "qiskit_poly_pauli_rot_9",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_poly_pauli_rot_9.qasm",
+   "n": 9,
+   "n_2q": 1128,
+   "n_ccx": 56,
+   "n_gates": 3217,
+   "sha256": "04d615137c1e6543ede8ea33f938bf5d2210a008114a37fd3299b6c738084434"
+  },
+  {
+   "name": "qiskit_qaoa_sk_10",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_qaoa_sk_10.qasm",
+   "n": 10,
+   "n_2q": 90,
+   "n_ccx": 0,
+   "n_gates": 300,
+   "sha256": "b7e73988cfd718f3587d75dbd71bb35c08cf5ac03f9c9129c0226ec840d33aeb"
+  },
+  {
+   "name": "qiskit_qpe_random_u_8",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_qpe_random_u_8.qasm",
+   "n": 8,
+   "n_2q": 1023,
+   "n_ccx": 189,
+   "n_gates": 3750,
+   "sha256": "199ad60881b5c12e96a739047667df0b003c32c5e61063c29c8a56752460282d"
+  },
+  {
+   "name": "qiskit_quantum_volume_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_quantum_volume_12.qasm",
+   "n": 12,
+   "n_2q": 216,
+   "n_ccx": 0,
+   "n_gates": 792,
+   "sha256": "fa5cd908317a0de0a32901d12e0130c0236ad87ee2c3b022a3286015f43e9997"
+  },
+  {
+   "name": "qiskit_real_amplitudes_full_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_real_amplitudes_full_12.qasm",
+   "n": 12,
+   "n_2q": 198,
+   "n_ccx": 0,
+   "n_gates": 246,
+   "sha256": "3919cef0e9f93bb4c1fbaeb92a99be5678d520809f6c0f58807da60774f425be"
+  },
+  {
+   "name": "qiskit_rgqft_multiplier_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_rgqft_multiplier_12.qasm",
+   "n": 12,
+   "n_2q": 300,
+   "n_ccx": 0,
+   "n_gates": 582,
+   "sha256": "ccd799a2836625c382a0ca631c6a109cb416de83a5d1ee6f7dd6211933a14137"
+  },
+  {
+   "name": "qiskit_tfim_2d_trotter_12",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_tfim_2d_trotter_12.qasm",
+   "n": 12,
+   "n_2q": 102,
+   "n_ccx": 0,
+   "n_gates": 375,
+   "sha256": "0828c40b72d7ca072fe46437cd2ccbce63fd9d5e7c7c11f340098e355b73b4e5"
+  },
+  {
+   "name": "qiskit_vbe_adder_13",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_vbe_adder_13.qasm",
+   "n": 13,
+   "n_2q": 16,
+   "n_ccx": 14,
+   "n_gates": 30,
+   "sha256": "e11b6fe7b189e13b7ecfae8501ae361813c63817d4e1b9440b303b24dc14eeec"
+  },
+  {
+   "name": "qiskit_weighted_adder_16",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_weighted_adder_16.qasm",
+   "n": 16,
+   "n_2q": 458,
+   "n_ccx": 34,
+   "n_gates": 1322,
+   "sha256": "2db9d9106482d168ed7f157ed1610aa2574c57ad3d83e34a1934bfa2e05913b8"
+  },
+  {
+   "name": "qiskit_xy_dipolar_trotter_10",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_xy_dipolar_trotter_10.qasm",
+   "n": 10,
+   "n_2q": 152,
+   "n_ccx": 0,
+   "n_gates": 496,
+   "sha256": "1152b59f69b4dc7adc77d86840b99fef68d0e5b989f545783b90c084d6fdee82"
+  },
+  {
+   "name": "qiskit_zz_feature_map_full_10",
+   "source": "Standard-42",
+   "origin": "compilation/qasm/qiskit_zz_feature_map_full_10.qasm",
+   "n": 10,
+   "n_2q": 180,
+   "n_ccx": 0,
+   "n_gates": 310,
+   "sha256": "ce8cfe792a72dd429b01822d98f1f252316602cc88c0b20e604c4cfd36d2ea7c"
+  },
+  {
+   "name": "medium_bv_n14_14",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/medium_bv_n14_14.qasm",
+   "n": 14,
+   "n_2q": 13,
+   "n_ccx": 0,
+   "n_gates": 41,
+   "sha256": "a59a6fcac08233238e7be87893d9403ec3b9633e3a4469fb9e60412119b66890"
+  },
+  {
+   "name": "medium_gcm_h6_13",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/medium_gcm_h6_13.qasm",
+   "n": 13,
+   "n_2q": 762,
+   "n_ccx": 0,
+   "n_gates": 3148,
+   "sha256": "1e36d1194cd5fdd6b158333e0a12c9ecd23155ca1f7ac2df46b4ab5af0defa14"
+  },
+  {
+   "name": "medium_multiply_n13_13",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/medium_multiply_n13_13.qasm",
+   "n": 13,
+   "n_2q": 4,
+   "n_ccx": 6,
+   "n_gates": 14,
+   "sha256": "7e4bf10a05911569406ded338a6c835869c94397536b4a8861d065ac77f5d222"
+  },
+  {
+   "name": "small_adder_n10_10",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_adder_n10_10.qasm",
+   "n": 10,
+   "n_2q": 17,
+   "n_ccx": 8,
+   "n_gates": 30,
+   "sha256": "1cd2e7e6cb438696555e57c18d6b40212269b83aaf7bfa6eddffca853c1eb9cf"
+  },
+  {
+   "name": "small_adder_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_adder_n4_4.qasm",
+   "n": 4,
+   "n_2q": 10,
+   "n_ccx": 0,
+   "n_gates": 23,
+   "sha256": "65bd1ff0567574fa49434fad447183b9a8ab5c1384d78c632e4993d1fd57d03c"
+  },
+  {
+   "name": "small_basis_change_n3_3",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_basis_change_n3_3.qasm",
+   "n": 3,
+   "n_2q": 10,
+   "n_ccx": 0,
+   "n_gates": 33,
+   "sha256": "1d3e7fae0e9a072bd87785d691ce1b47aeb6828206b9835534947500e6fae02c"
+  },
+  {
+   "name": "small_basis_test_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_basis_test_n4_4.qasm",
+   "n": 4,
+   "n_2q": 34,
+   "n_ccx": 0,
+   "n_gates": 98,
+   "sha256": "f05cc38a8316927dea9d5a13ff6907e228a5bf2f87af4dfd6669f89fd18ffbbf"
+  },
+  {
+   "name": "small_basis_trotter_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_basis_trotter_n4_4.qasm",
+   "n": 4,
+   "n_2q": 462,
+   "n_ccx": 0,
+   "n_gates": 1506,
+   "sha256": "4a97f4355d48df404c813610407856ef473c782e8568972efe8d4e2c9c88b44c"
+  },
+  {
+   "name": "small_bell_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_bell_n4_4.qasm",
+   "n": 4,
+   "n_2q": 7,
+   "n_ccx": 0,
+   "n_gates": 33,
+   "sha256": "d340b39b24fbc3d6941e61556bbe5aa5d2803a78e1619f2efa804e1016cd0071"
+  },
+  {
+   "name": "small_cat_state_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_cat_state_n4_4.qasm",
+   "n": 4,
+   "n_2q": 3,
+   "n_ccx": 0,
+   "n_gates": 4,
+   "sha256": "af4e6b9006927aa346bfdc77929be9e8ee35836cf7fb15382bf13df677e8289f"
+  },
+  {
+   "name": "small_dnn_n8_8",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_dnn_n8_8.qasm",
+   "n": 8,
+   "n_2q": 192,
+   "n_ccx": 0,
+   "n_gates": 1008,
+   "sha256": "1046347e767d6300157a832b0bff0f7c039becd15ef8f02329222c3c7c4abc4a"
+  },
+  {
+   "name": "small_error_correctiond3_n5_5",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_error_correctiond3_n5_5.qasm",
+   "n": 5,
+   "n_2q": 49,
+   "n_ccx": 0,
+   "n_gates": 114,
+   "sha256": "515f009251d503ce623dcbcdfbe213220ce9010cd6a18cd109b0c257772e9d0f"
+  },
+  {
+   "name": "small_fredkin_n3_3",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_fredkin_n3_3.qasm",
+   "n": 3,
+   "n_2q": 8,
+   "n_ccx": 0,
+   "n_gates": 19,
+   "sha256": "d42e4084d9e2ed09efa78b69e47fb6cbfcbe295243fe6a9466ffd6629ec23cf6"
+  },
+  {
+   "name": "small_hhl_n7_7",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_hhl_n7_7.qasm",
+   "n": 7,
+   "n_2q": 196,
+   "n_ccx": 0,
+   "n_gates": 689,
+   "sha256": "7cd227837bb398ac5f0139e0cf1916ff3ac557b833acf3021339bd0fef6c7f7c"
+  },
+  {
+   "name": "small_hs4_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_hs4_n4_4.qasm",
+   "n": 4,
+   "n_2q": 4,
+   "n_ccx": 0,
+   "n_gates": 28,
+   "sha256": "67df16b5b5dc2c1306e2c35c0b7e1d7aa3ad8380f5b827b0fd5557122be5dd18"
+  },
+  {
+   "name": "small_ising_n10_10",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_ising_n10_10.qasm",
+   "n": 10,
+   "n_2q": 90,
+   "n_ccx": 0,
+   "n_gates": 480,
+   "sha256": "aae081cdc34b1a708c4c765c6d39f1efc62f2f6bf3c53f870ab937f06c184512"
+  },
+  {
+   "name": "small_linearsolver_n3_3",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_linearsolver_n3_3.qasm",
+   "n": 3,
+   "n_2q": 4,
+   "n_ccx": 0,
+   "n_gates": 19,
+   "sha256": "04511246920bf724efe88a799f03e755fad615c782016a7e4e7b4593106b0951"
+  },
+  {
+   "name": "small_lpn_n5_5",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_lpn_n5_5.qasm",
+   "n": 5,
+   "n_2q": 2,
+   "n_ccx": 0,
+   "n_gates": 11,
+   "sha256": "9f8294d40322658ca686d5932c01a0bb4b2827d4b2ae5a5e77451f624da42883"
+  },
+  {
+   "name": "small_pea_n5_5",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_pea_n5_5.qasm",
+   "n": 5,
+   "n_2q": 42,
+   "n_ccx": 0,
+   "n_gates": 98,
+   "sha256": "67530cd758c8c24d4c930e4e81645d5e6646ae9c4c63f1e5144920d1c5a12675"
+  },
+  {
+   "name": "small_qaoa_n3_3",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_qaoa_n3_3.qasm",
+   "n": 3,
+   "n_2q": 6,
+   "n_ccx": 0,
+   "n_gates": 15,
+   "sha256": "977c5bb06da3cbea8ee4cd635b01cd815c0dad8e5d167ced7baaac3604c1d775"
+  },
+  {
+   "name": "small_qaoa_n6_6",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_qaoa_n6_6.qasm",
+   "n": 6,
+   "n_2q": 54,
+   "n_ccx": 0,
+   "n_gates": 270,
+   "sha256": "cb92469bd31ee388729e8ea63771a740508d6cb0d0d4744a9c80adb4a25d2fa5"
+  },
+  {
+   "name": "small_qec_en_n5_5",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_qec_en_n5_5.qasm",
+   "n": 5,
+   "n_2q": 10,
+   "n_ccx": 0,
+   "n_gates": 25,
+   "sha256": "95cbf3520ff3354cadd2b3439e38a2f6524ad4d36f8a29e12e42b4c05ad01fae"
+  },
+  {
+   "name": "small_qft_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_qft_n4_4.qasm",
+   "n": 4,
+   "n_2q": 12,
+   "n_ccx": 0,
+   "n_gates": 36,
+   "sha256": "27856b97ff3fad2bfcfda1d4b881fb4e31099dd54af3dbfaac0877e3962db991"
+  },
+  {
+   "name": "small_sat_n7_7",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_sat_n7_7.qasm",
+   "n": 7,
+   "n_2q": 0,
+   "n_ccx": 10,
+   "n_gates": 40,
+   "sha256": "eeb1b45197fe5ecf354fe3034cf26fbfa27c7066c5ff1ad29fd3850467a3f21b"
+  },
+  {
+   "name": "small_simon_n6_5",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_simon_n6_6.qasm",
+   "n": 5,
+   "n_2q": 2,
+   "n_ccx": 2,
+   "n_gates": 16,
+   "sha256": "625b1e1bfa90a074fa958c86eee593e1e1a7b52704f2da1afc801f7bb4db8941"
+  },
+  {
+   "name": "small_teleportation_n3_3",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_teleportation_n3_3.qasm",
+   "n": 3,
+   "n_2q": 2,
+   "n_ccx": 0,
+   "n_gates": 8,
+   "sha256": "99bcfe9add6edc804b1461bd1735932420c5a475fbeb4be2f8bac11784b5660f"
+  },
+  {
+   "name": "small_toffoli_n3_3",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_toffoli_n3_3.qasm",
+   "n": 3,
+   "n_2q": 6,
+   "n_ccx": 0,
+   "n_gates": 18,
+   "sha256": "2f9bdbdf7c4216d34b10eb6aaed46635c769e33b4310f44dfea3a01c055dc3ed"
+  },
+  {
+   "name": "small_variational_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_variational_n4_4.qasm",
+   "n": 4,
+   "n_2q": 16,
+   "n_ccx": 0,
+   "n_gates": 54,
+   "sha256": "e26ecad7ea72a339a07d4b3141305e1a0640097269a3cea26267335d27b679c9"
+  },
+  {
+   "name": "small_vqe_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_vqe_n4_4.qasm",
+   "n": 4,
+   "n_2q": 9,
+   "n_ccx": 0,
+   "n_gates": 89,
+   "sha256": "f275fe89141870500348ef60053e989c507043f166da39a4f11917aac7ad8aa1"
+  },
+  {
+   "name": "small_vqe_uccsd_n4_4",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_vqe_uccsd_n4_4.qasm",
+   "n": 4,
+   "n_2q": 88,
+   "n_ccx": 0,
+   "n_gates": 220,
+   "sha256": "9d3fcafde60ddc5b8164c5e51070e63d9e32a73d452fb5ee3a0417477d707cad"
+  },
+  {
+   "name": "small_vqe_uccsd_n6_6",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_vqe_uccsd_n6_6.qasm",
+   "n": 6,
+   "n_2q": 1052,
+   "n_ccx": 0,
+   "n_gates": 2282,
+   "sha256": "a7e7fbe7d5e7906c22506718add7b201137b258376d0c628462a001ad434c4d4"
+  },
+  {
+   "name": "small_vqe_uccsd_n8_8",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_vqe_uccsd_n8_8.qasm",
+   "n": 8,
+   "n_2q": 5488,
+   "n_ccx": 0,
+   "n_gates": 10808,
+   "sha256": "fb29c85a5f704a6cbbf42a69732b5431bd44669be475084bf9ea0ae7841abc66"
+  },
+  {
+   "name": "small_wstate_n3_3",
+   "source": "Benchpress (QASMBench)",
+   "origin": "compilation/qasm_benchpress/small_wstate_n3_3.qasm",
+   "n": 3,
+   "n_2q": 3,
+   "n_ccx": 1,
+   "n_gates": 16,
+   "sha256": "defcee82bc5773faf278202fc024f248877aeae8129060c27f02426fb1fbd3e2"
+  },
+  {
+   "name": "nam_barenco_tof_3_5",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/barenco_tof_3.qasm",
+   "n": 5,
+   "n_2q": 0,
+   "n_ccx": 4,
+   "n_gates": 20,
+   "sha256": "8e6eca257306fec01cd00db6167d49e5772ca86b4f954a3e6ebe4baa2160ae3e",
+   "redistributed": false
+  },
+  {
+   "name": "nam_barenco_tof_4_7",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/barenco_tof_4.qasm",
+   "n": 7,
+   "n_2q": 0,
+   "n_ccx": 8,
+   "n_gates": 34,
+   "sha256": "55cbca85e9a5d88d7f31868cc8d692d67d4fec68795fbf249c0467fe0bb477e0",
+   "redistributed": false
+  },
+  {
+   "name": "nam_barenco_tof_5_9",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/barenco_tof_5.qasm",
+   "n": 9,
+   "n_2q": 0,
+   "n_ccx": 12,
+   "n_gates": 50,
+   "sha256": "a07717b70d875f062882933ec7fa942ddcb10c626af9f5dd301a87ad0301a3e1",
+   "redistributed": false
+  },
+  {
+   "name": "nam_csla_mux_3_15",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/csla_mux_3.qasm",
+   "n": 15,
+   "n_2q": 20,
+   "n_ccx": 10,
+   "n_gates": 70,
+   "sha256": "032c03b02081a4cf051933ff0bad25653b6f2007391cc5850bed81f842288f1b",
+   "redistributed": false
+  },
+  {
+   "name": "nam_gf2_4_mult_12",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/gf2^4_mult.qasm",
+   "n": 12,
+   "n_2q": 3,
+   "n_ccx": 16,
+   "n_gates": 65,
+   "sha256": "6e79569fdbf0a6f570a9a82a78aa5eeec4bf5dde1c0aaaaf4034cfba5fa1efe1",
+   "redistributed": false
+  },
+  {
+   "name": "nam_gf2_5_mult_15",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/gf2^5_mult.qasm",
+   "n": 15,
+   "n_2q": 4,
+   "n_ccx": 25,
+   "n_gates": 97,
+   "sha256": "7cf50ae18937b49d347304d2fdb4769c3db0e1367bf7e64065f30a38b08ffb4d",
+   "redistributed": false
+  },
+  {
+   "name": "nam_mod_mult_55_9",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/mod_mult_55.qasm",
+   "n": 9,
+   "n_2q": 6,
+   "n_ccx": 7,
+   "n_gates": 49,
+   "sha256": "0060d4b4421db4ac6a912d765298a644aa97015e2db6ab80501c229b88de8d13",
+   "redistributed": false
+  },
+  {
+   "name": "nam_mod_red_21_11",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/mod_red_21.qasm",
+   "n": 11,
+   "n_2q": 3,
+   "n_ccx": 17,
+   "n_gates": 108,
+   "sha256": "b69bc41b8d9a98e343491ad3f3c7a4e7e2096f96e1080c84d84427404cecf8cd",
+   "redistributed": false
+  },
+  {
+   "name": "nam_mod5_4_5",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/mod5_4.qasm",
+   "n": 5,
+   "n_2q": 4,
+   "n_ccx": 4,
+   "n_gates": 23,
+   "sha256": "9cac71f0ece138669115a37dc4cca3eb716723f248de787694d35ed6a0cabb37",
+   "redistributed": false
+  },
+  {
+   "name": "nam_rc_adder_6_14",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/rc_adder_6.qasm",
+   "n": 14,
+   "n_2q": 27,
+   "n_ccx": 11,
+   "n_gates": 90,
+   "sha256": "f8a6c137295787596f2af217904204080474237a5f071a05add7825d7b84ec28",
+   "redistributed": false
+  },
+  {
+   "name": "nam_tof_3_5",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/tof_3.qasm",
+   "n": 5,
+   "n_2q": 0,
+   "n_ccx": 3,
+   "n_gates": 15,
+   "sha256": "e771536c176e4c14801178db84d51d1ad83dad46303cdbbabc0b6875cc137317",
+   "redistributed": false
+  },
+  {
+   "name": "nam_tof_4_7",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/tof_4.qasm",
+   "n": 7,
+   "n_2q": 0,
+   "n_ccx": 5,
+   "n_gates": 25,
+   "sha256": "73fe2538af81a177454e8f6613e3e7052bfbbd2c50b7349f27be8776f20704aa",
+   "redistributed": false
+  },
+  {
+   "name": "nam_tof_5_9",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/tof_5.qasm",
+   "n": 9,
+   "n_2q": 0,
+   "n_ccx": 7,
+   "n_gates": 35,
+   "sha256": "bee04783367a565b3b95c14d9814b7f925d45e0335212f98cda075d93918e2e3",
+   "redistributed": false
+  },
+  {
+   "name": "nam_vbe_adder_3_10",
+   "source": "Nam et al. 2018 (GUOQ benchmarks/benchmarksCCX)",
+   "origin": "guoq@8c4c3a5:benchmarks/benchmarksCCX/vbe_adder_3.qasm",
+   "n": 10,
+   "n_2q": 10,
+   "n_ccx": 10,
+   "n_gates": 50,
+   "sha256": "4e96c824f13d2b010e1178c28b824428f10226bf3e8a2ac82b9066dea86a8bef",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_4gt11_84_4",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/4gt11_84.qasm",
+   "n": 4,
+   "n_2q": 9,
+   "n_ccx": 0,
+   "n_gates": 26,
+   "sha256": "d8db7f9f520e000189b47618b3288debf18f7a5b541c5d665a6df06c54d3623a",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_4mod5_v1_22_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/4mod5-v1_22.qasm",
+   "n": 5,
+   "n_2q": 11,
+   "n_ccx": 0,
+   "n_gates": 37,
+   "sha256": "b3fc216bd3cf332151899717cf7707123b6c159f1e00fd0c96ee1ddb06279a57",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_ham3_102_3",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/ham3_102.qasm",
+   "n": 3,
+   "n_2q": 11,
+   "n_ccx": 0,
+   "n_gates": 28,
+   "sha256": "f431966753fae0c2a8dc7404db7e16dc339bd7582239550f49f37c0a69130ad7",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_mod5d1_63_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/mod5d1_63.qasm",
+   "n": 5,
+   "n_2q": 13,
+   "n_ccx": 0,
+   "n_gates": 30,
+   "sha256": "0720d5b59a631648a145461fd631cfa35ab5448916fa6c9c0ed4dc7dd219bfd5",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_rd32_v0_66_4",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/rd32-v0_66.qasm",
+   "n": 4,
+   "n_2q": 16,
+   "n_ccx": 0,
+   "n_gates": 50,
+   "sha256": "2d58053dc0bca610df4ff81a4b7c1446d8ed2f213e62635875a3f19e085ee63d",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_alu_v0_27_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/alu-v0_27.qasm",
+   "n": 5,
+   "n_2q": 17,
+   "n_ccx": 0,
+   "n_gates": 60,
+   "sha256": "f270c154e45347b926bf6cbf26e65081e3872ef7aaabde73c077977539f54453",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_3_17_13_3",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/3_17_13.qasm",
+   "n": 3,
+   "n_2q": 17,
+   "n_ccx": 0,
+   "n_gates": 60,
+   "sha256": "e763227a57d4d4033a43049201573ba644f55ae4b70a6aaff7b2bb166ed16e5c",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_decod24_v2_43_4",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/decod24-v2_43.qasm",
+   "n": 4,
+   "n_2q": 22,
+   "n_ccx": 0,
+   "n_gates": 100,
+   "sha256": "58043df762e4a748dc63aa9f0ade3ba44ca3b0d00180495ced256fe4bff09493",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_miller_11_3",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/miller_11.qasm",
+   "n": 3,
+   "n_2q": 23,
+   "n_ccx": 0,
+   "n_gates": 74,
+   "sha256": "6ea85419ca1da2fed1b9013fe69550ee80ed028e4ae3aa677448f7ea1dfdb42d",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_mod5d2_64_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/mod5d2_64.qasm",
+   "n": 5,
+   "n_2q": 25,
+   "n_ccx": 0,
+   "n_gates": 85,
+   "sha256": "c798815b060d95406e428d4ea2ad84a2d9e663b8cf0d2ddaf6d112e46f5b92f6",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_4gt13_92_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/4gt13_92.qasm",
+   "n": 5,
+   "n_2q": 30,
+   "n_ccx": 0,
+   "n_gates": 98,
+   "sha256": "0136516077998f71bd5b93fb872be48b2588838c311d17ff4c9390c2117ab534",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_4mod5_bdd_287_7",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/4mod5-bdd_287.qasm",
+   "n": 7,
+   "n_2q": 31,
+   "n_ccx": 0,
+   "n_gates": 126,
+   "sha256": "4d00e4e34fbbd4781e3b4539de5142ed91ced4df802beea051c78362dce61809",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_one_two_three_v2_100_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/one-two-three-v2_100.qasm",
+   "n": 5,
+   "n_2q": 32,
+   "n_ccx": 0,
+   "n_gates": 109,
+   "sha256": "999b9ddb1cc1f2a84d06c8ddc763a4c2a2783da9b7e7e7362943a91bd3558850",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_alu_bdd_288_7",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/alu-bdd_288.qasm",
+   "n": 7,
+   "n_2q": 38,
+   "n_ccx": 0,
+   "n_gates": 132,
+   "sha256": "3c5ce4c1f7cf0f5a9944b28e695f43743ce85b92a42aa2162d8472c50282eef7",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_4gt5_76_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/4gt5_76.qasm",
+   "n": 5,
+   "n_2q": 46,
+   "n_ccx": 0,
+   "n_gates": 131,
+   "sha256": "2c13dff0ea4c260834f5ef061ee2d3d477252dd172a17dee6a4574df153a11b1",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_4gt10_v1_81_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/4gt10-v1_81.qasm",
+   "n": 5,
+   "n_2q": 66,
+   "n_ccx": 0,
+   "n_gates": 228,
+   "sha256": "29fd5f2ccab815a0a112a3e0895441c76f214c941d32582dc2815997980875a1",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_aj_e11_165_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/aj-e11_165.qasm",
+   "n": 5,
+   "n_2q": 69,
+   "n_ccx": 0,
+   "n_gates": 231,
+   "sha256": "269f8a47ae738513ff7d73fcdab63c76f696ae0f3d6d19659587833782ba75ac",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_4mod7_v0_94_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/4mod7-v0_94.qasm",
+   "n": 5,
+   "n_2q": 72,
+   "n_ccx": 0,
+   "n_gates": 242,
+   "sha256": "67495522b1b4d374781fd4257e70a6ea91a97845a2999c12913cce9df0c34637",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_mini_alu_305_10",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/mini_alu_305.qasm",
+   "n": 10,
+   "n_2q": 77,
+   "n_ccx": 0,
+   "n_gates": 301,
+   "sha256": "639bc5bfe295f48a6da30a3dfc13e44669c7eb288c95c1ef8444b5b3763b60b3",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_mod10_176_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/mod10_176.qasm",
+   "n": 5,
+   "n_2q": 78,
+   "n_ccx": 0,
+   "n_gates": 274,
+   "sha256": "6ddbded7c013f9c1b35e838a0677b7cd9e0eede57ae77e5b026d62bd99646985",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_cnt3_5_179_16",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/cnt3-5_179.qasm",
+   "n": 16,
+   "n_2q": 85,
+   "n_ccx": 0,
+   "n_gates": 255,
+   "sha256": "84c7021778159b70430184356e89620f058478acc0dbb7794566bf57e1a19d15",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_sys6_v0_111_10",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/sys6-v0_111.qasm",
+   "n": 10,
+   "n_2q": 98,
+   "n_ccx": 0,
+   "n_gates": 319,
+   "sha256": "e4c1c2ca86475d4f8b07668811742312ee6520af172a09d36c15d3b363b2aeb1",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_hwb4_49_5",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/hwb4_49.qasm",
+   "n": 5,
+   "n_2q": 107,
+   "n_ccx": 0,
+   "n_gates": 345,
+   "sha256": "9f2f3b1ec472743be84332ac7a7143cb039ec8443033339efa01b141a4e7bb21",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_ham7_104_7",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/ham7_104.qasm",
+   "n": 7,
+   "n_2q": 149,
+   "n_ccx": 0,
+   "n_gates": 472,
+   "sha256": "b546c5f8fed06bed26229ebb545e12b61ac8054f3855da68a6c162a083904e59",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_rd53_311_13",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/rd53_311.qasm",
+   "n": 13,
+   "n_2q": 124,
+   "n_ccx": 0,
+   "n_gates": 459,
+   "sha256": "0a83595d47cc48e48776c43bd16965139b3908d47082e2104ff6ae137985ce9c",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_majority_239_7",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/majority_239.qasm",
+   "n": 7,
+   "n_2q": 267,
+   "n_ccx": 0,
+   "n_gates": 940,
+   "sha256": "77c28d3617c9d3785a09842ba4dd820ee03938cf7191d5ebf659be225ef86a49",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_grover_pigeon3_6",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/grover_pigeon3.qasm",
+   "n": 6,
+   "n_2q": 92,
+   "n_ccx": 0,
+   "n_gates": 25714,
+   "sha256": "ce3150587bca7a71ea7e55e5ff93a05fd0d64d38a9e38f9bab94e7fdbd0fe645",
+   "redistributed": false
+  },
+  {
+   "name": "revlib_hwb6_7",
+   "source": "RevLib / GUOQ suite (GUOQ benchmarks/nam_rz)",
+   "origin": "guoq@8c4c3a5:benchmarks/nam_rz/hwb6.qasm",
+   "n": 7,
+   "n_2q": 116,
+   "n_ccx": 0,
+   "n_gates": 491,
+   "sha256": "338a102ab7097530ff7bb8ddc5ea538ef950a6bb86d0658285474e4375457fbf",
+   "redistributed": false
+  },
+  {
+   "name": "mqtb_ae_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('ae', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 18,
+   "n_ccx": 0,
+   "n_gates": 51,
+   "sha256": "af8696a2264c9a51e4ec947eaf3aafd104391cf12ae3177f3e10fe9380658541"
+  },
+  {
+   "name": "mqtb_bmw_quark_copula_4",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('bmw_quark_copula', 4) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 4,
+   "n_2q": 10,
+   "n_ccx": 0,
+   "n_gates": 56,
+   "sha256": "602dde4cfeec2000b644f185db55d60e1db86b4046bbc2fa13e753a66637d40b"
+  },
+  {
+   "name": "mqtb_cdkm_ripple_carry_adder_6",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('cdkm_ripple_carry_adder', 6) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 6,
+   "n_2q": 9,
+   "n_ccx": 4,
+   "n_gates": 13,
+   "sha256": "cbb6eaaa99517e0a474fb560982d37c03320271deebbf475038e21036eebc064"
+  },
+  {
+   "name": "mqtb_cdkm_ripple_carry_adder_8",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('cdkm_ripple_carry_adder', 8) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 8,
+   "n_2q": 13,
+   "n_ccx": 6,
+   "n_gates": 19,
+   "sha256": "c63245214391fe88aed6514bfaf309b3c20647a8e81ac10ab5d56dc2499023d1"
+  },
+  {
+   "name": "mqtb_draper_qft_adder_6",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('draper_qft_adder', 6) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 6,
+   "n_2q": 12,
+   "n_ccx": 0,
+   "n_gates": 18,
+   "sha256": "abe03a91ce6188a7fea2a4deb8c415354e59817cea60c7ad053759fc965e6b49"
+  },
+  {
+   "name": "mqtb_full_adder_4",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('full_adder', 4) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 4,
+   "n_2q": 4,
+   "n_ccx": 2,
+   "n_gates": 6,
+   "sha256": "c377b8f1f67f08b1f998552f00431aae3b3a204c9bb29229f30d2ab46512389d"
+  },
+  {
+   "name": "mqtb_grover_4",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('grover', 4) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 4,
+   "n_2q": 38,
+   "n_ccx": 2,
+   "n_gates": 126,
+   "sha256": "cbbd28f82818701f1d446d7722bedfa3abcd9e8ad0f570bf54451be8acfbcde1"
+  },
+  {
+   "name": "mqtb_grover_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('grover', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 171,
+   "n_ccx": 0,
+   "n_gates": 482,
+   "sha256": "e732ab3a6c3ed43041b0b49ba8bf6c46adb85067b7c47ad5d009bd5d6c280692"
+  },
+  {
+   "name": "mqtb_half_adder_3",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('half_adder', 3) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 3,
+   "n_2q": 1,
+   "n_ccx": 1,
+   "n_gates": 2,
+   "sha256": "67ccf62bdc3c22029549c2954674638ef48b51eba56d5a535a32173e968ddfd9"
+  },
+  {
+   "name": "mqtb_hhl_4",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('hhl', 4) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 4,
+   "n_2q": 10,
+   "n_ccx": 0,
+   "n_gates": 23,
+   "sha256": "1e35aeed4e59b79b69f4da0e60cac77f86aedaf19944a4e9b26b637a32fac78b"
+  },
+  {
+   "name": "mqtb_hrs_cumulative_multiplier_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('hrs_cumulative_multiplier', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 18,
+   "n_ccx": 17,
+   "n_gates": 59,
+   "sha256": "2c88466686055ffe4f9de1a29fcbe437e3869793698dfcd88cfa1ab2f4816294"
+  },
+  {
+   "name": "mqtb_multiplier_4",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('multiplier', 4) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 4,
+   "n_2q": 14,
+   "n_ccx": 1,
+   "n_gates": 32,
+   "sha256": "196366abc7c3db7a28757209bb5972aaa517ead0d2bec2ea8f5cdf57ed8d3f3e"
+  },
+  {
+   "name": "mqtb_qaoa_6",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('qaoa', 6) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 6,
+   "n_2q": 14,
+   "n_ccx": 0,
+   "n_gates": 60,
+   "sha256": "b3f8ce882857e874bd8c1e9b0734fb392c1c649507ba76a3f67e6a7499bed63c"
+  },
+  {
+   "name": "mqtb_qftentangled_6",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('qftentangled', 6) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 6,
+   "n_2q": 23,
+   "n_ccx": 0,
+   "n_gates": 30,
+   "sha256": "babb990c16d43086d4d07c81a74c4fc6566305b65c5ecdd57fb820dea6a2ae3f"
+  },
+  {
+   "name": "mqtb_qpeexact_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('qpeexact', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 12,
+   "n_ccx": 0,
+   "n_gates": 21,
+   "sha256": "f1f09e4285f0b4196dd24f2b2423a672a77c120e533fe025b3c74a92f29530d9"
+  },
+  {
+   "name": "mqtb_qpeinexact_6",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('qpeinexact', 6) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 6,
+   "n_2q": 17,
+   "n_ccx": 0,
+   "n_gates": 28,
+   "sha256": "fbaf7c5afa60ac14672b695bbe56c9a67da531eb651836a09b03ee11454a9de0"
+  },
+  {
+   "name": "mqtb_qwalk_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('qwalk', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 252,
+   "n_ccx": 6,
+   "n_gates": 639,
+   "sha256": "335e28ca5e04099a1a5043a9c92fec2087922df8d48719e3849efa5e9c848a2e"
+  },
+  {
+   "name": "mqtb_randomcircuit_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('randomcircuit', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 35,
+   "n_ccx": 3,
+   "n_gates": 90,
+   "sha256": "2c59b7cde44276e5a0e7b8f5dfb60e06aa8f725c3158ba858ac54d985f42a731"
+  },
+  {
+   "name": "mqtb_rg_qft_multiplier_8",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('rg_qft_multiplier', 8) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 8,
+   "n_2q": 92,
+   "n_ccx": 0,
+   "n_gates": 180,
+   "sha256": "24b0b35f26646cf441261ecd995b0341af1c6ea4cd804f183d5fab668f329906"
+  },
+  {
+   "name": "mqtb_vbe_ripple_carry_adder_7",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('vbe_ripple_carry_adder', 7) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 7,
+   "n_2q": 8,
+   "n_ccx": 6,
+   "n_gates": 14,
+   "sha256": "0db1378446810d7a6bde640ab10e7e1b1048fce920622ec96bab02d7467ee462"
+  },
+  {
+   "name": "mqtb_vqe_real_amp_6",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('vqe_real_amp', 6) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 6,
+   "n_2q": 15,
+   "n_ccx": 0,
+   "n_gates": 39,
+   "sha256": "f8bc3d65423f75d386b2adb65dc29ef1cf654e7a8d68aa12756f01d8d3a41d11"
+  },
+  {
+   "name": "mqtb_vqe_su2_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('vqe_su2', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 12,
+   "n_ccx": 0,
+   "n_gates": 52,
+   "sha256": "fa6eb22481b136a8d531266eba8d8a79d74b979de47a6f69b6514ce7ac59ede0"
+  },
+  {
+   "name": "mqtb_vqe_two_local_5",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('vqe_two_local', 5) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 5,
+   "n_2q": 30,
+   "n_ccx": 0,
+   "n_gates": 50,
+   "sha256": "c14d4c48355a0825451fee46be26791c49b4bfb09446e7569dcd44cf489e0a4a"
+  },
+  {
+   "name": "mqtb_wstate_6",
+   "source": "MQT Bench 2.3.0",
+   "origin": "mqt.bench 2.3.0 get_benchmark_alg('wstate', 6) (qiskit 2.6.1 O0 to broad basis)",
+   "n": 6,
+   "n_2q": 10,
+   "n_ccx": 0,
+   "n_gates": 21,
+   "sha256": "5069f7f046444a35e5122edbcde33cd7dc870d252959fda6f2c0ddf24bb3729d"
+  }
+ ],
+ "dropped": [
+  {
+   "name": "mqt_wstate_20",
+   "reason": "20 qubits"
+  },
+  {
+   "name": "qasmbench_bigadder_18",
+   "reason": "18 qubits"
+  },
+  {
+   "name": "qasmbench_qec9xz_17",
+   "reason": "17 qubits"
+  },
+  {
+   "name": "qasmbench_qram_20",
+   "reason": "20 qubits"
+  },
+  {
+   "name": "qasmbench_swap_test_25",
+   "reason": "25 qubits"
+  },
+  {
+   "name": "large_100_100",
+   "reason": "100 qubits"
+  },
+  {
+   "name": "large_32_32",
+   "reason": "32 qubits"
+  },
+  {
+   "name": "large_adder_n28_28",
+   "reason": "28 qubits"
+  },
+  {
+   "name": "large_adder_n64_64",
+   "reason": "64 qubits"
+  },
+  {
+   "name": "large_bv_n30_30",
+   "reason": "30 qubits"
+  },
+  {
+   "name": "large_bv_n70_70",
+   "reason": "70 qubits"
+  },
+  {
+   "name": "large_cat_n35_35",
+   "reason": "35 qubits"
+  },
+  {
+   "name": "large_cat_n65_65",
+   "reason": "65 qubits"
+  },
+  {
+   "name": "large_dnn_n33_33",
+   "reason": "33 qubits"
+  },
+  {
+   "name": "large_dnn_n51_51",
+   "reason": "51 qubits"
+  },
+  {
+   "name": "large_ghz_n40_40",
+   "reason": "40 qubits"
+  },
+  {
+   "name": "large_ghz_n78_78",
+   "reason": "78 qubits"
+  },
+  {
+   "name": "large_ising_n34_34",
+   "reason": "34 qubits"
+  },
+  {
+   "name": "large_ising_n42_42",
+   "reason": "42 qubits"
+  },
+  {
+   "name": "large_ising_n66_66",
+   "reason": "66 qubits"
+  },
+  {
+   "name": "large_ising_n98_98",
+   "reason": "98 qubits"
+  },
+  {
+   "name": "large_knn_n31_31",
+   "reason": "31 qubits"
+  },
+  {
+   "name": "large_knn_n41_41",
+   "reason": "41 qubits"
+  },
+  {
+   "name": "large_knn_n67_67",
+   "reason": "67 qubits"
+  },
+  {
+   "name": "large_multiplier_n45_45",
+   "reason": "45 qubits"
+  },
+  {
+   "name": "large_multiplier_n75_75",
+   "reason": "75 qubits"
+  },
+  {
+   "name": "large_qft_n29_29",
+   "reason": "29 qubits"
+  },
+  {
+   "name": "large_qft_n63_63",
+   "reason": "63 qubits"
+  },
+  {
+   "name": "large_qugan_n39_39",
+   "reason": "39 qubits"
+  },
+  {
+   "name": "large_qugan_n71_71",
+   "reason": "71 qubits"
+  },
+  {
+   "name": "large_swap_test_n41_41",
+   "reason": "41 qubits"
+  },
+  {
+   "name": "large_swap_test_n83_83",
+   "reason": "83 qubits"
+  },
+  {
+   "name": "large_wstate_n36_36",
+   "reason": "36 qubits"
+  },
+  {
+   "name": "large_wstate_n76_76",
+   "reason": "76 qubits"
+  },
+  {
+   "name": "medium_bigadder_n18_18",
+   "reason": "18 qubits"
+  },
+  {
+   "name": "medium_bv_n19_19",
+   "reason": "19 qubits"
+  },
+  {
+   "name": "medium_cat_state_n22_22",
+   "reason": "22 qubits"
+  },
+  {
+   "name": "medium_dnn_n16_16",
+   "reason": "duplicate of qasmbench_dnn_16"
+  },
+  {
+   "name": "medium_ghz_state_n23_23",
+   "reason": "23 qubits"
+  },
+  {
+   "name": "medium_ising_n26_26",
+   "reason": "26 qubits"
+  },
+  {
+   "name": "medium_knn_n25_25",
+   "reason": "25 qubits"
+  },
+  {
+   "name": "medium_multiplier_n15_15",
+   "reason": "duplicate of qasmbench_multiplier_15"
+  },
+  {
+   "name": "medium_qec9xz_n17_17",
+   "reason": "17 qubits"
+  },
+  {
+   "name": "medium_qf21_n15_15",
+   "reason": "duplicate of qasmbench_qf21_15"
+  },
+  {
+   "name": "medium_qft_n18_18",
+   "reason": "18 qubits"
+  },
+  {
+   "name": "medium_qram_n20_20",
+   "reason": "20 qubits"
+  },
+  {
+   "name": "medium_sat_n11_11",
+   "reason": "duplicate of qasmbench_sat_11"
+  },
+  {
+   "name": "medium_square_root_n18_18",
+   "reason": "18 qubits"
+  },
+  {
+   "name": "medium_swap_test_n25_25",
+   "reason": "25 qubits"
+  },
+  {
+   "name": "medium_wstate_n27_27",
+   "reason": "27 qubits"
+  },
+  {
+   "name": "small_deutsch_n2_2",
+   "reason": "2 qubits"
+  },
+  {
+   "name": "small_dnn_n2_2",
+   "reason": "2 qubits"
+  },
+  {
+   "name": "small_grover_n2_2",
+   "reason": "2 qubits"
+  },
+  {
+   "name": "small_iswap_n2_2",
+   "reason": "2 qubits"
+  },
+  {
+   "name": "small_qpe_n9_9",
+   "reason": "duplicate of qasmbench_qpe_9"
+  },
+  {
+   "name": "small_quantumwalks_n2_2",
+   "reason": "2 qubits"
+  },
+  {
+   "name": "mqtb_modular_adder_6",
+   "reason": "duplicate of mqtb_draper_qft_adder_6"
+  },
+  {
+   "name": "mqtb_rg_qft_multiplier_4",
+   "reason": "duplicate of mqtb_multiplier_4"
+  }
+ ]
+}

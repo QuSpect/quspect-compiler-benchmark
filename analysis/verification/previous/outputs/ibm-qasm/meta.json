@@ -1,0 +1,17 @@
+{
+  "quspect_source": {
+    "source": "git",
+    "commit": "8ec73d8ea411dbb739c51b1526afd5f00b8f1694",
+    "commit_short": "8ec73d8",
+    "subject": "docs: zh_CN for the rollout restart ranking",
+    "date": "2026-10-29T21:38:32-07:00",
+    "describe": "8ec73d8",
+    "dirty": false,
+    "remote": "https://github.com/QuSpect/quspect.git"
+  },
+  "suite": "qasm",
+  "basis": "ibm",
+  "ref": "compilation/results/20261029-230009_previous-std-ibm",
+  "min_qubits": 21,
+  "num_cases": 21
+}

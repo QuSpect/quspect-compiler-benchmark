@@ -1,0 +1,1313 @@
+{
+ "calibration": {
+  "n_snapshots": 6,
+  "distinct_calibration_updates_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  },
+  "distinct_calibration_updates": 1,
+  "distinct_metric_sets_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  }
+ },
+ "time_window_utc": [
+  "2026-11-08T10:11:10.049807+00:00",
+  "2026-11-08T10:13:12.997712+00:00"
+ ],
+ "n_jobs": 55,
+ "compile": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "new": {
+    "n_cz": 16,
+    "n_su2": 21,
+    "n_rz_virtual": 0,
+    "depth": 22,
+    "depth_pulse": 22,
+    "depth_cz": 11,
+    "physical_qubits_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "old": {
+    "n_cz": 16,
+    "n_su2": 21,
+    "n_rz_virtual": 0,
+    "depth": 22,
+    "depth_pulse": 22,
+    "depth_cz": 11,
+    "physical_qubits_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "new": {
+    "n_cz": 30,
+    "n_su2": 61,
+    "n_rz_virtual": 0,
+    "depth": 60,
+    "depth_pulse": 60,
+    "depth_cz": 30,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "old": {
+    "n_cz": 30,
+    "n_su2": 61,
+    "n_rz_virtual": 0,
+    "depth": 60,
+    "depth_pulse": 60,
+    "depth_cz": 30,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "new": {
+    "n_cz": 25,
+    "n_su2": 38,
+    "n_rz_virtual": 8,
+    "depth": 48,
+    "depth_pulse": 44,
+    "depth_cz": 24,
+    "physical_qubits_used": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "old": {
+    "n_cz": 25,
+    "n_su2": 38,
+    "n_rz_virtual": 8,
+    "depth": 48,
+    "depth_pulse": 44,
+    "depth_cz": 24,
+    "physical_qubits_used": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "new": {
+    "n_cz": 39,
+    "n_su2": 72,
+    "n_rz_virtual": 5,
+    "depth": 48,
+    "depth_pulse": 48,
+    "depth_cz": 24,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "old": {
+    "n_cz": 40,
+    "n_su2": 68,
+    "n_rz_virtual": 4,
+    "depth": 48,
+    "depth_pulse": 48,
+    "depth_cz": 25,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "same_circuit": false
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "new": {
+    "n_cz": 57,
+    "n_su2": 90,
+    "n_rz_virtual": 3,
+    "depth": 69,
+    "depth_pulse": 68,
+    "depth_cz": 39,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "old": {
+    "n_cz": 57,
+    "n_su2": 90,
+    "n_rz_virtual": 3,
+    "depth": 69,
+    "depth_pulse": 68,
+    "depth_cz": 39,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "new": {
+    "n_cz": 45,
+    "n_su2": 80,
+    "n_rz_virtual": 1,
+    "depth": 53,
+    "depth_pulse": 53,
+    "depth_cz": 28,
+    "physical_qubits_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "old": {
+    "n_cz": 45,
+    "n_su2": 80,
+    "n_rz_virtual": 1,
+    "depth": 53,
+    "depth_pulse": 53,
+    "depth_cz": 28,
+    "physical_qubits_used": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "new": {
+    "n_cz": 45,
+    "n_su2": 81,
+    "n_rz_virtual": 4,
+    "depth": 72,
+    "depth_pulse": 72,
+    "depth_cz": 37,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "old": {
+    "n_cz": 65,
+    "n_su2": 105,
+    "n_rz_virtual": 3,
+    "depth": 115,
+    "depth_pulse": 115,
+    "depth_cz": 59,
+    "physical_qubits_used": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "same_circuit": false
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "new": {
+    "n_cz": 82,
+    "n_su2": 123,
+    "n_rz_virtual": 6,
+    "depth": 139,
+    "depth_pulse": 139,
+    "depth_cz": 75,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "old": {
+    "n_cz": 82,
+    "n_su2": 123,
+    "n_rz_virtual": 6,
+    "depth": 139,
+    "depth_pulse": 139,
+    "depth_cz": 75,
+    "physical_qubits_used": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "new": {
+    "n_cz": 71,
+    "n_su2": 120,
+    "n_rz_virtual": 3,
+    "depth": 125,
+    "depth_pulse": 123,
+    "depth_cz": 63,
+    "physical_qubits_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "old": {
+    "n_cz": 71,
+    "n_su2": 120,
+    "n_rz_virtual": 3,
+    "depth": 125,
+    "depth_pulse": 123,
+    "depth_cz": 63,
+    "physical_qubits_used": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "new": {
+    "n_cz": 11,
+    "n_su2": 23,
+    "n_rz_virtual": 0,
+    "depth": 19,
+    "depth_pulse": 19,
+    "depth_cz": 11,
+    "physical_qubits_used": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "old": {
+    "n_cz": 13,
+    "n_su2": 27,
+    "n_rz_virtual": 0,
+    "depth": 21,
+    "depth_pulse": 21,
+    "depth_cz": 13,
+    "physical_qubits_used": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "same_circuit": false
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "new": {
+    "n_cz": 18,
+    "n_su2": 37,
+    "n_rz_virtual": 0,
+    "depth": 30,
+    "depth_pulse": 30,
+    "depth_cz": 18,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12,
+     16
+    ]
+   },
+   "old": {
+    "n_cz": 18,
+    "n_su2": 37,
+    "n_rz_virtual": 0,
+    "depth": 30,
+    "depth_pulse": 30,
+    "depth_cz": 18,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12,
+     16
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "new": {
+    "n_cz": 24,
+    "n_su2": 40,
+    "n_rz_virtual": 4,
+    "depth": 31,
+    "depth_pulse": 29,
+    "depth_cz": 18,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     9,
+     10,
+     11,
+     12,
+     13,
+     16
+    ]
+   },
+   "old": {
+    "n_cz": 24,
+    "n_su2": 40,
+    "n_rz_virtual": 4,
+    "depth": 31,
+    "depth_pulse": 29,
+    "depth_cz": 18,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     9,
+     10,
+     11,
+     12,
+     13,
+     16
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "new": {
+    "n_cz": 32,
+    "n_su2": 51,
+    "n_rz_virtual": 4,
+    "depth": 52,
+    "depth_pulse": 51,
+    "depth_cz": 28,
+    "physical_qubits_used": [
+     4,
+     7,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   "old": {
+    "n_cz": 35,
+    "n_su2": 45,
+    "n_rz_virtual": 4,
+    "depth": 49,
+    "depth_pulse": 46,
+    "depth_cz": 32,
+    "physical_qubits_used": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     11
+    ]
+   },
+   "same_circuit": false
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "new": {
+    "n_cz": 45,
+    "n_su2": 63,
+    "n_rz_virtual": 4,
+    "depth": 70,
+    "depth_pulse": 66,
+    "depth_cz": 40,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     9,
+     16
+    ]
+   },
+   "old": {
+    "n_cz": 45,
+    "n_su2": 63,
+    "n_rz_virtual": 4,
+    "depth": 70,
+    "depth_pulse": 66,
+    "depth_cz": 40,
+    "physical_qubits_used": [
+     0,
+     1,
+     3,
+     4,
+     9,
+     16
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "new": {
+    "n_cz": 51,
+    "n_su2": 72,
+    "n_rz_virtual": 0,
+    "depth": 88,
+    "depth_pulse": 88,
+    "depth_cz": 47,
+    "physical_qubits_used": [
+     4,
+     5,
+     8,
+     10,
+     12,
+     14
+    ]
+   },
+   "old": {
+    "n_cz": 51,
+    "n_su2": 72,
+    "n_rz_virtual": 0,
+    "depth": 88,
+    "depth_pulse": 88,
+    "depth_cz": 47,
+    "physical_qubits_used": [
+     4,
+     5,
+     8,
+     10,
+     12,
+     14
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "new": {
+    "n_cz": 43,
+    "n_su2": 85,
+    "n_rz_virtual": 2,
+    "depth": 79,
+    "depth_pulse": 78,
+    "depth_cz": 39,
+    "physical_qubits_used": [
+     2,
+     4,
+     5,
+     9,
+     10,
+     11,
+     12,
+     14
+    ]
+   },
+   "old": {
+    "n_cz": 58,
+    "n_su2": 95,
+    "n_rz_virtual": 2,
+    "depth": 103,
+    "depth_pulse": 103,
+    "depth_cz": 51,
+    "physical_qubits_used": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     15
+    ]
+   },
+   "same_circuit": false
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "new": {
+    "n_cz": 73,
+    "n_su2": 102,
+    "n_rz_virtual": 7,
+    "depth": 121,
+    "depth_pulse": 119,
+    "depth_cz": 66,
+    "physical_qubits_used": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15
+    ]
+   },
+   "old": {
+    "n_cz": 73,
+    "n_su2": 102,
+    "n_rz_virtual": 7,
+    "depth": 121,
+    "depth_pulse": 119,
+    "depth_cz": 66,
+    "physical_qubits_used": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15
+    ]
+   },
+   "same_circuit": true
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "new": {
+    "n_cz": 72,
+    "n_su2": 113,
+    "n_rz_virtual": 2,
+    "depth": 114,
+    "depth_pulse": 113,
+    "depth_cz": 59,
+    "physical_qubits_used": [
+     0,
+     3,
+     4,
+     7,
+     9,
+     11,
+     12,
+     16
+    ]
+   },
+   "old": {
+    "n_cz": 72,
+    "n_su2": 113,
+    "n_rz_virtual": 2,
+    "depth": 114,
+    "depth_pulse": 113,
+    "depth_cz": 59,
+    "physical_qubits_used": [
+     0,
+     3,
+     4,
+     7,
+     9,
+     11,
+     12,
+     16
+    ]
+   },
+   "same_circuit": true
+  }
+ ],
+ "cz_reduction": {
+  "qiskit_O3": {
+   "min": 0.28888888888888886,
+   "max": 0.4666666666666667,
+   "mean": 0.38706872240556095
+  },
+  "tket_O2": {
+   "min": 0.1333333333333333,
+   "max": 0.5416666666666667,
+   "mean": 0.36275399674736875
+  }
+ },
+ "quspect_lowest_everywhere": {
+  "n_cz": true,
+  "depth_cz": true,
+  "n_su2": true,
+  "depth": true
+ },
+ "tally_new": {
+  "higher": 11,
+  "sig_plus": 11,
+  "sig_minus": 1,
+  "bh_plus": 11,
+  "bh_minus": 1
+ },
+ "tally_old": {
+  "higher": 11,
+  "sig_plus": 11,
+  "sig_minus": 0,
+  "bh_plus": 11,
+  "bh_minus": 0
+ },
+ "pairs": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "baseline": "qiskit_O3",
+   "new": {
+    "delta": 0.5399166666666667,
+    "ratio": 14.69767441860465,
+    "boot_lo": 0.5267499999999999,
+    "boot_hi": 0.5535,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.4814166666666666,
+    "ratio": 8.859863945578232,
+    "boot_lo": 0.4580833333333333,
+    "boot_hi": 0.50175,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "baseline": "tket_O2",
+   "new": {
+    "delta": 0.3135833333333334,
+    "ratio": 2.179993728441518,
+    "boot_lo": 0.299,
+    "boot_hi": 0.3283333333333333,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.29374999999999996,
+    "ratio": 2.1801138265818545,
+    "boot_lo": 0.25158125,
+    "boot_hi": 0.33291666666666664,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "baseline": "qiskit_O3",
+   "new": {
+    "delta": 0.2594166666666667,
+    "ratio": 2.3511284722222223,
+    "boot_lo": 0.23991458333333335,
+    "boot_hi": 0.2771666666666667,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.24766666666666667,
+    "ratio": 2.174239431054919,
+    "boot_lo": 0.21825,
+    "boot_hi": 0.27141666666666664,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "baseline": "tket_O2",
+   "new": {
+    "delta": 0.07375000000000004,
+    "ratio": 1.195278022947926,
+    "boot_lo": 0.04641666666666666,
+    "boot_hi": 0.10983333333333334,
+    "boot_p": 0.0,
+    "z_p": 2.160746013601812e-31,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.06458333333333333,
+    "ratio": 1.163917089678511,
+    "boot_lo": 0.03875000000000001,
+    "boot_hi": 0.08675,
+    "boot_p": 0.0,
+    "z_p": 2.3525645428734392e-24,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "baseline": "qiskit_O3",
+   "new": {
+    "delta": 0.15699999999999997,
+    "ratio": 2.7380073800738005,
+    "boot_lo": 0.1469166666666667,
+    "boot_hi": 0.16716666666666663,
+    "boot_p": 0.0,
+    "z_p": 1.718186353899116e-231,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.03199999999999999,
+    "ratio": 1.3356643356643354,
+    "boot_lo": 0.0037500000000000033,
+    "boot_hi": 0.055416666666666656,
+    "boot_p": 0.0106,
+    "z_p": 1.632789980273875e-15,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0212,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "baseline": "tket_O2",
+   "new": {
+    "delta": 0.20049999999999998,
+    "ratio": 5.2811387900355875,
+    "boot_lo": 0.19025,
+    "boot_hi": 0.21075,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.040749999999999995,
+    "ratio": 1.4706448508180943,
+    "boot_lo": 0.015500000000000014,
+    "boot_hi": 0.059833333333333336,
+    "boot_p": 0.0,
+    "z_p": 8.656783414148179e-25,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "baseline": "qiskit_O3",
+   "new": {
+    "delta": 0.13324999999999998,
+    "ratio": 1.437842278203724,
+    "boot_lo": 0.07541666666666669,
+    "boot_hi": 0.22599999999999998,
+    "boot_p": 0.0,
+    "z_p": 1.3592380925581983e-101,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.15516666666666667,
+    "ratio": 1.5922391857506362,
+    "boot_lo": 0.13391666666666668,
+    "boot_hi": 0.17975,
+    "boot_p": 0.0,
+    "z_p": 2.0960971401948993e-142,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "baseline": "tket_O2",
+   "new": {
+    "delta": 0.122,
+    "ratio": 1.3865856878795881,
+    "boot_lo": 0.09824791666666662,
+    "boot_hi": 0.14783333333333332,
+    "boot_p": 0.0,
+    "z_p": 5.111878332604079e-85,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.1311666666666667,
+    "ratio": 1.4586247086247088,
+    "boot_lo": 0.11133124999999995,
+    "boot_hi": 0.15225,
+    "boot_p": 0.0,
+    "z_p": 8.822898837666382e-101,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "baseline": "qiskit_O3",
+   "new": {
+    "delta": 0.11699999999999999,
+    "ratio": 1.441648317080843,
+    "boot_lo": 0.09525,
+    "boot_hi": 0.14283333333333334,
+    "boot_p": 0.0,
+    "z_p": 6.394212314800094e-84,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.11616666666666664,
+    "ratio": 1.4762555517594806,
+    "boot_lo": 0.09949999999999998,
+    "boot_hi": 0.13241666666666668,
+    "boot_p": 0.0,
+    "z_p": 7.94034748012669e-86,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "baseline": "tket_O2",
+   "new": {
+    "delta": 0.22508333333333336,
+    "ratio": 2.4351753453772584,
+    "boot_lo": 0.20308125,
+    "boot_hi": 0.24741666666666667,
+    "boot_p": 0.0,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.13916666666666663,
+    "ratio": 1.6299509619011692,
+    "boot_lo": 0.1265,
+    "boot_hi": 0.15216666666666667,
+    "boot_p": 0.0,
+    "z_p": 6.273426792204661e-125,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "baseline": "qiskit_O3",
+   "new": {
+    "delta": -0.07691666666666666,
+    "ratio": 0.5354806240563664,
+    "boot_lo": -0.09808333333333333,
+    "boot_hi": -0.05783333333333335,
+    "boot_p": 1.0,
+    "z_p": 1.0,
+    "rep_wins": "0/3",
+    "verdict": "−",
+    "p_two_sided": 0.0,
+    "bh": "−"
+   },
+   "old": {
+    "delta": -0.012583333333333321,
+    "ratio": 0.9040660736975858,
+    "boot_lo": -0.028583333333333336,
+    "boot_hi": 0.006999999999999992,
+    "boot_p": 0.9001,
+    "z_p": 0.9984033080631851,
+    "rep_wins": "1/3",
+    "verdict": "0",
+    "p_two_sided": 0.19979999999999998,
+    "bh": "0"
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "baseline": "tket_O2",
+   "new": {
+    "delta": 0.04366666666666667,
+    "ratio": 1.9703703703703705,
+    "boot_lo": 0.02866458333333333,
+    "boot_hi": 0.057418749999999824,
+    "boot_p": 0.0,
+    "z_p": 4.294182704609104e-42,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   },
+   "old": {
+    "delta": 0.07075000000000001,
+    "ratio": 2.4790940766550524,
+    "boot_lo": 0.058333333333333334,
+    "boot_hi": 0.08233333333333333,
+    "boot_p": 0.0,
+    "z_p": 6.473169021965673e-88,
+    "rep_wins": "3/3",
+    "verdict": "+",
+    "p_two_sided": 0.0,
+    "bh": "+"
+   }
+  }
+ ],
+ "baseline_drift": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "p_old": 0.06125,
+   "p_new": 0.03941666666666667,
+   "change": -0.02183333333333333
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "p_old": 0.24891666666666667,
+   "p_new": 0.26575,
+   "change": 0.01683333333333331
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "p_old": 0.21091666666666667,
+   "p_new": 0.192,
+   "change": -0.018916666666666665
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "p_old": 0.394,
+   "p_new": 0.37766666666666665,
+   "change": -0.016333333333333366
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "p_old": 0.09533333333333334,
+   "p_new": 0.09033333333333333,
+   "change": -0.0050000000000000044
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "p_old": 0.08658333333333333,
+   "p_new": 0.04683333333333333,
+   "change": -0.03975
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "p_old": 0.262,
+   "p_new": 0.30433333333333334,
+   "change": 0.042333333333333334
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "p_old": 0.286,
+   "p_new": 0.3155833333333333,
+   "change": 0.02958333333333335
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "p_old": 0.24391666666666667,
+   "p_new": 0.2649166666666667,
+   "change": 0.02100000000000002
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "p_old": 0.22091666666666668,
+   "p_new": 0.15683333333333332,
+   "change": -0.06408333333333335
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "p_old": 0.13116666666666665,
+   "p_new": 0.16558333333333333,
+   "change": 0.03441666666666668
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "p_old": 0.04783333333333333,
+   "p_new": 0.045,
+   "change": -0.0028333333333333335
+  }
+ ],
+ "baseline_drift_abs_max": 0.06408333333333335,
+ "round_sd_mean": 0.016537691644093248,
+ "round_sd_mean_old": 0.018198452328572843,
+ "correlation": {
+  "depth": {
+   "pearson": -0.7258023005738921,
+   "spearman": -0.8002066115427212
+  },
+  "n_cz": {
+   "pearson": -0.6155284134753147,
+   "spearman": -0.6359889507621861
+  }
+ },
+ "correlation_old": {
+  "depth": {
+   "pearson": -0.7689327477483869,
+   "spearman": -0.8105318581432726
+  },
+  "n_cz": {
+   "pearson": -0.6717523598581733,
+   "spearman": -0.7227672620385871
+  }
+ },
+ "cz_reduction_old": {
+  "qiskit_O3": {
+   "min": 0.20547945205479456,
+   "max": 0.4666666666666667,
+   "mean": 0.2796181343212134
+  },
+  "tket_O2": {
+   "min": 0.08450704225352113,
+   "max": 0.45833333333333337,
+   "mean": 0.2536869035564147
+  }
+ },
+ "p_over_esp": {
+  "min": 0.06294762364424754,
+  "max": 0.8244381065117108
+ }
+}

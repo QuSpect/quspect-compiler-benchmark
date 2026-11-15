@@ -1,0 +1,35 @@
+{
+  "num_cases": 420,
+  "by_suite": {
+    "numeric-arxiv": {
+      "equivalent_up_to_global_phase": 159,
+      "equivalent": 6,
+      "probably_equivalent": 3
+    },
+    "numeric-devset": {
+      "equivalent_up_to_global_phase": 131,
+      "probably_equivalent": 32,
+      "equivalent": 4
+    },
+    "numeric-full": {
+      "equivalent_up_to_global_phase": 56,
+      "probably_equivalent": 27,
+      "timeout": 1,
+      "equivalent": 1
+    }
+  },
+  "total": {
+    "equivalent_up_to_global_phase": 346,
+    "equivalent": 11,
+    "probably_equivalent": 62,
+    "timeout": 1
+  },
+  "by_decider": {
+    "equivalent | QCEC alternating (DD)": 11,
+    "equivalent_up_to_global_phase | QCEC ZX": 80,
+    "equivalent_up_to_global_phase | QCEC alternating (DD)": 261,
+    "equivalent_up_to_global_phase | stim (Clifford tableau)": 5,
+    "probably_equivalent | dense statevector (3 random product inputs)": 62
+  },
+  "not_equivalent": []
+}

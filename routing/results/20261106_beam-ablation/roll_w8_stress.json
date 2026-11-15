@@ -1,0 +1,127 @@
+{
+ "config": "roll_w8",
+ "params": {
+  "width": 8,
+  "ext_depth": 8,
+  "gamma": 0.7,
+  "w": 0.5,
+  "alpha": 3.0,
+  "iters": 2,
+  "decay": 1.0,
+  "identity": 0,
+  "cap": 5.0,
+  "env": {
+   "QS_BEAM_COMMIT_DEPTH": "15"
+  }
+ },
+ "argv": [
+  "8",
+  "8",
+  "0.7",
+  "0.5",
+  "3.0",
+  "2",
+  "1.0",
+  "0",
+  "5.0"
+ ],
+ "wall": 389.7,
+ "cases": [
+  {
+   "id": "qft_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 1822,
+   "final_swaps": 2153,
+   "counted": 2153,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.89,
+   "t_beam": 80.83,
+   "t_total": 81.76
+  },
+  {
+   "id": "random_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 8609,
+   "final_swaps": 12255,
+   "counted": 12255,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 2.05,
+   "t_beam": 387.44,
+   "t_total": 389.52
+  },
+  {
+   "id": "heisenberg_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "counted": 0,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.12,
+   "t_beam": 0.18,
+   "t_total": 0.33
+  },
+  {
+   "id": "qft_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 724,
+   "final_swaps": 750,
+   "counted": 750,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.4,
+   "t_beam": 21.35,
+   "t_total": 21.76
+  },
+  {
+   "id": "heisenberg_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 0,
+   "final_swaps": 0,
+   "counted": 0,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.12,
+   "t_beam": 0.23,
+   "t_total": 0.37
+  },
+  {
+   "id": "random_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 1943,
+   "final_swaps": 2488,
+   "counted": 2488,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.54,
+   "t_beam": 49.22,
+   "t_total": 49.77
+  },
+  {
+   "id": "qaoa_50_line50",
+   "topology": "line50",
+   "sabre_swaps": 642,
+   "final_swaps": 665,
+   "counted": 665,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.13,
+   "t_beam": 17.92,
+   "t_total": 18.06
+  },
+  {
+   "id": "qaoa_32_line32",
+   "topology": "line32",
+   "sabre_swaps": 316,
+   "final_swaps": 313,
+   "counted": 313,
+   "valid": true,
+   "msg": "ok",
+   "t_sabre": 0.06,
+   "t_beam": 5.38,
+   "t_total": 5.45
+  }
+ ]
+}

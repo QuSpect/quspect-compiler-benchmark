@@ -1,0 +1,205 @@
+{
+ "result_dir": "20261106-234548_previous-ablation-qasm-ibm",
+ "baseline_cases": 210,
+ "status": {
+  "quspect_O3": {
+   "ok": 609,
+   "ok_unverified": 21
+  },
+  "quspect_O3_no_orient": {
+   "ok": 609,
+   "ok_unverified": 21
+  },
+  "quspect_O3_no_orient_dual": {
+   "ok": 609,
+   "ok_unverified": 21
+  },
+  "quspect_O3_no_stab": {
+   "ok": 609,
+   "ok_unverified": 21
+  }
+ },
+ "configs": {
+  "orient": {
+   "cases": 210,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 210,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0423037969619109,
+    "better": 0,
+    "same": 128,
+    "worse": 82
+   },
+   "depth_2q": {
+    "ratio": 1.027025532086973,
+    "better": 7,
+    "same": 178,
+    "worse": 25
+   },
+   "n_1q": {
+    "ratio": 1.027435561841065,
+    "better": 1,
+    "same": 115,
+    "worse": 94
+   },
+   "vs_qiskit": {
+    "n_2q": 0.8150620215484582,
+    "depth": 0.6145917556436773
+   },
+   "top_worse": [
+    [
+     "qasmbench_multiplier_15|grid_3x5",
+     1.0
+    ],
+    [
+     "mqt_qpeinexact_12|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "qiskit_zz_feature_map_full_10|ring_10",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "custom_hidden_shift_16|full_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|line_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|ring_16",
+     1.0
+    ]
+   ]
+  },
+  "orient_dual": {
+   "cases": 210,
+   "n_2q": {
+    "ratio": 1.0,
+    "better": 0,
+    "same": 210,
+    "worse": 0
+   },
+   "depth": {
+    "ratio": 1.0387616712487342,
+    "better": 5,
+    "same": 130,
+    "worse": 75
+   },
+   "depth_2q": {
+    "ratio": 1.0266492155513438,
+    "better": 7,
+    "same": 179,
+    "worse": 24
+   },
+   "n_1q": {
+    "ratio": 1.0237427800340704,
+    "better": 6,
+    "same": 117,
+    "worse": 87
+   },
+   "vs_qiskit": {
+    "n_2q": 0.8150620215484582,
+    "depth": 0.6125031503185147
+   },
+   "top_worse": [
+    [
+     "qasmbench_multiplier_15|grid_3x5",
+     1.0
+    ],
+    [
+     "mqt_qpeinexact_12|heavy_hex_d3",
+     1.0
+    ],
+    [
+     "qiskit_zz_feature_map_full_10|ring_10",
+     1.0
+    ]
+   ],
+   "top_better": [
+    [
+     "custom_hidden_shift_16|full_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|line_16",
+     1.0
+    ],
+    [
+     "qiskit_graph_state_gnp_16|ring_16",
+     1.0
+    ]
+   ]
+  },
+  "stab": {
+   "cases": 210,
+   "n_2q": {
+    "ratio": 1.0011161199779879,
+    "better": 5,
+    "same": 183,
+    "worse": 22
+   },
+   "depth": {
+    "ratio": 1.055936937843997,
+    "better": 33,
+    "same": 42,
+    "worse": 135
+   },
+   "depth_2q": {
+    "ratio": 1.0136861142306817,
+    "better": 20,
+    "same": 122,
+    "worse": 68
+   },
+   "n_1q": {
+    "ratio": 1.1271588378608692,
+    "better": 29,
+    "same": 41,
+    "worse": 140
+   },
+   "vs_qiskit": {
+    "n_2q": 0.8159717285540077,
+    "depth": 0.622630502133982
+   },
+   "top_worse": [
+    [
+     "qiskit_poly_pauli_rot_9|ring_9",
+     1.0255490811295382
+    ],
+    [
+     "qiskit_poly_pauli_rot_9|grid_3x3",
+     1.0389308541545612
+    ],
+    [
+     "qiskit_poly_pauli_rot_9|full_9",
+     1.0775444264943457
+    ]
+   ],
+   "top_better": [
+    [
+     "mqt_ae_8|line_8",
+     0.9878048780487805
+    ],
+    [
+     "mqt_qpeexact_10|heavy_hex_d3",
+     0.992
+    ],
+    [
+     "qiskit_tfim_2d_trotter_12|line_12",
+     0.9969418960244648
+    ]
+   ]
+  }
+ },
+ "baseline_vs_qiskit": {
+  "n_2q": 0.8150620215484582,
+  "depth": 0.5896474304661258
+ }
+}

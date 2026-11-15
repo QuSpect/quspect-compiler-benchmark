@@ -1,0 +1,454 @@
+{
+ "note": "Values derived from calibration snapshots of the device that are not published. Only the results are provided; they cannot be recomputed from the files of this package.",
+ "definitions": {
+  "esp": "estimated success probability: product of the CZ fidelities of the couplers used, the single-qubit XEB fidelity to the power of the number of su2 pulses, and the readout fidelities of the measured qubits for the ideal string (hardware.analyze.esp), with the calibration at the submission of the job's round",
+  "p_rc": "probability of the ideal string after tensor-product readout correction of the measured distribution (hardware.analyze.readout_corrected)",
+  "calibration_summary": "number of calibration snapshots taken at submission, and how many distinct calibration updates / distinct sets of calibration metrics they contain"
+ },
+ "calibration_summary": {
+  "n_snapshots": 6,
+  "distinct_calibration_updates_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  },
+  "distinct_calibration_updates": 2,
+  "distinct_metric_sets_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  }
+ },
+ "jobs": [
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "bv_ones_10|quspect_O3",
+   "job_id": "task_d5e70a968c514b39",
+   "p_rc": 0.6988041738235414,
+   "esp": 0.6934339984043373
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "bv_ones_10|qiskit_O3",
+   "job_id": "task_19eedb9129db4700",
+   "p_rc": 0.07127787588077789,
+   "esp": 0.6207483588601534
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "bv_ones_10|tket_O2",
+   "job_id": "task_a1309a6c8cb147d8",
+   "p_rc": 0.31848301691264047,
+   "esp": 0.6479218660257199
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "iqft_6|quspect_O3",
+   "job_id": "task_7dcc8c16454b4a5e",
+   "p_rc": 0.4952327929321921,
+   "esp": 0.6780104650087883
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "iqft_6|qiskit_O3",
+   "job_id": "task_fc7f1c14a7374b00",
+   "p_rc": 0.26330811712818347,
+   "esp": 0.5939128266381679
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "iqft_6|tket_O2",
+   "job_id": "task_b7ae884b979441d4",
+   "p_rc": 0.41356855674913456,
+   "esp": 0.6462885888905283
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "adder_8|quspect_O3",
+   "job_id": "task_f3944f25508b4582",
+   "p_rc": 0.1444866123988176,
+   "esp": 0.5597788343276962
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "adder_8|qiskit_O3",
+   "job_id": "task_b515403b5421417b",
+   "p_rc": 0.0827796081106557,
+   "esp": 0.46537419642176275
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 1,
+   "label": "adder_8|tket_O2",
+   "job_id": "task_c1726f1de94c42cc",
+   "p_rc": 0.08572044945965805,
+   "esp": 0.5301720073010779
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "bv_ones_10|qiskit_O3",
+   "job_id": "task_7d0e7dd1acbd4bc7",
+   "p_rc": 0.10082438163959068,
+   "esp": 0.6207483588601534
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "bv_ones_10|tket_O2",
+   "job_id": "task_5c67144225eb4b8d",
+   "p_rc": 0.3723445423282538,
+   "esp": 0.6479218660257199
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "bv_ones_10|quspect_O3",
+   "job_id": "task_514c6be28ee8406c",
+   "p_rc": 0.6900883617742034,
+   "esp": 0.6934339984043373
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "iqft_6|qiskit_O3",
+   "job_id": "task_641d549de5e94d99",
+   "p_rc": 0.20590110815770146,
+   "esp": 0.5939128266381679
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "iqft_6|tket_O2",
+   "job_id": "task_703b948f767f4f0a",
+   "p_rc": 0.44996953559246217,
+   "esp": 0.6462885888905283
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "iqft_6|quspect_O3",
+   "job_id": "task_aa097091896d45f8",
+   "p_rc": 0.48568356823108544,
+   "esp": 0.6780104650087883
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "adder_8|qiskit_O3",
+   "job_id": "task_49057b0e034e4359",
+   "p_rc": 0.11047150854040727,
+   "esp": 0.46537419642176275
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "adder_8|tket_O2",
+   "job_id": "task_a95fee3996654242",
+   "p_rc": 0.09550362775808009,
+   "esp": 0.5301720073010779
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 2,
+   "label": "adder_8|quspect_O3",
+   "job_id": "task_bd62b8ccb2e944d8",
+   "p_rc": 0.15494468473475703,
+   "esp": 0.5597788343276962
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "bv_ones_10|tket_O2",
+   "job_id": "task_9da89704548b407b",
+   "p_rc": 0.27047077070737024,
+   "esp": 0.6479218660257199
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "bv_ones_10|quspect_O3",
+   "job_id": "task_18aa01c1717f4427",
+   "p_rc": 0.6974776795675579,
+   "esp": 0.6934339984043373
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "bv_ones_10|qiskit_O3",
+   "job_id": "task_dc801d358be54725",
+   "p_rc": 0.055376541974826624,
+   "esp": 0.6207483588601534
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "iqft_6|tket_O2",
+   "job_id": "task_0f6920d5f96a451e",
+   "p_rc": 0.41376325373120393,
+   "esp": 0.6462885888905283
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "iqft_6|quspect_O3",
+   "job_id": "task_3b7138a294804d0f",
+   "p_rc": 0.49148254898191057,
+   "esp": 0.6780104650087883
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "iqft_6|qiskit_O3",
+   "job_id": "task_0c9983b5d2444b0f",
+   "p_rc": 0.20713572659647736,
+   "esp": 0.5939128266381679
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "adder_8|tket_O2",
+   "job_id": "task_7f7cf653e922489c",
+   "p_rc": 0.09131776562720102,
+   "esp": 0.5301720073010779
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "adder_8|quspect_O3",
+   "job_id": "task_6c523b5b8e094500",
+   "p_rc": 0.10797092479667637,
+   "esp": 0.5597788343276962
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "rep": 3,
+   "label": "adder_8|qiskit_O3",
+   "job_id": "task_c5b067ce97e5465f",
+   "p_rc": 0.10228141749383048,
+   "esp": 0.46537419642176275
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "bv_ones_10|quspect_O3",
+   "job_id": "task_43569a2f4f4243ed",
+   "p_rc": 0.501002453760597,
+   "esp": 0.7502602316829078
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "bv_ones_10|qiskit_O3",
+   "job_id": "task_7a5dcb7068d14338",
+   "p_rc": 0.33528306635522787,
+   "esp": 0.7120246892117992
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "bv_ones_10|tket_O2",
+   "job_id": "task_ea0f6f3d02944557",
+   "p_rc": 0.3774162731176601,
+   "esp": 0.6892329871167099
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "iqft_6|quspect_O3",
+   "job_id": "task_2f58a38b1b84486d",
+   "p_rc": 0.43764451348637795,
+   "esp": 0.6625055632963706
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "iqft_6|qiskit_O3",
+   "job_id": "task_9f088faf8a2c4bf5",
+   "p_rc": 0.3202391725001203,
+   "esp": 0.6542744041667313
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "iqft_6|tket_O2",
+   "job_id": "task_c06e9b5c8fe3495c",
+   "p_rc": 0.25621761726516534,
+   "esp": 0.6598360760864518
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "adder_8|quspect_O3",
+   "job_id": "task_f3fe4d97c4ee4183",
+   "p_rc": 0.14947939149710804,
+   "esp": 0.5929605160555925
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "adder_8|qiskit_O3",
+   "job_id": "task_2dca27f3a26344f5",
+   "p_rc": 0.17457109416737876,
+   "esp": 0.5416637762679511
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 1,
+   "label": "adder_8|tket_O2",
+   "job_id": "task_237e8b9c9417411e",
+   "p_rc": 0.05995198643756777,
+   "esp": 0.5305560115691743
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "bv_ones_10|qiskit_O3",
+   "job_id": "task_49cd45745028447d",
+   "p_rc": 0.27795262947264004,
+   "esp": 0.7120246892117992
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "bv_ones_10|tket_O2",
+   "job_id": "task_c9a0e3e01d904e9f",
+   "p_rc": 0.34756468046253297,
+   "esp": 0.6892329871167099
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "bv_ones_10|quspect_O3",
+   "job_id": "task_d7a1b278b4fd4cfd",
+   "p_rc": 0.48636474669599056,
+   "esp": 0.7502602316829078
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "iqft_6|qiskit_O3",
+   "job_id": "task_0067dfa3e546425e",
+   "p_rc": 0.2664473426546875,
+   "esp": 0.6542744041667313
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "iqft_6|tket_O2",
+   "job_id": "task_3176a01199f148bf",
+   "p_rc": 0.21989309386676095,
+   "esp": 0.6598360760864518
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "iqft_6|quspect_O3",
+   "job_id": "task_1854e93a982a41fb",
+   "p_rc": 0.40048723162828775,
+   "esp": 0.6625055632963706
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "adder_8|qiskit_O3",
+   "job_id": "task_e596f2a2a102439b",
+   "p_rc": 0.12923881281510263,
+   "esp": 0.5416637762679511
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "adder_8|tket_O2",
+   "job_id": "task_9088d225dad24620",
+   "p_rc": 0.035994891827825656,
+   "esp": 0.5305560115691743
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 2,
+   "label": "adder_8|quspect_O3",
+   "job_id": "task_0cf2bb34cff64f1e",
+   "p_rc": 0.10245687377287964,
+   "esp": 0.5929605160555925
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "bv_ones_10|tket_O2",
+   "job_id": "task_add3a967bd244142",
+   "p_rc": 0.34332467178338616,
+   "esp": 0.6892329871167099
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "bv_ones_10|quspect_O3",
+   "job_id": "task_2864c099c4d944ad",
+   "p_rc": 0.5118563892293346,
+   "esp": 0.7502602316829078
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "bv_ones_10|qiskit_O3",
+   "job_id": "task_15376f6f429c423d",
+   "p_rc": 0.35583330150246306,
+   "esp": 0.7120246892117992
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "iqft_6|tket_O2",
+   "job_id": "task_22d1ee3987fd4ca1",
+   "p_rc": 0.23155947813590969,
+   "esp": 0.6598360760864518
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "iqft_6|quspect_O3",
+   "job_id": "task_27bd370633234c33",
+   "p_rc": 0.42595019289898256,
+   "esp": 0.6625055632963706
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "iqft_6|qiskit_O3",
+   "job_id": "task_eee8df66e2874133",
+   "p_rc": 0.2784319527084225,
+   "esp": 0.6542744041667313
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "adder_8|tket_O2",
+   "job_id": "task_de20825390a445fb",
+   "p_rc": 0.05942842452493581,
+   "esp": 0.5305560115691743
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "adder_8|quspect_O3",
+   "job_id": "task_0448e25827c64ef1",
+   "p_rc": 0.14232333949836012,
+   "esp": 0.5929605160555925
+  },
+  {
+   "device": "QZ01-surface_code",
+   "rep": 3,
+   "label": "adder_8|qiskit_O3",
+   "job_id": "task_73399111458a49f4",
+   "p_rc": 0.1344660440423623,
+   "esp": 0.5416637762679511
+  }
+ ]
+}

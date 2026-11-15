@@ -1,0 +1,17 @@
+{
+  "quspect_source": {
+    "source": "git",
+    "commit": "be4ecdaa9b45471e4d4fbc84aed52bbeb50f4fbe",
+    "commit_short": "be4ecda",
+    "subject": "fix(transpiler): drop the routed-circuit finish alternative after a terminal block permutes outputs",
+    "date": "2026-11-08T00:22:29-08:00",
+    "describe": "v0.6.2-4-gbe4ecda",
+    "dirty": false,
+    "remote": "https://github.com/QuSpect/quspect.git"
+  },
+  "suite": "full",
+  "basis": "cz",
+  "ref": "None",
+  "min_qubits": 21,
+  "num_cases": 77
+}

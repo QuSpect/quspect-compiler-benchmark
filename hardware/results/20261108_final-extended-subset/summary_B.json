@@ -1,0 +1,9224 @@
+{
+ "bit_order": "reversed",
+ "probe": {
+  "job_id": "task_22251ba83ddb4620",
+  "counts": {
+   "0000": 2,
+   "0100": 98,
+   "1000": 61,
+   "1010": 2,
+   "1100": 3776,
+   "1101": 16,
+   "1110": 45
+  }
+ },
+ "n_jobs": 267,
+ "n_completed": 267,
+ "rounds": 3,
+ "calibration_summary": {
+  "n_snapshots": 36,
+  "distinct_calibration_updates_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  },
+  "distinct_calibration_updates": 1,
+  "distinct_metric_sets_per_device": {
+   "QZ01-repetition_code": 1,
+   "QZ01-surface_code": 1
+  }
+ },
+ "jobs": [
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s0",
+   "job_id": "task_3ca6f671569e4ff0",
+   "submitted_at": "2026-11-08T10:22:54.801900+00:00",
+   "collected_at": "2026-11-08T10:24:32.957013+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s1",
+   "job_id": "task_286ecb12330c4a00",
+   "submitted_at": "2026-11-08T10:22:55.170991+00:00",
+   "collected_at": "2026-11-08T10:24:33.305305+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s2",
+   "job_id": "task_6f6aad9e207e42db",
+   "submitted_at": "2026-11-08T10:22:56.855562+00:00",
+   "collected_at": "2026-11-08T10:24:33.660804+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s0",
+   "job_id": "task_1743f9a87fe540af",
+   "submitted_at": "2026-11-08T10:22:58.549926+00:00",
+   "collected_at": "2026-11-08T10:24:34.017107+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s1",
+   "job_id": "task_e82fcc7775834364",
+   "submitted_at": "2026-11-08T10:23:00.631032+00:00",
+   "collected_at": "2026-11-08T10:24:34.372713+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s2",
+   "job_id": "task_377e8ab1795e4d2c",
+   "submitted_at": "2026-11-08T10:23:02.318993+00:00",
+   "collected_at": "2026-11-08T10:24:34.766399+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|tket_O2|s0",
+   "job_id": "task_aa09719a7a6743bf",
+   "submitted_at": "2026-11-08T10:23:04.047092+00:00",
+   "collected_at": "2026-11-08T10:24:35.121509+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|quspect_O3|s0",
+   "job_id": "task_dc0926c208de4e9f",
+   "submitted_at": "2026-11-08T10:23:05.746433+00:00",
+   "collected_at": "2026-11-08T10:24:35.477388+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s0",
+   "job_id": "task_7246624defbc4304",
+   "submitted_at": "2026-11-08T10:23:07.494714+00:00",
+   "collected_at": "2026-11-08T10:24:35.829054+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s2",
+   "job_id": "task_641f60075894486d",
+   "submitted_at": "2026-11-08T10:23:09.197863+00:00",
+   "collected_at": "2026-11-08T10:24:36.181517+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|tket_O2|s0",
+   "job_id": "task_fb5544c2d6e14341",
+   "submitted_at": "2026-11-08T10:23:10.888735+00:00",
+   "collected_at": "2026-11-08T10:24:36.534718+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|quspect_O3|s0",
+   "job_id": "task_4ca4c8b63de649af",
+   "submitted_at": "2026-11-08T10:23:13.624792+00:00",
+   "collected_at": "2026-11-08T10:24:37.281883+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s0",
+   "job_id": "task_86487e0df7b04b3e",
+   "submitted_at": "2026-11-08T10:23:13.993235+00:00",
+   "collected_at": "2026-11-08T10:24:37.640848+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s2",
+   "job_id": "task_dcafeec65a9449b8",
+   "submitted_at": "2026-11-08T10:23:15.684903+00:00",
+   "collected_at": "2026-11-08T10:24:37.997706+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|tket_O2|s0",
+   "job_id": "task_4651a8f1a58242d4",
+   "submitted_at": "2026-11-08T10:23:17.385498+00:00",
+   "collected_at": "2026-11-08T10:24:38.348720+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s0",
+   "job_id": "task_d90535344ffb44a2",
+   "submitted_at": "2026-11-08T10:23:19.271898+00:00",
+   "collected_at": "2026-11-08T10:24:38.884605+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s1",
+   "job_id": "task_4feef389e0fb46eb",
+   "submitted_at": "2026-11-08T10:23:20.060983+00:00",
+   "collected_at": "2026-11-08T10:24:39.237466+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s2",
+   "job_id": "task_0542a7faaae14af3",
+   "submitted_at": "2026-11-08T10:23:21.748793+00:00",
+   "collected_at": "2026-11-08T10:24:39.589746+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s0",
+   "job_id": "task_7f738cb99b5749a2",
+   "submitted_at": "2026-11-08T10:23:23.433133+00:00",
+   "collected_at": "2026-11-08T10:24:39.943070+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s1",
+   "job_id": "task_3cd80bacfb14429d",
+   "submitted_at": "2026-11-08T10:23:25.328744+00:00",
+   "collected_at": "2026-11-08T10:24:40.296865+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s2",
+   "job_id": "task_87c34fe769e0434f",
+   "submitted_at": "2026-11-08T10:23:25.703562+00:00",
+   "collected_at": "2026-11-08T10:24:40.648749+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|tket_O2|s0",
+   "job_id": "task_5e768f381684493b",
+   "submitted_at": "2026-11-08T10:23:27.408180+00:00",
+   "collected_at": "2026-11-08T10:24:41.229228+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s0",
+   "job_id": "task_27d1f611385a4f27",
+   "submitted_at": "2026-11-08T10:23:29.088478+00:00",
+   "collected_at": "2026-11-08T10:24:41.989150+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s1",
+   "job_id": "task_ce085c37253d4fbd",
+   "submitted_at": "2026-11-08T10:23:29.879984+00:00",
+   "collected_at": "2026-11-08T10:24:42.345012+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s2",
+   "job_id": "task_92e4cc2acf3b4c7b",
+   "submitted_at": "2026-11-08T10:23:31.564970+00:00",
+   "collected_at": "2026-11-08T10:24:42.696771+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s0",
+   "job_id": "task_2942c414ebb54b99",
+   "submitted_at": "2026-11-08T10:23:33.272659+00:00",
+   "collected_at": "2026-11-08T10:24:43.049698+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s1",
+   "job_id": "task_6a7e1ac0b2c344ad",
+   "submitted_at": "2026-11-08T10:23:34.960341+00:00",
+   "collected_at": "2026-11-08T10:24:43.397682+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s2",
+   "job_id": "task_91731e8936384945",
+   "submitted_at": "2026-11-08T10:23:36.657133+00:00",
+   "collected_at": "2026-11-08T10:24:43.748918+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|tket_O2|s0",
+   "job_id": "task_d80e1e2279d6480c",
+   "submitted_at": "2026-11-08T10:23:38.769556+00:00",
+   "collected_at": "2026-11-08T10:24:44.484515+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s0",
+   "job_id": "task_44742da522914333",
+   "submitted_at": "2026-11-08T10:23:40.460170+00:00",
+   "collected_at": "2026-11-08T10:24:45.217047+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s1",
+   "job_id": "task_f34278f2e6564e73",
+   "submitted_at": "2026-11-08T10:23:42.341683+00:00",
+   "collected_at": "2026-11-08T10:24:45.949481+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s0",
+   "job_id": "task_f46036f299f3480f",
+   "submitted_at": "2026-11-08T10:23:42.713360+00:00",
+   "collected_at": "2026-11-08T10:24:46.672734+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s1",
+   "job_id": "task_fd5e35c907974879",
+   "submitted_at": "2026-11-08T10:23:44.405393+00:00",
+   "collected_at": "2026-11-08T10:24:47.025948+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s2",
+   "job_id": "task_5b39bb09c30c4b57",
+   "submitted_at": "2026-11-08T10:23:46.107033+00:00",
+   "collected_at": "2026-11-08T10:24:47.380632+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|tket_O2|s0",
+   "job_id": "task_f76278f78e5f4b57",
+   "submitted_at": "2026-11-08T10:23:48.209688+00:00",
+   "collected_at": "2026-11-08T10:24:48.538176+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|quspect_O3|s0",
+   "job_id": "task_17533c603b4e4d5b",
+   "submitted_at": "2026-11-08T10:23:50.089795+00:00",
+   "collected_at": "2026-11-08T10:24:48.892959+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s0",
+   "job_id": "task_bf90906c559a4697",
+   "submitted_at": "2026-11-08T10:23:51.782169+00:00",
+   "collected_at": "2026-11-08T10:24:49.244619+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s1",
+   "job_id": "task_f06cece1956241bc",
+   "submitted_at": "2026-11-08T10:23:52.574236+00:00",
+   "collected_at": "2026-11-08T10:24:50.000778+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|tket_O2|s0",
+   "job_id": "task_f306b2e593d04b97",
+   "submitted_at": "2026-11-08T10:23:54.465628+00:00",
+   "collected_at": "2026-11-08T10:24:50.748916+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s0",
+   "job_id": "task_218d45d67b384986",
+   "submitted_at": "2026-11-08T10:23:54.853408+00:00",
+   "collected_at": "2026-11-08T10:24:51.101731+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s1",
+   "job_id": "task_1fc6d62b1e854086",
+   "submitted_at": "2026-11-08T10:23:56.553093+00:00",
+   "collected_at": "2026-11-08T10:24:51.457796+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s0",
+   "job_id": "task_4ac6754a4a4b4a9e",
+   "submitted_at": "2026-11-08T10:23:58.254280+00:00",
+   "collected_at": "2026-11-08T10:24:51.814886+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s1",
+   "job_id": "task_9dad81976a9a4c47",
+   "submitted_at": "2026-11-08T10:24:00.297995+00:00",
+   "collected_at": "2026-11-08T10:24:52.169974+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s2",
+   "job_id": "task_55d8ddce916f4922",
+   "submitted_at": "2026-11-08T10:24:00.670540+00:00",
+   "collected_at": "2026-11-08T10:24:52.521562+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|tket_O2|s0",
+   "job_id": "task_37a2e76bcf1a4124",
+   "submitted_at": "2026-11-08T10:24:02.366711+00:00",
+   "collected_at": "2026-11-08T10:24:52.873960+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|quspect_O3|s0",
+   "job_id": "task_8e0ad15e446c4337",
+   "submitted_at": "2026-11-08T10:24:04.054424+00:00",
+   "collected_at": "2026-11-08T10:24:53.230002+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s0",
+   "job_id": "task_998dbf3918544f11",
+   "submitted_at": "2026-11-08T10:24:04.726673+00:00",
+   "collected_at": "2026-11-08T10:24:53.961684+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s1",
+   "job_id": "task_f59751a5166b4d6a",
+   "submitted_at": "2026-11-08T10:24:06.415207+00:00",
+   "collected_at": "2026-11-08T10:24:54.313510+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|tket_O2|s0",
+   "job_id": "task_ef20f079c3804a65",
+   "submitted_at": "2026-11-08T10:24:08.125655+00:00",
+   "collected_at": "2026-11-08T10:24:54.664264+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s0",
+   "job_id": "task_186f0521855e4cd4",
+   "submitted_at": "2026-11-08T10:24:09.837749+00:00",
+   "collected_at": "2026-11-08T10:24:55.390374+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s1",
+   "job_id": "task_d411c6b213c34c90",
+   "submitted_at": "2026-11-08T10:24:11.536972+00:00",
+   "collected_at": "2026-11-08T10:24:55.742842+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s2",
+   "job_id": "task_8fdac3be0e174812",
+   "submitted_at": "2026-11-08T10:24:13.233101+00:00",
+   "collected_at": "2026-11-08T10:24:56.098144+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s0",
+   "job_id": "task_a60804f3efd5459b",
+   "submitted_at": "2026-11-08T10:24:14.445468+00:00",
+   "collected_at": "2026-11-08T10:24:56.822955+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s1",
+   "job_id": "task_bcbc0d838a0145b5",
+   "submitted_at": "2026-11-08T10:24:16.133787+00:00",
+   "collected_at": "2026-11-08T10:24:57.174125+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|tket_O2|s0",
+   "job_id": "task_65abf9bb7be14696",
+   "submitted_at": "2026-11-08T10:24:17.838213+00:00",
+   "collected_at": "2026-11-08T10:24:57.526101+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s0",
+   "job_id": "task_b100eafa36dc45a9",
+   "submitted_at": "2026-11-08T10:24:19.536584+00:00",
+   "collected_at": "2026-11-08T10:24:57.878218+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s1",
+   "job_id": "task_e43cbf91ff31479a",
+   "submitted_at": "2026-11-08T10:24:21.224302+00:00",
+   "collected_at": "2026-11-08T10:24:58.232604+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s2",
+   "job_id": "task_14ed7abeefe1438d",
+   "submitted_at": "2026-11-08T10:24:22.920001+00:00",
+   "collected_at": "2026-11-08T10:24:58.588722+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s0",
+   "job_id": "task_53c71e7e09584d07",
+   "submitted_at": "2026-11-08T10:24:25.347928+00:00",
+   "collected_at": "2026-11-08T10:24:58.943501+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s1",
+   "job_id": "task_d8e34f8c65f44975",
+   "submitted_at": "2026-11-08T10:24:27.051002+00:00",
+   "collected_at": "2026-11-08T10:24:59.296647+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s2",
+   "job_id": "task_8299d8d013b04099",
+   "submitted_at": "2026-11-08T10:24:28.266993+00:00",
+   "collected_at": "2026-11-08T10:24:59.651635+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|tket_O2|s0",
+   "job_id": "task_20f8bdf1be6b4643",
+   "submitted_at": "2026-11-08T10:24:29.956795+00:00",
+   "collected_at": "2026-11-08T10:25:00.004232+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s0",
+   "job_id": "task_e43a5696301040a2",
+   "submitted_at": "2026-11-08T10:25:00.050683+00:00",
+   "collected_at": "2026-11-08T10:25:45.335388+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s1",
+   "job_id": "task_696626f41c174712",
+   "submitted_at": "2026-11-08T10:25:00.423834+00:00",
+   "collected_at": "2026-11-08T10:25:45.692637+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s2",
+   "job_id": "task_b085abcaccd7438d",
+   "submitted_at": "2026-11-08T10:25:02.530289+00:00",
+   "collected_at": "2026-11-08T10:25:46.047756+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s0",
+   "job_id": "task_9503658c9f814913",
+   "submitted_at": "2026-11-08T10:25:04.221210+00:00",
+   "collected_at": "2026-11-08T10:25:46.403515+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s1",
+   "job_id": "task_648a395f538943a9",
+   "submitted_at": "2026-11-08T10:25:04.999968+00:00",
+   "collected_at": "2026-11-08T10:25:46.800346+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s2",
+   "job_id": "task_42d000e5f3654ca9",
+   "submitted_at": "2026-11-08T10:25:06.699215+00:00",
+   "collected_at": "2026-11-08T10:25:47.159375+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|tket_O2|s0",
+   "job_id": "task_267cefa1ab8e4407",
+   "submitted_at": "2026-11-08T10:25:08.894936+00:00",
+   "collected_at": "2026-11-08T10:25:47.515469+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s0",
+   "job_id": "task_676f79d07fbb48a7",
+   "submitted_at": "2026-11-08T10:25:10.612125+00:00",
+   "collected_at": "2026-11-08T10:25:48.063284+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s1",
+   "job_id": "task_5b157a05ce754db8",
+   "submitted_at": "2026-11-08T10:25:12.611485+00:00",
+   "collected_at": "2026-11-08T10:25:48.470942+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s2",
+   "job_id": "task_a41050d3f95e4042",
+   "submitted_at": "2026-11-08T10:25:14.680626+00:00",
+   "collected_at": "2026-11-08T10:25:48.828602+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s0",
+   "job_id": "task_8bb7c444b2a245d8",
+   "submitted_at": "2026-11-08T10:25:16.384216+00:00",
+   "collected_at": "2026-11-08T10:25:49.187001+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s1",
+   "job_id": "task_1a673f6f983349e3",
+   "submitted_at": "2026-11-08T10:25:18.082224+00:00",
+   "collected_at": "2026-11-08T10:25:49.541214+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s2",
+   "job_id": "task_d6d849a91dd34aa7",
+   "submitted_at": "2026-11-08T10:25:19.803591+00:00",
+   "collected_at": "2026-11-08T10:25:49.895594+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|tket_O2|s0",
+   "job_id": "task_17eed09fa6aa4d4a",
+   "submitted_at": "2026-11-08T10:25:21.575932+00:00",
+   "collected_at": "2026-11-08T10:25:50.644860+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|quspect_O3|s0",
+   "job_id": "task_b206c29764654845",
+   "submitted_at": "2026-11-08T10:25:23.274391+00:00",
+   "collected_at": "2026-11-08T10:25:51.187394+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|qiskit_O3|s0",
+   "job_id": "task_226aade02dd04c6e",
+   "submitted_at": "2026-11-08T10:25:24.982796+00:00",
+   "collected_at": "2026-11-08T10:25:51.543706+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|tket_O2|s0",
+   "job_id": "task_eacca77abfbd48c3",
+   "submitted_at": "2026-11-08T10:25:27.516554+00:00",
+   "collected_at": "2026-11-08T10:25:51.907369+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s0",
+   "job_id": "task_c3602ae5fcae4081",
+   "submitted_at": "2026-11-08T10:25:28.029192+00:00",
+   "collected_at": "2026-11-08T10:25:52.264752+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s1",
+   "job_id": "task_d2b1332169b04390",
+   "submitted_at": "2026-11-08T10:25:29.911357+00:00",
+   "collected_at": "2026-11-08T10:25:52.619366+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s2",
+   "job_id": "task_632b528263834a16",
+   "submitted_at": "2026-11-08T10:25:31.618574+00:00",
+   "collected_at": "2026-11-08T10:25:52.977210+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s0",
+   "job_id": "task_4f271e5f25814063",
+   "submitted_at": "2026-11-08T10:25:33.313044+00:00",
+   "collected_at": "2026-11-08T10:25:53.331337+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s1",
+   "job_id": "task_9334b5b54fe94276",
+   "submitted_at": "2026-11-08T10:25:34.999344+00:00",
+   "collected_at": "2026-11-08T10:25:53.688635+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s2",
+   "job_id": "task_9baf1f88d16244d6",
+   "submitted_at": "2026-11-08T10:25:36.714940+00:00",
+   "collected_at": "2026-11-08T10:25:54.076899+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|tket_O2|s0",
+   "job_id": "task_3a9cd4fb8a824440",
+   "submitted_at": "2026-11-08T10:25:38.411138+00:00",
+   "collected_at": "2026-11-08T10:25:54.431379+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|quspect_O3|s0",
+   "job_id": "task_981f4ea5650441c8",
+   "submitted_at": "2026-11-08T10:25:40.110532+00:00",
+   "collected_at": "2026-11-08T10:25:54.791968+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|qiskit_O3|s0",
+   "job_id": "task_b7e885710a274bf3",
+   "submitted_at": "2026-11-08T10:25:41.807768+00:00",
+   "collected_at": "2026-11-08T10:25:55.151383+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|tket_O2|s0",
+   "job_id": "task_d4a8a7e8e0624ad5",
+   "submitted_at": "2026-11-08T10:25:43.507862+00:00",
+   "collected_at": "2026-11-08T10:25:55.504988+00:00",
+   "status": "completed",
+   "round": "4"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|qiskit_O3|s0",
+   "job_id": "task_6dd8d20e0a484ddb",
+   "submitted_at": "2026-11-08T10:25:58.583300+00:00",
+   "collected_at": "2026-11-08T10:27:35.412573+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|tket_O2|s0",
+   "job_id": "task_4182be208356426f",
+   "submitted_at": "2026-11-08T10:25:59.042715+00:00",
+   "collected_at": "2026-11-08T10:27:35.800868+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|quspect_O3|s0",
+   "job_id": "task_df7927e73a5b4632",
+   "submitted_at": "2026-11-08T10:26:00.753472+00:00",
+   "collected_at": "2026-11-08T10:27:36.153882+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s0",
+   "job_id": "task_08c34b3613374318",
+   "submitted_at": "2026-11-08T10:26:02.462780+00:00",
+   "collected_at": "2026-11-08T10:27:36.698256+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s1",
+   "job_id": "task_6efd8920d83445a7",
+   "submitted_at": "2026-11-08T10:26:04.210199+00:00",
+   "collected_at": "2026-11-08T10:27:37.057376+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s2",
+   "job_id": "task_b738bd69dbaf4ecd",
+   "submitted_at": "2026-11-08T10:26:05.922275+00:00",
+   "collected_at": "2026-11-08T10:27:37.414044+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|tket_O2|s0",
+   "job_id": "task_e1cb521569b04e8c",
+   "submitted_at": "2026-11-08T10:26:06.445845+00:00",
+   "collected_at": "2026-11-08T10:27:37.769277+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s0",
+   "job_id": "task_d1f530bc8d6844f2",
+   "submitted_at": "2026-11-08T10:26:08.450421+00:00",
+   "collected_at": "2026-11-08T10:27:38.538542+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s1",
+   "job_id": "task_5541e78903ad4df0",
+   "submitted_at": "2026-11-08T10:26:10.467001+00:00",
+   "collected_at": "2026-11-08T10:27:38.893902+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s2",
+   "job_id": "task_8444af2f87c54329",
+   "submitted_at": "2026-11-08T10:26:12.491439+00:00",
+   "collected_at": "2026-11-08T10:27:39.249048+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|qiskit_O3|s0",
+   "job_id": "task_787bd1fc81a44899",
+   "submitted_at": "2026-11-08T10:26:14.202554+00:00",
+   "collected_at": "2026-11-08T10:27:39.600382+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|tket_O2|s0",
+   "job_id": "task_9b6977a73e794be5",
+   "submitted_at": "2026-11-08T10:26:15.921491+00:00",
+   "collected_at": "2026-11-08T10:27:39.953499+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|quspect_O3|s0",
+   "job_id": "task_8374f5f1db654e92",
+   "submitted_at": "2026-11-08T10:26:17.635321+00:00",
+   "collected_at": "2026-11-08T10:27:40.312974+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s0",
+   "job_id": "task_c786115d77ce4ec0",
+   "submitted_at": "2026-11-08T10:26:19.336897+00:00",
+   "collected_at": "2026-11-08T10:27:40.669259+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s1",
+   "job_id": "task_0d4dd237add6466e",
+   "submitted_at": "2026-11-08T10:26:21.057470+00:00",
+   "collected_at": "2026-11-08T10:27:41.409090+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s2",
+   "job_id": "task_146f06dccbc843f5",
+   "submitted_at": "2026-11-08T10:26:22.814829+00:00",
+   "collected_at": "2026-11-08T10:27:41.792704+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|tket_O2|s0",
+   "job_id": "task_b7ba7e8793874e8f",
+   "submitted_at": "2026-11-08T10:26:24.523315+00:00",
+   "collected_at": "2026-11-08T10:27:42.149150+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s0",
+   "job_id": "task_7ee4cc0ab8734ddb",
+   "submitted_at": "2026-11-08T10:26:26.232996+00:00",
+   "collected_at": "2026-11-08T10:27:42.505096+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s1",
+   "job_id": "task_09c35d18970041be",
+   "submitted_at": "2026-11-08T10:26:27.941644+00:00",
+   "collected_at": "2026-11-08T10:27:42.864992+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s2",
+   "job_id": "task_6a61677ec0d348ba",
+   "submitted_at": "2026-11-08T10:26:29.652959+00:00",
+   "collected_at": "2026-11-08T10:27:43.613019+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s0",
+   "job_id": "task_3fb71f0d717c46c4",
+   "submitted_at": "2026-11-08T10:26:31.360987+00:00",
+   "collected_at": "2026-11-08T10:27:43.969609+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s1",
+   "job_id": "task_b5ed6b438c134db5",
+   "submitted_at": "2026-11-08T10:26:33.492916+00:00",
+   "collected_at": "2026-11-08T10:27:44.325071+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s2",
+   "job_id": "task_cd1d886efebb499f",
+   "submitted_at": "2026-11-08T10:26:35.204952+00:00",
+   "collected_at": "2026-11-08T10:27:44.677102+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|tket_O2|s0",
+   "job_id": "task_92e82f23110746ae",
+   "submitted_at": "2026-11-08T10:26:37.346891+00:00",
+   "collected_at": "2026-11-08T10:27:45.033271+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s0",
+   "job_id": "task_8200efda071849d5",
+   "submitted_at": "2026-11-08T10:26:39.052922+00:00",
+   "collected_at": "2026-11-08T10:27:45.389197+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s1",
+   "job_id": "task_d4d23e723e854575",
+   "submitted_at": "2026-11-08T10:26:39.863653+00:00",
+   "collected_at": "2026-11-08T10:27:46.123160+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s2",
+   "job_id": "task_94e6f6e8a0b24058",
+   "submitted_at": "2026-11-08T10:26:43.256595+00:00",
+   "collected_at": "2026-11-08T10:27:46.478124+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s0",
+   "job_id": "task_69e03c9017e64ec9",
+   "submitted_at": "2026-11-08T10:26:44.954236+00:00",
+   "collected_at": "2026-11-08T10:27:46.857810+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s1",
+   "job_id": "task_e5eac9b917af48ee",
+   "submitted_at": "2026-11-08T10:26:46.680191+00:00",
+   "collected_at": "2026-11-08T10:27:47.213463+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s2",
+   "job_id": "task_cb43275f644e4911",
+   "submitted_at": "2026-11-08T10:26:48.417497+00:00",
+   "collected_at": "2026-11-08T10:27:47.568648+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|tket_O2|s0",
+   "job_id": "task_2d5a9eb653564c85",
+   "submitted_at": "2026-11-08T10:26:50.121436+00:00",
+   "collected_at": "2026-11-08T10:27:48.114536+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s0",
+   "job_id": "task_4b1b044fc1004510",
+   "submitted_at": "2026-11-08T10:26:51.819190+00:00",
+   "collected_at": "2026-11-08T10:27:48.481557+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s1",
+   "job_id": "task_009fc42b4cd94013",
+   "submitted_at": "2026-11-08T10:26:53.519120+00:00",
+   "collected_at": "2026-11-08T10:27:48.837447+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s2",
+   "job_id": "task_01438eb3eff14e57",
+   "submitted_at": "2026-11-08T10:26:54.318623+00:00",
+   "collected_at": "2026-11-08T10:27:49.194354+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s0",
+   "job_id": "task_652d09169f0b47fa",
+   "submitted_at": "2026-11-08T10:26:54.851034+00:00",
+   "collected_at": "2026-11-08T10:27:49.553217+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s1",
+   "job_id": "task_8d43b10ba591436e",
+   "submitted_at": "2026-11-08T10:26:56.552041+00:00",
+   "collected_at": "2026-11-08T10:27:49.903784+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|tket_O2|s0",
+   "job_id": "task_fa22ce9262d2443e",
+   "submitted_at": "2026-11-08T10:26:57.346316+00:00",
+   "collected_at": "2026-11-08T10:27:50.253752+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s0",
+   "job_id": "task_083a9b4d73e14361",
+   "submitted_at": "2026-11-08T10:26:59.068355+00:00",
+   "collected_at": "2026-11-08T10:27:50.606639+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s1",
+   "job_id": "task_f8f3327cf92d408a",
+   "submitted_at": "2026-11-08T10:27:01.188153+00:00",
+   "collected_at": "2026-11-08T10:27:50.966290+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s2",
+   "job_id": "task_bc85266d2f6547d8",
+   "submitted_at": "2026-11-08T10:27:01.707757+00:00",
+   "collected_at": "2026-11-08T10:27:51.317797+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s0",
+   "job_id": "task_1d6f4cf7915f4297",
+   "submitted_at": "2026-11-08T10:27:03.421258+00:00",
+   "collected_at": "2026-11-08T10:27:52.049922+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s1",
+   "job_id": "task_3ed6d37152e44e9c",
+   "submitted_at": "2026-11-08T10:27:05.139007+00:00",
+   "collected_at": "2026-11-08T10:27:52.465989+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|tket_O2|s0",
+   "job_id": "task_b536ea17da4d4d56",
+   "submitted_at": "2026-11-08T10:27:07.020690+00:00",
+   "collected_at": "2026-11-08T10:27:52.821440+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|quspect_O3|s0",
+   "job_id": "task_aa3c64dd6eaa4e69",
+   "submitted_at": "2026-11-08T10:27:07.396796+00:00",
+   "collected_at": "2026-11-08T10:27:53.173986+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s0",
+   "job_id": "task_f51cd91386e54b90",
+   "submitted_at": "2026-11-08T10:27:09.119546+00:00",
+   "collected_at": "2026-11-08T10:27:53.527017+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s1",
+   "job_id": "task_a12e74d64c3c4ab6",
+   "submitted_at": "2026-11-08T10:27:11.235790+00:00",
+   "collected_at": "2026-11-08T10:27:53.886194+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s2",
+   "job_id": "task_f7ec87a6d8ac4649",
+   "submitted_at": "2026-11-08T10:27:12.943742+00:00",
+   "collected_at": "2026-11-08T10:27:54.238529+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|tket_O2|s0",
+   "job_id": "task_b033903602b241df",
+   "submitted_at": "2026-11-08T10:27:14.692630+00:00",
+   "collected_at": "2026-11-08T10:27:54.594255+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s0",
+   "job_id": "task_66475c31f9974d62",
+   "submitted_at": "2026-11-08T10:27:16.899066+00:00",
+   "collected_at": "2026-11-08T10:27:54.950544+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s1",
+   "job_id": "task_5ee55309dbda43a6",
+   "submitted_at": "2026-11-08T10:27:17.674645+00:00",
+   "collected_at": "2026-11-08T10:27:55.306245+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s0",
+   "job_id": "task_d144f36b73204218",
+   "submitted_at": "2026-11-08T10:27:18.447528+00:00",
+   "collected_at": "2026-11-08T10:27:55.661808+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s1",
+   "job_id": "task_fa550a4a0d59406b",
+   "submitted_at": "2026-11-08T10:27:20.159546+00:00",
+   "collected_at": "2026-11-08T10:27:56.022362+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|tket_O2|s0",
+   "job_id": "task_ad05ca3e472440c0",
+   "submitted_at": "2026-11-08T10:27:20.948232+00:00",
+   "collected_at": "2026-11-08T10:27:56.373854+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|quspect_O3|s0",
+   "job_id": "task_8a8be6778fbd4066",
+   "submitted_at": "2026-11-08T10:27:21.472139+00:00",
+   "collected_at": "2026-11-08T10:27:56.745832+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s0",
+   "job_id": "task_e8e23a5ceecb471e",
+   "submitted_at": "2026-11-08T10:27:23.188321+00:00",
+   "collected_at": "2026-11-08T10:27:57.102546+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s1",
+   "job_id": "task_646f8e30850043e2",
+   "submitted_at": "2026-11-08T10:27:25.109342+00:00",
+   "collected_at": "2026-11-08T10:27:57.457988+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s2",
+   "job_id": "task_f60d772d975b495f",
+   "submitted_at": "2026-11-08T10:27:26.286798+00:00",
+   "collected_at": "2026-11-08T10:27:58.202148+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|tket_O2|s0",
+   "job_id": "task_7a80c1fbb3474351",
+   "submitted_at": "2026-11-08T10:27:27.999910+00:00",
+   "collected_at": "2026-11-08T10:27:58.558054+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s0",
+   "job_id": "task_116b5f64efd141a8",
+   "submitted_at": "2026-11-08T10:27:29.706652+00:00",
+   "collected_at": "2026-11-08T10:27:58.910189+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s1",
+   "job_id": "task_ca33ab16bf754718",
+   "submitted_at": "2026-11-08T10:27:31.409758+00:00",
+   "collected_at": "2026-11-08T10:27:59.269418+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s0",
+   "job_id": "task_985bb36951d8417c",
+   "submitted_at": "2026-11-08T10:27:59.317192+00:00",
+   "collected_at": "2026-11-08T10:28:44.104880+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s1",
+   "job_id": "task_05d4c825eaf44514",
+   "submitted_at": "2026-11-08T10:27:59.697681+00:00",
+   "collected_at": "2026-11-08T10:28:44.945225+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s2",
+   "job_id": "task_556de5e2939f4875",
+   "submitted_at": "2026-11-08T10:28:01.405925+00:00",
+   "collected_at": "2026-11-08T10:28:45.333472+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|tket_O2|s0",
+   "job_id": "task_22037f60b02a47b9",
+   "submitted_at": "2026-11-08T10:28:03.115583+00:00",
+   "collected_at": "2026-11-08T10:28:45.725211+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s0",
+   "job_id": "task_529b0cb5d2e34ec2",
+   "submitted_at": "2026-11-08T10:28:04.818182+00:00",
+   "collected_at": "2026-11-08T10:28:46.113505+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s1",
+   "job_id": "task_93ed53764d17468d",
+   "submitted_at": "2026-11-08T10:28:06.524091+00:00",
+   "collected_at": "2026-11-08T10:28:46.496459+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s2",
+   "job_id": "task_28e29ffb70e34cf4",
+   "submitted_at": "2026-11-08T10:28:08.259950+00:00",
+   "collected_at": "2026-11-08T10:28:46.884461+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s0",
+   "job_id": "task_e2672153a2fb4953",
+   "submitted_at": "2026-11-08T10:28:09.982456+00:00",
+   "collected_at": "2026-11-08T10:28:47.277744+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s1",
+   "job_id": "task_4eee5f3cee014fa4",
+   "submitted_at": "2026-11-08T10:28:10.728750+00:00",
+   "collected_at": "2026-11-08T10:28:47.672995+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s2",
+   "job_id": "task_edafa12619304c68",
+   "submitted_at": "2026-11-08T10:28:12.446872+00:00",
+   "collected_at": "2026-11-08T10:28:48.060878+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|tket_O2|s0",
+   "job_id": "task_d808ed2fa4824e28",
+   "submitted_at": "2026-11-08T10:28:14.509152+00:00",
+   "collected_at": "2026-11-08T10:28:48.448651+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s0",
+   "job_id": "task_8a838bcfea9646ec",
+   "submitted_at": "2026-11-08T10:28:16.216045+00:00",
+   "collected_at": "2026-11-08T10:28:48.877043+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s1",
+   "job_id": "task_254e3c71d34941c3",
+   "submitted_at": "2026-11-08T10:28:16.935040+00:00",
+   "collected_at": "2026-11-08T10:28:49.264186+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s2",
+   "job_id": "task_c0c03d7407744732",
+   "submitted_at": "2026-11-08T10:28:18.649445+00:00",
+   "collected_at": "2026-11-08T10:28:49.652781+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s0",
+   "job_id": "task_748c62c2e84b49c3",
+   "submitted_at": "2026-11-08T10:28:20.371166+00:00",
+   "collected_at": "2026-11-08T10:28:50.046502+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s2",
+   "job_id": "task_75ebb287937340c5",
+   "submitted_at": "2026-11-08T10:28:22.078239+00:00",
+   "collected_at": "2026-11-08T10:28:50.444146+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|tket_O2|s0",
+   "job_id": "task_655f7e2a41c24dd2",
+   "submitted_at": "2026-11-08T10:28:23.990730+00:00",
+   "collected_at": "2026-11-08T10:28:50.828130+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|quspect_O3|s0",
+   "job_id": "task_9237fcce13534364",
+   "submitted_at": "2026-11-08T10:28:25.701280+00:00",
+   "collected_at": "2026-11-08T10:28:51.213057+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s0",
+   "job_id": "task_c243118a53d44df5",
+   "submitted_at": "2026-11-08T10:28:27.609695+00:00",
+   "collected_at": "2026-11-08T10:28:51.600887+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s2",
+   "job_id": "task_4a906e4099e8499a",
+   "submitted_at": "2026-11-08T10:28:27.988397+00:00",
+   "collected_at": "2026-11-08T10:28:51.988780+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|tket_O2|s0",
+   "job_id": "task_1e006f3cd88147ab",
+   "submitted_at": "2026-11-08T10:28:29.698693+00:00",
+   "collected_at": "2026-11-08T10:28:52.376928+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|quspect_O3|s0",
+   "job_id": "task_26c093cfad9c42bc",
+   "submitted_at": "2026-11-08T10:28:30.395800+00:00",
+   "collected_at": "2026-11-08T10:28:52.951574+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s0",
+   "job_id": "task_11fd87180a814d56",
+   "submitted_at": "2026-11-08T10:28:32.124873+00:00",
+   "collected_at": "2026-11-08T10:28:53.340041+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s1",
+   "job_id": "task_3ac765ba7b374b70",
+   "submitted_at": "2026-11-08T10:28:32.893301+00:00",
+   "collected_at": "2026-11-08T10:28:53.728322+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s2",
+   "job_id": "task_77520c03c0224181",
+   "submitted_at": "2026-11-08T10:28:34.611274+00:00",
+   "collected_at": "2026-11-08T10:28:54.125780+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|tket_O2|s0",
+   "job_id": "task_4c12a8a9111a4897",
+   "submitted_at": "2026-11-08T10:28:35.398293+00:00",
+   "collected_at": "2026-11-08T10:28:54.712103+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s0",
+   "job_id": "task_266c977e166b4503",
+   "submitted_at": "2026-11-08T10:28:37.529711+00:00",
+   "collected_at": "2026-11-08T10:28:55.101427+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s1",
+   "job_id": "task_35f889fb79ad410c",
+   "submitted_at": "2026-11-08T10:28:39.242481+00:00",
+   "collected_at": "2026-11-08T10:28:55.496208+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s2",
+   "job_id": "task_296c4f492f90432f",
+   "submitted_at": "2026-11-08T10:28:40.969386+00:00",
+   "collected_at": "2026-11-08T10:28:55.884099+00:00",
+   "status": "completed",
+   "round": "5"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|tket_O2|s0",
+   "job_id": "task_a493b54aa7254e0d",
+   "submitted_at": "2026-11-08T10:29:03.222311+00:00",
+   "collected_at": "2026-11-08T10:30:42.634013+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s0",
+   "job_id": "task_3b8738d09fe545a8",
+   "submitted_at": "2026-11-08T10:29:03.608380+00:00",
+   "collected_at": "2026-11-08T10:30:43.351915+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s1",
+   "job_id": "task_03c710d2180b4e76",
+   "submitted_at": "2026-11-08T10:29:04.397507+00:00",
+   "collected_at": "2026-11-08T10:30:43.954761+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s2",
+   "job_id": "task_a015aaa1d9994bab",
+   "submitted_at": "2026-11-08T10:29:06.109473+00:00",
+   "collected_at": "2026-11-08T10:30:44.290228+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s0",
+   "job_id": "task_3fb08e3d379b4aff",
+   "submitted_at": "2026-11-08T10:29:08.041431+00:00",
+   "collected_at": "2026-11-08T10:30:44.626008+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s1",
+   "job_id": "task_abeef7d9d0194668",
+   "submitted_at": "2026-11-08T10:29:09.777651+00:00",
+   "collected_at": "2026-11-08T10:30:44.962804+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s2",
+   "job_id": "task_7af45bf65c64498d",
+   "submitted_at": "2026-11-08T10:29:11.531406+00:00",
+   "collected_at": "2026-11-08T10:30:45.298721+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|tket_O2|s0",
+   "job_id": "task_8388dacc30894ebd",
+   "submitted_at": "2026-11-08T10:29:13.250647+00:00",
+   "collected_at": "2026-11-08T10:30:45.638265+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|quspect_O3|s0",
+   "job_id": "task_415cacf1945b45e3",
+   "submitted_at": "2026-11-08T10:29:15.172514+00:00",
+   "collected_at": "2026-11-08T10:30:45.973788+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s0",
+   "job_id": "task_2ca50fd56cd544c7",
+   "submitted_at": "2026-11-08T10:29:15.554332+00:00",
+   "collected_at": "2026-11-08T10:30:46.314347+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s2",
+   "job_id": "task_49ad999b7f214180",
+   "submitted_at": "2026-11-08T10:29:16.370356+00:00",
+   "collected_at": "2026-11-08T10:30:46.673993+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|tket_O2|s0",
+   "job_id": "task_4c432dd0e5c9404a",
+   "submitted_at": "2026-11-08T10:29:18.096229+00:00",
+   "collected_at": "2026-11-08T10:30:47.014737+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|quspect_O3|s0",
+   "job_id": "task_03770d84e51e4fb4",
+   "submitted_at": "2026-11-08T10:29:20.313449+00:00",
+   "collected_at": "2026-11-08T10:30:47.350982+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s0",
+   "job_id": "task_1e3105f094c54c7a",
+   "submitted_at": "2026-11-08T10:29:22.063611+00:00",
+   "collected_at": "2026-11-08T10:30:47.690039+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s2",
+   "job_id": "task_1307453fbc344584",
+   "submitted_at": "2026-11-08T10:29:24.210007+00:00",
+   "collected_at": "2026-11-08T10:30:48.030334+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|tket_O2|s0",
+   "job_id": "task_ce7c947070f7413a",
+   "submitted_at": "2026-11-08T10:29:25.943157+00:00",
+   "collected_at": "2026-11-08T10:30:48.742202+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s0",
+   "job_id": "task_a0f6664354864fea",
+   "submitted_at": "2026-11-08T10:29:26.757109+00:00",
+   "collected_at": "2026-11-08T10:30:49.082424+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s1",
+   "job_id": "task_f24231de349b46a3",
+   "submitted_at": "2026-11-08T10:29:28.469213+00:00",
+   "collected_at": "2026-11-08T10:30:49.422264+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s2",
+   "job_id": "task_d583206acf084d57",
+   "submitted_at": "2026-11-08T10:29:30.185370+00:00",
+   "collected_at": "2026-11-08T10:30:49.759148+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s0",
+   "job_id": "task_bb0f354ee940454f",
+   "submitted_at": "2026-11-08T10:29:31.893134+00:00",
+   "collected_at": "2026-11-08T10:30:50.098107+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s1",
+   "job_id": "task_10217bcba47d46a0",
+   "submitted_at": "2026-11-08T10:29:33.617100+00:00",
+   "collected_at": "2026-11-08T10:30:50.439319+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s2",
+   "job_id": "task_b47e515d9c944b35",
+   "submitted_at": "2026-11-08T10:29:35.327313+00:00",
+   "collected_at": "2026-11-08T10:30:50.773949+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|tket_O2|s0",
+   "job_id": "task_3176d9a1cb9d4869",
+   "submitted_at": "2026-11-08T10:29:37.044455+00:00",
+   "collected_at": "2026-11-08T10:30:51.110131+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s0",
+   "job_id": "task_e681099ee85245e3",
+   "submitted_at": "2026-11-08T10:29:38.750450+00:00",
+   "collected_at": "2026-11-08T10:30:51.449898+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s1",
+   "job_id": "task_a8dad5004a8347ce",
+   "submitted_at": "2026-11-08T10:29:40.459209+00:00",
+   "collected_at": "2026-11-08T10:30:51.786055+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s2",
+   "job_id": "task_4d9a6176b3684b92",
+   "submitted_at": "2026-11-08T10:29:42.179345+00:00",
+   "collected_at": "2026-11-08T10:30:52.125915+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s0",
+   "job_id": "task_7f2cd37fe40e4bff",
+   "submitted_at": "2026-11-08T10:29:43.927454+00:00",
+   "collected_at": "2026-11-08T10:30:52.462237+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s1",
+   "job_id": "task_a5f49bd92230465b",
+   "submitted_at": "2026-11-08T10:29:45.639305+00:00",
+   "collected_at": "2026-11-08T10:30:52.800694+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s2",
+   "job_id": "task_6e696c5910c84124",
+   "submitted_at": "2026-11-08T10:29:47.354757+00:00",
+   "collected_at": "2026-11-08T10:30:53.138407+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|tket_O2|s0",
+   "job_id": "task_c4d86116ef0d4ac6",
+   "submitted_at": "2026-11-08T10:29:49.492579+00:00",
+   "collected_at": "2026-11-08T10:30:53.478516+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s0",
+   "job_id": "task_a535e5b8e8cc42dc",
+   "submitted_at": "2026-11-08T10:29:50.215031+00:00",
+   "collected_at": "2026-11-08T10:30:53.815068+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s1",
+   "job_id": "task_b977a54969ed4945",
+   "submitted_at": "2026-11-08T10:29:51.926094+00:00",
+   "collected_at": "2026-11-08T10:30:54.507134+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s0",
+   "job_id": "task_a95a676b613f4f05",
+   "submitted_at": "2026-11-08T10:29:53.644954+00:00",
+   "collected_at": "2026-11-08T10:30:54.846994+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s1",
+   "job_id": "task_4da013eca41f425d",
+   "submitted_at": "2026-11-08T10:29:55.352078+00:00",
+   "collected_at": "2026-11-08T10:30:55.186349+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s2",
+   "job_id": "task_bfe1e8b4847b4b08",
+   "submitted_at": "2026-11-08T10:29:57.501101+00:00",
+   "collected_at": "2026-11-08T10:30:55.526249+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|tket_O2|s0",
+   "job_id": "task_8c42a04aae124391",
+   "submitted_at": "2026-11-08T10:29:59.220960+00:00",
+   "collected_at": "2026-11-08T10:30:55.862937+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|quspect_O3|s0",
+   "job_id": "task_fee341bc79b54d34",
+   "submitted_at": "2026-11-08T10:29:59.743317+00:00",
+   "collected_at": "2026-11-08T10:30:56.198022+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s0",
+   "job_id": "task_a862c44887864a2b",
+   "submitted_at": "2026-11-08T10:30:01.892149+00:00",
+   "collected_at": "2026-11-08T10:30:56.535956+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s1",
+   "job_id": "task_c8cb4be57d9c4b15",
+   "submitted_at": "2026-11-08T10:30:03.612502+00:00",
+   "collected_at": "2026-11-08T10:30:56.865902+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|tket_O2|s0",
+   "job_id": "task_6c7a3018fabc4dc4",
+   "submitted_at": "2026-11-08T10:30:05.329403+00:00",
+   "collected_at": "2026-11-08T10:30:57.202438+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s0",
+   "job_id": "task_ee3988e66b864669",
+   "submitted_at": "2026-11-08T10:30:07.042982+00:00",
+   "collected_at": "2026-11-08T10:30:57.545785+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s1",
+   "job_id": "task_43cd91762b974a76",
+   "submitted_at": "2026-11-08T10:30:08.898833+00:00",
+   "collected_at": "2026-11-08T10:30:57.879430+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s0",
+   "job_id": "task_bca9e5630b4c40a1",
+   "submitted_at": "2026-11-08T10:30:10.940298+00:00",
+   "collected_at": "2026-11-08T10:30:58.218039+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s1",
+   "job_id": "task_ef8e9562a20344f9",
+   "submitted_at": "2026-11-08T10:30:12.659589+00:00",
+   "collected_at": "2026-11-08T10:30:58.554380+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s2",
+   "job_id": "task_f9589f938cce4dda",
+   "submitted_at": "2026-11-08T10:30:14.828536+00:00",
+   "collected_at": "2026-11-08T10:30:58.889879+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|tket_O2|s0",
+   "job_id": "task_7782fb0293104198",
+   "submitted_at": "2026-11-08T10:30:16.536589+00:00",
+   "collected_at": "2026-11-08T10:30:59.225835+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|quspect_O3|s0",
+   "job_id": "task_e6a03637b19943fb",
+   "submitted_at": "2026-11-08T10:30:18.250553+00:00",
+   "collected_at": "2026-11-08T10:30:59.563802+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s0",
+   "job_id": "task_a40fb77ec1c14347",
+   "submitted_at": "2026-11-08T10:30:19.951785+00:00",
+   "collected_at": "2026-11-08T10:30:59.906802+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s1",
+   "job_id": "task_f4d5a2de73a94236",
+   "submitted_at": "2026-11-08T10:30:22.083805+00:00",
+   "collected_at": "2026-11-08T10:31:00.242152+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|tket_O2|s0",
+   "job_id": "task_8d865a3dbaa94d51",
+   "submitted_at": "2026-11-08T10:30:23.794731+00:00",
+   "collected_at": "2026-11-08T10:31:00.578450+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s0",
+   "job_id": "task_e9108ec58b754142",
+   "submitted_at": "2026-11-08T10:30:25.516341+00:00",
+   "collected_at": "2026-11-08T10:31:00.918523+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s1",
+   "job_id": "task_6319e826d48249c6",
+   "submitted_at": "2026-11-08T10:30:26.323522+00:00",
+   "collected_at": "2026-11-08T10:31:01.259367+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s2",
+   "job_id": "task_9210353c67514a34",
+   "submitted_at": "2026-11-08T10:30:28.038728+00:00",
+   "collected_at": "2026-11-08T10:31:01.594322+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s0",
+   "job_id": "task_8603cb3f69144c0f",
+   "submitted_at": "2026-11-08T10:30:30.186767+00:00",
+   "collected_at": "2026-11-08T10:31:01.936121+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s1",
+   "job_id": "task_278ec979319d4987",
+   "submitted_at": "2026-11-08T10:30:31.904812+00:00",
+   "collected_at": "2026-11-08T10:31:02.346167+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|tket_O2|s0",
+   "job_id": "task_6090a521e0024d05",
+   "submitted_at": "2026-11-08T10:30:33.615921+00:00",
+   "collected_at": "2026-11-08T10:31:02.682802+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s0",
+   "job_id": "task_6a705515b4b74780",
+   "submitted_at": "2026-11-08T10:30:35.324471+00:00",
+   "collected_at": "2026-11-08T10:31:03.018921+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s1",
+   "job_id": "task_87c5f255e3354867",
+   "submitted_at": "2026-11-08T10:30:36.173386+00:00",
+   "collected_at": "2026-11-08T10:31:03.354130+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s2",
+   "job_id": "task_169aa03d2d0444d8",
+   "submitted_at": "2026-11-08T10:30:38.077018+00:00",
+   "collected_at": "2026-11-08T10:31:04.062745+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s0",
+   "job_id": "task_797f7099fe844a0c",
+   "submitted_at": "2026-11-08T10:30:38.455964+00:00",
+   "collected_at": "2026-11-08T10:31:04.399547+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s1",
+   "job_id": "task_b8b14a08903a4940",
+   "submitted_at": "2026-11-08T10:30:39.271723+00:00",
+   "collected_at": "2026-11-08T10:31:04.738702+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s2",
+   "job_id": "task_9b659dc200344331",
+   "submitted_at": "2026-11-08T10:30:40.092664+00:00",
+   "collected_at": "2026-11-08T10:31:05.074568+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|tket_O2|s0",
+   "job_id": "task_ddf68e28aa054aed",
+   "submitted_at": "2026-11-08T10:31:05.120319+00:00",
+   "collected_at": "2026-11-08T10:31:52.323929+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s0",
+   "job_id": "task_2f9ce33f3b8a491e",
+   "submitted_at": "2026-11-08T10:31:05.504527+00:00",
+   "collected_at": "2026-11-08T10:31:52.710866+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s1",
+   "job_id": "task_cff2241099804bc3",
+   "submitted_at": "2026-11-08T10:31:07.221430+00:00",
+   "collected_at": "2026-11-08T10:31:53.098818+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s2",
+   "job_id": "task_72e25918fc1d4b6f",
+   "submitted_at": "2026-11-08T10:31:08.944967+00:00",
+   "collected_at": "2026-11-08T10:31:53.490295+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s0",
+   "job_id": "task_44e434e34e4c45bf",
+   "submitted_at": "2026-11-08T10:31:11.457575+00:00",
+   "collected_at": "2026-11-08T10:31:53.882493+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s1",
+   "job_id": "task_dbb28b3c985c4993",
+   "submitted_at": "2026-11-08T10:31:13.178177+00:00",
+   "collected_at": "2026-11-08T10:31:54.276431+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s2",
+   "job_id": "task_1c7df302fbb844f1",
+   "submitted_at": "2026-11-08T10:31:14.899449+00:00",
+   "collected_at": "2026-11-08T10:31:54.666676+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|tket_O2|s0",
+   "job_id": "task_c8c006def2214ff9",
+   "submitted_at": "2026-11-08T10:31:16.614113+00:00",
+   "collected_at": "2026-11-08T10:31:55.246495+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s0",
+   "job_id": "task_fc93196f260a47e9",
+   "submitted_at": "2026-11-08T10:31:18.350500+00:00",
+   "collected_at": "2026-11-08T10:31:56.059272+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s1",
+   "job_id": "task_59bbd6b8900a4c57",
+   "submitted_at": "2026-11-08T10:31:19.525109+00:00",
+   "collected_at": "2026-11-08T10:31:56.450969+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s2",
+   "job_id": "task_3b10baf99b104511",
+   "submitted_at": "2026-11-08T10:31:21.257853+00:00",
+   "collected_at": "2026-11-08T10:31:56.850323+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s0",
+   "job_id": "task_5bdf849c04e44049",
+   "submitted_at": "2026-11-08T10:31:22.979448+00:00",
+   "collected_at": "2026-11-08T10:31:57.242384+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s1",
+   "job_id": "task_0fda87d633824af9",
+   "submitted_at": "2026-11-08T10:31:24.696245+00:00",
+   "collected_at": "2026-11-08T10:31:57.634419+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s2",
+   "job_id": "task_fa7f1a8817234018",
+   "submitted_at": "2026-11-08T10:31:26.422949+00:00",
+   "collected_at": "2026-11-08T10:31:58.426451+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|tket_O2|s0",
+   "job_id": "task_6f6ffdb460154ce2",
+   "submitted_at": "2026-11-08T10:31:28.135754+00:00",
+   "collected_at": "2026-11-08T10:31:59.215053+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|quspect_O3|s0",
+   "job_id": "task_390a0ea16cfc4f33",
+   "submitted_at": "2026-11-08T10:31:30.032001+00:00",
+   "collected_at": "2026-11-08T10:31:59.998694+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|qiskit_O3|s0",
+   "job_id": "task_51bb9d84a03d4ca1",
+   "submitted_at": "2026-11-08T10:31:31.747843+00:00",
+   "collected_at": "2026-11-08T10:32:00.390393+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|tket_O2|s0",
+   "job_id": "task_2ed8724d3eb34027",
+   "submitted_at": "2026-11-08T10:31:33.468896+00:00",
+   "collected_at": "2026-11-08T10:32:00.783101+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s0",
+   "job_id": "task_76a7d00211ba4036",
+   "submitted_at": "2026-11-08T10:31:35.273952+00:00",
+   "collected_at": "2026-11-08T10:32:01.179057+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s1",
+   "job_id": "task_0ffb8cf1ef5a4682",
+   "submitted_at": "2026-11-08T10:31:36.987910+00:00",
+   "collected_at": "2026-11-08T10:32:01.578429+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s2",
+   "job_id": "task_9e441048cfce4c71",
+   "submitted_at": "2026-11-08T10:31:38.705164+00:00",
+   "collected_at": "2026-11-08T10:32:01.967873+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s0",
+   "job_id": "task_84248b72447d4806",
+   "submitted_at": "2026-11-08T10:31:40.428157+00:00",
+   "collected_at": "2026-11-08T10:32:02.358759+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s1",
+   "job_id": "task_8b044089e0a54423",
+   "submitted_at": "2026-11-08T10:31:42.150763+00:00",
+   "collected_at": "2026-11-08T10:32:02.950526+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s2",
+   "job_id": "task_87110df45f654104",
+   "submitted_at": "2026-11-08T10:31:43.870328+00:00",
+   "collected_at": "2026-11-08T10:32:03.738360+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|tket_O2|s0",
+   "job_id": "task_6049f07c2ae04163",
+   "submitted_at": "2026-11-08T10:31:45.594445+00:00",
+   "collected_at": "2026-11-08T10:32:04.130263+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|quspect_O3|s0",
+   "job_id": "task_f57d94e7c8af4814",
+   "submitted_at": "2026-11-08T10:31:47.312922+00:00",
+   "collected_at": "2026-11-08T10:32:04.713263+00:00",
+   "status": "completed",
+   "round": "6"
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|qiskit_O3|s0",
+   "job_id": "task_efba3d4621d34c26",
+   "submitted_at": "2026-11-08T10:31:47.915332+00:00",
+   "collected_at": "2026-11-08T10:32:05.494183+00:00",
+   "status": "completed",
+   "round": "6"
+  }
+ ],
+ "cells": [
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.04591666666666667,
+   "rep_metric": [
+    0.0415,
+    0.04175,
+    0.0545
+   ],
+   "hellinger": 0.045916666666666675,
+   "tvd": 0.9540833333333334,
+   "n_cz": 82,
+   "n_su2": 123,
+   "depth": 139,
+   "depth_cz": 75,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "esp": 0.4752845740969156,
+   "k": 551,
+   "wilson": [
+    0.04231483705422544,
+    0.0498091376573369
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.01525,
+   "rep_metric": [
+    0.0195,
+    0.01875,
+    0.0075
+   ],
+   "hellinger": 0.015250000000000001,
+   "tvd": 0.98475,
+   "n_cz": 71,
+   "n_su2": 120,
+   "depth": 125,
+   "depth_cz": 63,
+   "qubits": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "esp": 0.5277286019192521,
+   "k": 183,
+   "wilson": [
+    0.01320738370761306,
+    0.01760288623130383
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.05433333333333333,
+   "rep_metric": [
+    0.037,
+    0.04575,
+    0.08025
+   ],
+   "hellinger": 0.05433333333333333,
+   "tvd": 0.9456666666666667,
+   "n_cz": 82,
+   "n_su2": 124,
+   "depth": 139,
+   "depth_cz": 75,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "esp": 0.4630303169502054,
+   "k": 652,
+   "wilson": [
+    0.05041838476239696,
+    0.05853353609600556
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.013833333333333333,
+   "rep_metric": [
+    0.0135,
+    0.016,
+    0.012
+   ],
+   "hellinger": 0.013833333333333335,
+   "tvd": 0.9861666666666665,
+   "n_cz": 71,
+   "n_su2": 121,
+   "depth": 125,
+   "depth_cz": 63,
+   "qubits": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "esp": 0.4942317006956692,
+   "k": 166,
+   "wilson": [
+    0.011893674649224105,
+    0.01608416871052166
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7149603187881112,
+   "rep_metric": [
+    0.7191256712214541,
+    0.6978007471354496,
+    0.6908306565873186
+   ],
+   "hellinger": 0.7149603187881112,
+   "tvd": 0.4325377431088664,
+   "n_cz": 51,
+   "n_su2": 72,
+   "depth": 44,
+   "depth_cz": 22,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.5820316098395746,
+   "rep_metric": [
+    0.5469755560023536,
+    0.58013318088948,
+    0.5893176944959627
+   ],
+   "hellinger": 0.5820316098395746,
+   "tvd": 0.5434762096984161,
+   "n_cz": 59,
+   "n_su2": 91,
+   "depth": 67,
+   "depth_cz": 35,
+   "qubits": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7083803888248923,
+   "rep_metric": [
+    0.7049662680633136,
+    0.6875287855744914,
+    0.7020623143609913
+   ],
+   "hellinger": 0.7083803888248923,
+   "tvd": 0.43548067979233196,
+   "n_cz": 51,
+   "n_su2": 72,
+   "depth": 42,
+   "depth_cz": 23,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7014418110906715,
+   "rep_metric": [
+    0.6925874576377993,
+    0.6771247530531824,
+    0.6976276217075125
+   ],
+   "hellinger": 0.7014418110906715,
+   "tvd": 0.4490554912273419,
+   "n_cz": 51,
+   "n_su2": 72,
+   "depth": 42,
+   "depth_cz": 22,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.33341666666666664,
+   "rep_metric": [
+    0.36875,
+    0.3345,
+    0.297
+   ],
+   "hellinger": 0.5654247482718643,
+   "tvd": 0.6118958333333315,
+   "n_cz": 45,
+   "n_su2": 64,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    0,
+    1,
+    2
+   ],
+   "esp": 0.7189097793070486,
+   "k": 4001,
+   "wilson": [
+    0.3250361357483938,
+    0.34190382120671964
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.5045833333333334,
+   "rep_metric": [
+    0.56775,
+    0.54075,
+    0.40525
+   ],
+   "hellinger": 0.7302221689181514,
+   "tvd": 0.44072916666666484,
+   "n_cz": 31,
+   "n_su2": 57,
+   "depth": 62,
+   "depth_cz": 31,
+   "qubits": [
+    3,
+    4,
+    5
+   ],
+   "esp": 0.7539255089677362,
+   "k": 6055,
+   "wilson": [
+    0.49563753874291117,
+    0.5135261943073485
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.35233333333333333,
+   "rep_metric": [
+    0.37725,
+    0.3615,
+    0.31825
+   ],
+   "hellinger": 0.5850816810206314,
+   "tvd": 0.5929791666666648,
+   "n_cz": 45,
+   "n_su2": 66,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    0,
+    1,
+    2
+   ],
+   "esp": 0.7202605670592473,
+   "k": 4228,
+   "wilson": [
+    0.34383474206398923,
+    0.360926440389468
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.35008333333333336,
+   "rep_metric": [
+    0.393,
+    0.3355,
+    0.32175
+   ],
+   "hellinger": 0.5832935689321829,
+   "tvd": 0.5952291666666648,
+   "n_cz": 45,
+   "n_su2": 63,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    0,
+    1,
+    2
+   ],
+   "esp": 0.7185706373327826,
+   "k": 4201,
+   "wilson": [
+    0.34159800444528127,
+    0.3586646181471395
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.4765,
+   "rep_metric": [
+    0.525,
+    0.51225,
+    0.39225
+   ],
+   "hellinger": 0.7037416089913973,
+   "tvd": 0.46881249999999824,
+   "n_cz": 31,
+   "n_su2": 57,
+   "depth": 62,
+   "depth_cz": 31,
+   "qubits": [
+    3,
+    4,
+    5
+   ],
+   "esp": 0.7274018524056989,
+   "k": 5718,
+   "wilson": [
+    0.4675726989757932,
+    0.4854423424756035
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|qiskit_O3|s1",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.36616666666666664,
+   "rep_metric": [
+    0.414,
+    0.35325,
+    0.33125
+   ],
+   "hellinger": 0.5986741259652129,
+   "tvd": 0.5791458333333315,
+   "n_cz": 45,
+   "n_su2": 65,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    0,
+    1,
+    2
+   ],
+   "esp": 0.7170255382446794,
+   "k": 4394,
+   "wilson": [
+    0.35759106570630295,
+    0.3748279292261193
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0,
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.14008333333333334,
+   "rep_metric": [
+    0.172,
+    0.1425,
+    0.10575
+   ],
+   "hellinger": 0.14008333333333284,
+   "tvd": 0.8599166666666649,
+   "n_cz": 42,
+   "n_su2": 69,
+   "depth": 51,
+   "depth_cz": 28,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "esp": 0.6488884708477894,
+   "k": 1681,
+   "wilson": [
+    0.13398851092663455,
+    0.14640852463571408
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.05358333333333333,
+   "rep_metric": [
+    0.07725,
+    0.04425,
+    0.03925
+   ],
+   "hellinger": 0.053583333333333136,
+   "tvd": 0.9464166666666648,
+   "n_cz": 59,
+   "n_su2": 95,
+   "depth": 83,
+   "depth_cz": 43,
+   "qubits": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "esp": 0.5601504301259838,
+   "k": 643,
+   "wilson": [
+    0.049695087931494464,
+    0.057757312973229225
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.14291666666666666,
+   "rep_metric": [
+    0.187,
+    0.105,
+    0.13675
+   ],
+   "hellinger": 0.14291666666666614,
+   "tvd": 0.8570833333333314,
+   "n_cz": 42,
+   "n_su2": 71,
+   "depth": 54,
+   "depth_cz": 28,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "esp": 0.6704832973485101,
+   "k": 1715,
+   "wilson": [
+    0.1367688265235441,
+    0.14929306219714672
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0,
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.13225,
+   "rep_metric": [
+    0.14825,
+    0.10275,
+    0.14575
+   ],
+   "hellinger": 0.13224999999999953,
+   "tvd": 0.8677499999999982,
+   "n_cz": 42,
+   "n_su2": 68,
+   "depth": 52,
+   "depth_cz": 28,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "esp": 0.6794829622884594,
+   "k": 1587,
+   "wilson": [
+    0.1263062909297865,
+    0.13842909178302765
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|tket_O2|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.09425,
+   "rep_metric": [
+    0.08775,
+    0.09925,
+    0.09575
+   ],
+   "hellinger": 0.09424999999999968,
+   "tvd": 0.9057499999999983,
+   "n_cz": 59,
+   "n_su2": 94,
+   "depth": 83,
+   "depth_cz": 43,
+   "qubits": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "esp": 0.543709032593603,
+   "k": 1131,
+   "wilson": [
+    0.08915138068074233,
+    0.09960832437901121
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|qiskit_O3|s2",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.12058333333333333,
+   "rep_metric": [
+    0.1545,
+    0.126,
+    0.08125
+   ],
+   "hellinger": 0.1205833333333329,
+   "tvd": 0.8794166666666647,
+   "n_cz": 42,
+   "n_su2": 71,
+   "depth": 55,
+   "depth_cz": 28,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "esp": 0.6529997862784641,
+   "k": 1447,
+   "wilson": [
+    0.11487794308586821,
+    0.12653157368083087
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.10441666666666667,
+   "rep_metric": [
+    0.076,
+    0.08675,
+    0.1505
+   ],
+   "hellinger": 0.10441666666666667,
+   "tvd": 0.8955833333333334,
+   "n_cz": 73,
+   "n_su2": 102,
+   "depth": 121,
+   "depth_cz": 66,
+   "qubits": [
+    1,
+    4,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+   ],
+   "esp": 0.5747967161984083,
+   "k": 1253,
+   "wilson": [
+    0.09907121479094905,
+    0.11001531630756195
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.011833333333333333,
+   "rep_metric": [
+    0.01125,
+    0.012,
+    0.01225
+   ],
+   "hellinger": 0.011833333333333333,
+   "tvd": 0.9881666666666667,
+   "n_cz": 72,
+   "n_su2": 113,
+   "depth": 114,
+   "depth_cz": 59,
+   "qubits": [
+    0,
+    3,
+    4,
+    7,
+    9,
+    11,
+    12,
+    16
+   ],
+   "esp": 0.5618423192556669,
+   "k": 142,
+   "wilson": [
+    0.010048781952028579,
+    0.01393034153124031
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.0895,
+   "rep_metric": [
+    0.0845,
+    0.08975,
+    0.09425
+   ],
+   "hellinger": 0.0895,
+   "tvd": 0.9104999999999999,
+   "n_cz": 73,
+   "n_su2": 107,
+   "depth": 110,
+   "depth_cz": 61,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    13
+   ],
+   "esp": 0.5845518352302969,
+   "k": 1074,
+   "wilson": [
+    0.08452289978857862,
+    0.09473984556454233
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.06541666666666666,
+   "rep_metric": [
+    0.0585,
+    0.05375,
+    0.084
+   ],
+   "hellinger": 0.06541666666666666,
+   "tvd": 0.9345833333333332,
+   "n_cz": 76,
+   "n_su2": 107,
+   "depth": 122,
+   "depth_cz": 67,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    13,
+    16
+   ],
+   "esp": 0.5576426145107075,
+   "k": 785,
+   "wilson": [
+    0.06113023258196484,
+    0.06998126092524704
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.10166666666666667,
+   "rep_metric": [
+    0.088,
+    0.101,
+    0.116
+   ],
+   "hellinger": 0.10166666666666666,
+   "tvd": 0.8983333333333333,
+   "n_cz": 73,
+   "n_su2": 103,
+   "depth": 121,
+   "depth_cz": 66,
+   "qubits": [
+    1,
+    4,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+   ],
+   "esp": 0.5615751364170388,
+   "k": 1220,
+   "wilson": [
+    0.09638629494986758,
+    0.1072019963184877
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.011916666666666667,
+   "rep_metric": [
+    0.0085,
+    0.009,
+    0.01825
+   ],
+   "hellinger": 0.011916666666666666,
+   "tvd": 0.9880833333333332,
+   "n_cz": 72,
+   "n_su2": 114,
+   "depth": 114,
+   "depth_cz": 59,
+   "qubits": [
+    0,
+    3,
+    4,
+    7,
+    9,
+    11,
+    12,
+    16
+   ],
+   "esp": 0.5450160006870589,
+   "k": 143,
+   "wilson": [
+    0.010125394733227494,
+    0.014020342078227934
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.07258333333333333,
+   "rep_metric": [
+    0.06925,
+    0.07725,
+    0.07125
+   ],
+   "hellinger": 0.07258333333333333,
+   "tvd": 0.9274166666666667,
+   "n_cz": 73,
+   "n_su2": 107,
+   "depth": 110,
+   "depth_cz": 61,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    13
+   ],
+   "esp": 0.5693831762259531,
+   "k": 871,
+   "wilson": [
+    0.06807667426211952,
+    0.0773635654691345
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.05708333333333333,
+   "rep_metric": [
+    0.0515,
+    0.0455,
+    0.07425
+   ],
+   "hellinger": 0.05708333333333333,
+   "tvd": 0.9429166666666667,
+   "n_cz": 76,
+   "n_su2": 108,
+   "depth": 122,
+   "depth_cz": 67,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    13,
+    16
+   ],
+   "esp": 0.545161640442381,
+   "k": 685,
+   "wilson": [
+    0.05307228624726246,
+    0.06137787444129578
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8509083617747397,
+   "rep_metric": [
+    0.8181392929859729,
+    0.8498650664782765,
+    0.8446370378808696
+   ],
+   "hellinger": 0.8509083617747397,
+   "tvd": 0.2831185169030667,
+   "n_cz": 34,
+   "n_su2": 49,
+   "depth": 36,
+   "depth_cz": 19,
+   "qubits": [
+    0,
+    1,
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7575714640621242,
+   "rep_metric": [
+    0.759975947414159,
+    0.7274275389926456,
+    0.750830230333843
+   ],
+   "hellinger": 0.7575714640621242,
+   "tvd": 0.3788024130208725,
+   "n_cz": 37,
+   "n_su2": 53,
+   "depth": 41,
+   "depth_cz": 21,
+   "qubits": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    13,
+    16
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8561418347963248,
+   "rep_metric": [
+    0.8281691033372582,
+    0.8453270829304298,
+    0.8583863815913652
+   ],
+   "hellinger": 0.8561418347963248,
+   "tvd": 0.2728692348342828,
+   "n_cz": 31,
+   "n_su2": 43,
+   "depth": 34,
+   "depth_cz": 18,
+   "qubits": [
+    1,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8105052477082723,
+   "rep_metric": [
+    0.7801535517608909,
+    0.7842251629667413,
+    0.832594991245904
+   ],
+   "hellinger": 0.8105052477082723,
+   "tvd": 0.3319583262102071,
+   "n_cz": 33,
+   "n_su2": 40,
+   "depth": 45,
+   "depth_cz": 25,
+   "qubits": [
+    0,
+    1,
+    3,
+    4,
+    9,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8164103520558395,
+   "rep_metric": [
+    0.8017231290301762,
+    0.7891564271692341,
+    0.8065967020086561
+   ],
+   "hellinger": 0.8164103520558395,
+   "tvd": 0.3302502494824912,
+   "n_cz": 33,
+   "n_su2": 42,
+   "depth": 37,
+   "depth_cz": 20,
+   "qubits": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    9,
+    11,
+    16
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8261252334990399,
+   "rep_metric": [
+    0.8132533597346563,
+    0.7914025356981864,
+    0.8273047016721985
+   ],
+   "hellinger": 0.8261252334990399,
+   "tvd": 0.3151465238392499,
+   "n_cz": 37,
+   "n_su2": 51,
+   "depth": 36,
+   "depth_cz": 20,
+   "qubits": [
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8162373231040793,
+   "rep_metric": [
+    0.7874305029677863,
+    0.8013535720293605,
+    0.8112876937330399
+   ],
+   "hellinger": 0.8162373231040793,
+   "tvd": 0.3229330789309308,
+   "n_cz": 33,
+   "n_su2": 42,
+   "depth": 42,
+   "depth_cz": 24,
+   "qubits": [
+    1,
+    3,
+    4,
+    9,
+    10,
+    11,
+    13,
+    16
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.3888333333333333,
+   "rep_metric": [
+    0.39775,
+    0.395,
+    0.37375
+   ],
+   "hellinger": 0.6197771734833877,
+   "tvd": 0.5564791666666649,
+   "n_cz": 45,
+   "n_su2": 66,
+   "depth": 78,
+   "depth_cz": 42,
+   "qubits": [
+    1,
+    2,
+    10,
+    13
+   ],
+   "esp": 0.7054258872597735,
+   "k": 4666,
+   "wilson": [
+    0.38014801362117623,
+    0.39758980657798393
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.525,
+   "rep_metric": [
+    0.57025,
+    0.495,
+    0.50975
+   ],
+   "hellinger": 0.7467028439527963,
+   "tvd": 0.4203124999999982,
+   "n_cz": 35,
+   "n_su2": 64,
+   "depth": 65,
+   "depth_cz": 33,
+   "qubits": [
+    4,
+    5,
+    10,
+    12
+   ],
+   "esp": 0.7401847359820769,
+   "k": 6300,
+   "wilson": [
+    0.5160584800497932,
+    0.5339255184061678
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.28625,
+   "rep_metric": [
+    0.2805,
+    0.25625,
+    0.322
+   ],
+   "hellinger": 0.5086722617180913,
+   "tvd": 0.6590624999999982,
+   "n_cz": 45,
+   "n_su2": 66,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    1,
+    2,
+    13
+   ],
+   "esp": 0.7472619198618555,
+   "k": 3435,
+   "wilson": [
+    0.2782319680308967,
+    0.2944048451706371
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.3174166666666667,
+   "rep_metric": [
+    0.29575,
+    0.27125,
+    0.38525
+   ],
+   "hellinger": 0.5423545637200087,
+   "tvd": 0.6278958333333315,
+   "n_cz": 45,
+   "n_su2": 64,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    1,
+    2,
+    13
+   ],
+   "esp": 0.7451541721979787,
+   "k": 3809,
+   "wilson": [
+    0.3091478923865225,
+    0.3258023055567759
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.30291666666666667,
+   "rep_metric": [
+    0.2615,
+    0.3265,
+    0.32075
+   ],
+   "hellinger": 0.5272446545056515,
+   "tvd": 0.6423958333333315,
+   "n_cz": 45,
+   "n_su2": 67,
+   "depth": 78,
+   "depth_cz": 42,
+   "qubits": [
+    1,
+    2,
+    10,
+    13
+   ],
+   "esp": 0.7053379655720048,
+   "k": 3635,
+   "wilson": [
+    0.29475896634068427,
+    0.3112005124981568
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.45858333333333334,
+   "rep_metric": [
+    0.464,
+    0.44275,
+    0.469
+   ],
+   "hellinger": 0.6866175529887544,
+   "tvd": 0.4867291666666649,
+   "n_cz": 35,
+   "n_su2": 64,
+   "depth": 65,
+   "depth_cz": 33,
+   "qubits": [
+    4,
+    5,
+    10,
+    12
+   ],
+   "esp": 0.7384250522416047,
+   "k": 5503,
+   "wilson": [
+    0.4496826138588544,
+    0.46751056203243696
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.245,
+   "rep_metric": [
+    0.1825,
+    0.30675,
+    0.24575
+   ],
+   "hellinger": 0.4634064570535816,
+   "tvd": 0.7003124999999981,
+   "n_cz": 45,
+   "n_su2": 65,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    1,
+    2,
+    13
+   ],
+   "esp": 0.7448180262525259,
+   "k": 2940,
+   "wilson": [
+    0.2373871701422104,
+    0.25277604560698774
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.28491666666666665,
+   "rep_metric": [
+    0.21325,
+    0.327,
+    0.3145
+   ],
+   "hellinger": 0.5090453104131404,
+   "tvd": 0.6603958333333315,
+   "n_cz": 45,
+   "n_su2": 63,
+   "depth": 84,
+   "depth_cz": 45,
+   "qubits": [
+    1,
+    2,
+    13
+   ],
+   "esp": 0.7461102184953995,
+   "k": 3419,
+   "wilson": [
+    0.27691038011487645,
+    0.29306061983567266
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.5059166666666667,
+   "rep_metric": [
+    0.5135,
+    0.4755,
+    0.52875
+   ],
+   "hellinger": 0.5059166666666661,
+   "tvd": 0.4940833333333327,
+   "n_cz": 33,
+   "n_su2": 44,
+   "depth": 62,
+   "depth_cz": 31,
+   "qubits": [
+    0,
+    1,
+    3,
+    4,
+    9,
+    13
+   ],
+   "esp": 0.7318226008691511,
+   "k": 6071,
+   "wilson": [
+    0.49697069575396935,
+    0.5148588505472748
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.27875,
+   "rep_metric": [
+    0.33225,
+    0.22775,
+    0.27625
+   ],
+   "hellinger": 0.2787499999999997,
+   "tvd": 0.7212499999999995,
+   "n_cz": 36,
+   "n_su2": 52,
+   "depth": 55,
+   "depth_cz": 27,
+   "qubits": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    11,
+    12
+   ],
+   "esp": 0.7190906843144971,
+   "k": 3345,
+   "wilson": [
+    0.2707991659690444,
+    0.2868424476957011
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.4666666666666667,
+   "rep_metric": [
+    0.4345,
+    0.46725,
+    0.49825
+   ],
+   "hellinger": 0.4666666666666661,
+   "tvd": 0.5333333333333328,
+   "n_cz": 33,
+   "n_su2": 44,
+   "depth": 60,
+   "depth_cz": 31,
+   "qubits": [
+    0,
+    1,
+    3,
+    4,
+    9,
+    16
+   ],
+   "esp": 0.7263153926074285,
+   "k": 5600,
+   "wilson": [
+    0.4577525237693311,
+    0.4756021449560543
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.5746666666666667,
+   "rep_metric": [
+    0.55775,
+    0.575,
+    0.59125
+   ],
+   "hellinger": 0.5746666666666659,
+   "tvd": 0.4253333333333328,
+   "n_cz": 33,
+   "n_su2": 44,
+   "depth": 54,
+   "depth_cz": 27,
+   "qubits": [
+    1,
+    2,
+    5,
+    9,
+    10,
+    13
+   ],
+   "esp": 0.7521557154410835,
+   "k": 6896,
+   "wilson": [
+    0.5657983330308721,
+    0.5834872090242645
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.5261666666666667,
+   "rep_metric": [
+    0.50825,
+    0.53125,
+    0.539
+   ],
+   "hellinger": 0.5261666666666662,
+   "tvd": 0.4738333333333328,
+   "n_cz": 33,
+   "n_su2": 45,
+   "depth": 62,
+   "depth_cz": 31,
+   "qubits": [
+    0,
+    1,
+    3,
+    4,
+    9,
+    13
+   ],
+   "esp": 0.7358153353663283,
+   "k": 6314,
+   "wilson": [
+    0.5172258423040257,
+    0.5350907427465468
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.36333333333333334,
+   "rep_metric": [
+    0.39125,
+    0.3505,
+    0.34825
+   ],
+   "hellinger": 0.36333333333333295,
+   "tvd": 0.6366666666666663,
+   "n_cz": 36,
+   "n_su2": 51,
+   "depth": 55,
+   "depth_cz": 27,
+   "qubits": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    11,
+    12
+   ],
+   "esp": 0.7152112136856442,
+   "k": 4360,
+   "wilson": [
+    0.35477287612544084,
+    0.3719812656486392
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.38458333333333333,
+   "rep_metric": [
+    0.3155,
+    0.379,
+    0.45925
+   ],
+   "hellinger": 0.384583333333333,
+   "tvd": 0.6154166666666663,
+   "n_cz": 33,
+   "n_su2": 45,
+   "depth": 60,
+   "depth_cz": 31,
+   "qubits": [
+    0,
+    1,
+    3,
+    4,
+    9,
+    13
+   ],
+   "esp": 0.7312683935689518,
+   "k": 4615,
+   "wilson": [
+    0.3759170552533422,
+    0.39332348520830474
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.5560833333333334,
+   "rep_metric": [
+    0.54575,
+    0.547,
+    0.5755
+   ],
+   "hellinger": 0.5560833333333329,
+   "tvd": 0.4439166666666661,
+   "n_cz": 33,
+   "n_su2": 45,
+   "depth": 54,
+   "depth_cz": 27,
+   "qubits": [
+    1,
+    2,
+    5,
+    9,
+    10,
+    13
+   ],
+   "esp": 0.7510892746456971,
+   "k": 6673,
+   "wilson": [
+    0.5471771097184672,
+    0.5649536601510718
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.11275,
+   "rep_metric": [
+    0.0825,
+    0.11625,
+    0.1395
+   ],
+   "hellinger": 0.11274999999999961,
+   "tvd": 0.8872499999999982,
+   "n_cz": 27,
+   "n_su2": 44,
+   "depth": 44,
+   "depth_cz": 23,
+   "qubits": [
+    1,
+    2,
+    4,
+    9,
+    10,
+    13
+   ],
+   "esp": 0.7621170537575496,
+   "k": 1353,
+   "wilson": [
+    0.10721438883527924,
+    0.1185334750818854
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|tket_O2|s0",
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "tket_O2",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.3398333333333333,
+   "rep_metric": [
+    0.38975,
+    0.3145,
+    0.31525
+   ],
+   "hellinger": 0.33983333333333215,
+   "tvd": 0.6601666666666649,
+   "n_cz": 27,
+   "n_su2": 43,
+   "depth": 41,
+   "depth_cz": 21,
+   "qubits": [
+    4,
+    5,
+    8,
+    10,
+    12,
+    14
+   ],
+   "esp": 0.7854491908193594,
+   "k": 4078,
+   "wilson": [
+    0.3314110752319784,
+    0.34835810799349837
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.245,
+   "rep_metric": [
+    0.34,
+    0.173,
+    0.222
+   ],
+   "hellinger": 0.24499999999999914,
+   "tvd": 0.7549999999999983,
+   "n_cz": 27,
+   "n_su2": 42,
+   "depth": 41,
+   "depth_cz": 21,
+   "qubits": [
+    0,
+    3,
+    4,
+    9,
+    11,
+    16
+   ],
+   "esp": 0.7599147943648222,
+   "k": 2940,
+   "wilson": [
+    0.2373871701422104,
+    0.25277604560698774
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|qiskit_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "qiskit_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.1995,
+   "rep_metric": [
+    0.13875,
+    0.20925,
+    0.2505
+   ],
+   "hellinger": 0.19949999999999932,
+   "tvd": 0.8004999999999982,
+   "n_cz": 30,
+   "n_su2": 50,
+   "depth": 44,
+   "depth_cz": 23,
+   "qubits": [
+    1,
+    2,
+    4,
+    9,
+    10,
+    13
+   ],
+   "esp": 0.752317705770117,
+   "k": 2394,
+   "wilson": [
+    0.19244647696578368,
+    0.20674586159356548
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.11491666666666667,
+   "rep_metric": [
+    0.10325,
+    0.1285,
+    0.113
+   ],
+   "hellinger": 0.11491666666666667,
+   "tvd": 0.8850833333333334,
+   "n_cz": 45,
+   "n_su2": 81,
+   "depth": 72,
+   "depth_cz": 37,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "esp": 0.6391480386419771,
+   "k": 1379,
+   "wilson": [
+    0.10933326058069741,
+    0.1207465498693172
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.035666666666666666,
+   "rep_metric": [
+    0.02625,
+    0.02925,
+    0.0515
+   ],
+   "hellinger": 0.035666666666666666,
+   "tvd": 0.9643333333333332,
+   "n_cz": 43,
+   "n_su2": 85,
+   "depth": 79,
+   "depth_cz": 39,
+   "qubits": [
+    2,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "esp": 0.6830150992134364,
+   "k": 428,
+   "wilson": [
+    0.032494213296454556,
+    0.03913632204816379
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.030166666666666668,
+   "rep_metric": [
+    0.0185,
+    0.0225,
+    0.0495
+   ],
+   "hellinger": 0.03016666666666667,
+   "tvd": 0.9698333333333337,
+   "n_cz": 39,
+   "n_su2": 73,
+   "depth": 73,
+   "depth_cz": 36,
+   "qubits": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "esp": 0.6742565530190684,
+   "k": 362,
+   "wilson": [
+    0.02725342923995576,
+    0.03338062644435117
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.07633333333333334,
+   "rep_metric": [
+    0.0755,
+    0.073,
+    0.0805
+   ],
+   "hellinger": 0.07633333333333334,
+   "tvd": 0.9236666666666667,
+   "n_cz": 39,
+   "n_su2": 69,
+   "depth": 67,
+   "depth_cz": 34,
+   "qubits": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "esp": 0.6801540779302387,
+   "k": 916,
+   "wilson": [
+    0.07171679824973652,
+    0.08122104124991165
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|adder8_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.08833333333333333,
+   "rep_metric": [
+    0.10375,
+    0.081,
+    0.08025
+   ],
+   "hellinger": 0.08833333333333335,
+   "tvd": 0.9116666666666666,
+   "n_cz": 45,
+   "n_su2": 82,
+   "depth": 72,
+   "depth_cz": 37,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "esp": 0.6226688915221358,
+   "k": 1060,
+   "wilson": [
+    0.08338673106067519,
+    0.09354342769783423
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.07108333333333333,
+   "rep_metric": [
+    0.05825,
+    0.05875,
+    0.09625
+   ],
+   "hellinger": 0.07108333333333333,
+   "tvd": 0.9289166666666666,
+   "n_cz": 43,
+   "n_su2": 82,
+   "depth": 77,
+   "depth_cz": 39,
+   "qubits": [
+    2,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "esp": 0.6652282840302072,
+   "k": 853,
+   "wilson": [
+    0.06662161752835961,
+    0.07581958229553674
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.04758333333333333,
+   "rep_metric": [
+    0.02325,
+    0.034,
+    0.0855
+   ],
+   "hellinger": 0.04758333333333333,
+   "tvd": 0.9524166666666667,
+   "n_cz": 40,
+   "n_su2": 78,
+   "depth": 73,
+   "depth_cz": 36,
+   "qubits": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "esp": 0.6445915493034454,
+   "k": 571,
+   "wilson": [
+    0.04391701922655364,
+    0.051539222048739425
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|adder8_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.08508333333333333,
+   "rep_metric": [
+    0.10775,
+    0.07725,
+    0.07025
+   ],
+   "hellinger": 0.08508333333333332,
+   "tvd": 0.9149166666666668,
+   "n_cz": 38,
+   "n_su2": 69,
+   "depth": 66,
+   "depth_cz": 33,
+   "qubits": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "esp": 0.6649058072306239,
+   "k": 1021,
+   "wilson": [
+    0.08022310764704754,
+    0.09020913131218697
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7594588103698762,
+   "rep_metric": [
+    0.736372495817723,
+    0.7438347540991853,
+    0.7662606391479032
+   ],
+   "hellinger": 0.7594588103698762,
+   "tvd": 0.3961426049608209,
+   "n_cz": 31,
+   "n_su2": 55,
+   "depth": 38,
+   "depth_cz": 19,
+   "qubits": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s1",
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7171315299097976,
+   "rep_metric": [
+    0.7019473513695087,
+    0.6948160042423485,
+    0.7152520463270295
+   ],
+   "hellinger": 0.7171315299097976,
+   "tvd": 0.425255384363852,
+   "n_cz": 31,
+   "n_su2": 54,
+   "depth": 37,
+   "depth_cz": 19,
+   "qubits": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|qaoa8_a|quspect_O3|s2",
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7295356266677339,
+   "rep_metric": [
+    0.7069146245668371,
+    0.7250217319720479,
+    0.7269883461287046
+   ],
+   "hellinger": 0.7295356266677339,
+   "tvd": 0.4136323654180899,
+   "n_cz": 37,
+   "n_su2": 57,
+   "depth": 27,
+   "depth_cz": 16,
+   "qubits": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8860623024252479,
+   "rep_metric": [
+    0.8688729462481317,
+    0.8746095030837584,
+    0.869678983850269
+   ],
+   "hellinger": 0.8860623024252479,
+   "tvd": 0.2436509829126418,
+   "n_cz": 25,
+   "n_su2": 40,
+   "depth": 27,
+   "depth_cz": 13,
+   "qubits": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.6828340678503115,
+   "rep_metric": [
+    0.6657214272800683,
+    0.6138852374226457,
+    0.7163527249224605
+   ],
+   "hellinger": 0.6828340678503115,
+   "tvd": 0.4433361269144609,
+   "n_cz": 24,
+   "n_su2": 43,
+   "depth": 31,
+   "depth_cz": 15,
+   "qubits": [
+    1,
+    2,
+    4,
+    5,
+    9,
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8492437051328677,
+   "rep_metric": [
+    0.8476039877882052,
+    0.8257725791515014,
+    0.8323738079422367
+   ],
+   "hellinger": 0.8492437051328677,
+   "tvd": 0.2804402119185534,
+   "n_cz": 25,
+   "n_su2": 47,
+   "depth": 21,
+   "depth_cz": 10,
+   "qubits": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7461544874176096,
+   "rep_metric": [
+    0.7589235929803463,
+    0.679997744274994,
+    0.7517093571122863
+   ],
+   "hellinger": 0.7461544874176096,
+   "tvd": 0.4040507269370718,
+   "n_cz": 25,
+   "n_su2": 38,
+   "depth": 30,
+   "depth_cz": 16,
+   "qubits": [
+    0,
+    3,
+    4,
+    7,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.9074922028712773,
+   "rep_metric": [
+    0.8900612640831358,
+    0.8837639313052444,
+    0.8983062555997534
+   ],
+   "hellinger": 0.9074922028712773,
+   "tvd": 0.22610753348549417,
+   "n_cz": 23,
+   "n_su2": 37,
+   "depth": 17,
+   "depth_cz": 11,
+   "qubits": [
+    4,
+    5,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|qaoa8_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.8665053135628008,
+   "rep_metric": [
+    0.8741077918159856,
+    0.8532371083715423,
+    0.8339291120190865
+   ],
+   "hellinger": 0.8665053135628008,
+   "tvd": 0.2680883756028455,
+   "n_cz": 25,
+   "n_su2": 37,
+   "depth": 27,
+   "depth_cz": 14,
+   "qubits": [
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7053333333333334,
+   "rep_metric": [
+    0.71075,
+    0.69475,
+    0.7105
+   ],
+   "hellinger": 0.8883537972130574,
+   "tvd": 0.23997916666666486,
+   "n_cz": 9,
+   "n_su2": 21,
+   "depth": 19,
+   "depth_cz": 9,
+   "qubits": [
+    0,
+    1,
+    2
+   ],
+   "esp": 0.9014372368252728,
+   "k": 8464,
+   "wilson": [
+    0.6971117042204923,
+    0.7134235364311338
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7713333333333333,
+   "rep_metric": [
+    0.767,
+    0.7505,
+    0.7965
+   ],
+   "hellinger": 0.9314083232143529,
+   "tvd": 0.17397916666666488,
+   "n_cz": 10,
+   "n_su2": 21,
+   "depth": 20,
+   "depth_cz": 10,
+   "qubits": [
+    1,
+    9,
+    13
+   ],
+   "esp": 0.9045626008999296,
+   "k": 9256,
+   "wilson": [
+    0.7637329093893277,
+    0.7787600871860352
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.75025,
+   "rep_metric": [
+    0.73275,
+    0.7175,
+    0.8005
+   ],
+   "hellinger": 0.9159335776354143,
+   "tvd": 0.19506249999999822,
+   "n_cz": 10,
+   "n_su2": 21,
+   "depth": 20,
+   "depth_cz": 10,
+   "qubits": [
+    1,
+    9,
+    10
+   ],
+   "esp": 0.8960133325934713,
+   "k": 9003,
+   "wilson": [
+    0.7424257415399458,
+    0.7579140830042235
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|grover3_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.7620833333333333,
+   "rep_metric": [
+    0.76575,
+    0.755,
+    0.7655
+   ],
+   "hellinger": 0.924382085288567,
+   "tvd": 0.18322916666666486,
+   "n_cz": 9,
+   "n_su2": 20,
+   "depth": 19,
+   "depth_cz": 9,
+   "qubits": [
+    0,
+    1,
+    2
+   ],
+   "esp": 0.9061536729760916,
+   "k": 9145,
+   "wilson": [
+    0.7543815468853398,
+    0.7696173702613177
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.73475,
+   "rep_metric": [
+    0.6815,
+    0.73825,
+    0.7845
+   ],
+   "hellinger": 0.9057390877297175,
+   "tvd": 0.2105624999999982,
+   "n_cz": 9,
+   "n_su2": 20,
+   "depth": 19,
+   "depth_cz": 9,
+   "qubits": [
+    1,
+    9,
+    13
+   ],
+   "esp": 0.9025351217420367,
+   "k": 8817,
+   "wilson": [
+    0.7267769462801874,
+    0.742572799221286
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|grover3_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.77675,
+   "rep_metric": [
+    0.75525,
+    0.77325,
+    0.80175
+   ],
+   "hellinger": 0.9345292501002818,
+   "tvd": 0.16856249999999817,
+   "n_cz": 9,
+   "n_su2": 20,
+   "depth": 19,
+   "depth_cz": 9,
+   "qubits": [
+    1,
+    9,
+    10
+   ],
+   "esp": 0.8911713315822299,
+   "k": 9321,
+   "wilson": [
+    0.7692113160582487,
+    0.7841115468492393
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.658,
+   "rep_metric": [
+    0.66875,
+    0.654,
+    0.65125
+   ],
+   "hellinger": 0.6579999999999993,
+   "tvd": 0.3419999999999994,
+   "n_cz": 22,
+   "n_su2": 29,
+   "depth": 31,
+   "depth_cz": 17,
+   "qubits": [
+    4,
+    5,
+    7,
+    9,
+    10,
+    12
+   ],
+   "esp": 0.7890463538619681,
+   "k": 7896,
+   "wilson": [
+    0.6494629148625465,
+    0.6664359553791269
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.60025,
+   "rep_metric": [
+    0.607,
+    0.59125,
+    0.6025
+   ],
+   "hellinger": 0.6002499999999993,
+   "tvd": 0.3997499999999994,
+   "n_cz": 22,
+   "n_su2": 29,
+   "depth": 31,
+   "depth_cz": 17,
+   "qubits": [
+    4,
+    5,
+    7,
+    10,
+    12,
+    14
+   ],
+   "esp": 0.7981542986611454,
+   "k": 7203,
+   "wilson": [
+    0.5914547885149543,
+    0.6089810452934491
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_a|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.6045,
+   "rep_metric": [
+    0.63275,
+    0.60075,
+    0.58
+   ],
+   "hellinger": 0.6044999999999995,
+   "tvd": 0.3954999999999994,
+   "n_cz": 22,
+   "n_su2": 29,
+   "depth": 31,
+   "depth_cz": 17,
+   "qubits": [
+    4,
+    5,
+    7,
+    9,
+    11,
+    12
+   ],
+   "esp": 0.7890710543405605,
+   "k": 7254,
+   "wilson": [
+    0.5957193274162556,
+    0.6132137861296614
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.6195,
+   "rep_metric": [
+    0.6335,
+    0.6005,
+    0.6245
+   ],
+   "hellinger": 0.6194999999999995,
+   "tvd": 0.3804999999999995,
+   "n_cz": 22,
+   "n_su2": 30,
+   "depth": 31,
+   "depth_cz": 17,
+   "qubits": [
+    4,
+    5,
+    7,
+    9,
+    10,
+    12
+   ],
+   "esp": 0.7964826913888675,
+   "k": 7434,
+   "wilson": [
+    0.6107761900190695,
+    0.628147322600424
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.3408333333333333,
+   "rep_metric": [
+    0.3625,
+    0.29325,
+    0.36675
+   ],
+   "hellinger": 0.34083333333333304,
+   "tvd": 0.6591666666666661,
+   "n_cz": 20,
+   "n_su2": 30,
+   "depth": 30,
+   "depth_cz": 16,
+   "qubits": [
+    4,
+    5,
+    7,
+    10,
+    12,
+    14
+   ],
+   "esp": 0.8148149202014568,
+   "k": 4090,
+   "wilson": [
+    0.3324047289245622,
+    0.34936381423915297
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|draper6_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.59175,
+   "rep_metric": [
+    0.6005,
+    0.59225,
+    0.5825
+   ],
+   "hellinger": 0.5917499999999994,
+   "tvd": 0.40824999999999956,
+   "n_cz": 22,
+   "n_su2": 30,
+   "depth": 31,
+   "depth_cz": 17,
+   "qubits": [
+    4,
+    5,
+    7,
+    9,
+    11,
+    12
+   ],
+   "esp": 0.7930754932806114,
+   "k": 7101,
+   "wilson": [
+    0.5829277683279752,
+    0.6005135060054014
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_a|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.3739166666666667,
+   "rep_metric": [
+    0.39775,
+    0.364,
+    0.36
+   ],
+   "hellinger": 0.3739166666666653,
+   "tvd": 0.6260833333333315,
+   "n_cz": 28,
+   "n_su2": 47,
+   "depth": 42,
+   "depth_cz": 21,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "esp": 0.7192152600722403,
+   "k": 4487,
+   "wilson": [
+    0.36530127836595144,
+    0.3826127560878188
+   ]
+  },
+  {
+   "circuit_id": "QZ01-repetition_code|hshift6_b|quspect_O3|s0",
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.4950833333333333,
+   "rep_metric": [
+    0.508,
+    0.483,
+    0.49425
+   ],
+   "hellinger": 0.49508333333333154,
+   "tvd": 0.5049166666666649,
+   "n_cz": 26,
+   "n_su2": 43,
+   "depth": 39,
+   "depth_cz": 19,
+   "qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "esp": 0.7307610218874477,
+   "k": 5941,
+   "wilson": [
+    0.4861406356704955,
+    0.5040291779664988
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s0",
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    0
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.149,
+   "rep_metric": [
+    0.146,
+    0.14175,
+    0.15925
+   ],
+   "hellinger": 0.14899999999999944,
+   "tvd": 0.8509999999999983,
+   "n_cz": 22,
+   "n_su2": 40,
+   "depth": 37,
+   "depth_cz": 18,
+   "qubits": [
+    0,
+    3,
+    4,
+    9,
+    11,
+    16
+   ],
+   "esp": 0.7675810686160495,
+   "k": 1788,
+   "wilson": [
+    0.14274112892196938,
+    0.15548353275633864
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s1",
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    1
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.46058333333333334,
+   "rep_metric": [
+    0.421,
+    0.45225,
+    0.5085
+   ],
+   "hellinger": 0.4605833333333318,
+   "tvd": 0.5394166666666649,
+   "n_cz": 17,
+   "n_su2": 30,
+   "depth": 30,
+   "depth_cz": 15,
+   "qubits": [
+    1,
+    2,
+    4,
+    9,
+    10,
+    11
+   ],
+   "esp": 0.824235884956733,
+   "k": 5527,
+   "wilson": [
+    0.45167907310693167,
+    0.4695128226608366
+   ]
+  },
+  {
+   "circuit_id": "QZ01-surface_code|hshift6_b|quspect_O3|s2",
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "quspect_O3",
+   "seeds": [
+    2
+   ],
+   "rounds": [
+    4,
+    5,
+    6
+   ],
+   "shots": 12000,
+   "metric": 0.49575,
+   "rep_metric": [
+    0.3605,
+    0.5385,
+    0.58825
+   ],
+   "hellinger": 0.4957499999999982,
+   "tvd": 0.5042499999999982,
+   "n_cz": 17,
+   "n_su2": 30,
+   "depth": 30,
+   "depth_cz": 15,
+   "qubits": [
+    1,
+    3,
+    4,
+    9,
+    10,
+    13
+   ],
+   "esp": 0.7975088352031966,
+   "k": 5949,
+   "wilson": [
+    0.48680697968946046,
+    0.5046957405730261
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "family": "Adder-8",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.11491666666666667,
+    "b": 0.04591666666666667,
+    "delta": 0.069,
+    "ratio": 2.5027223230490017,
+    "lo": 0.055333333333333325,
+    "hi": 0.08591666666666667,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.11491666666666667,
+    "b": 0.04591666666666667,
+    "delta": 0.069,
+    "ratio": 2.5027223230490017,
+    "lo": 0.05525,
+    "hi": 0.08625,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 2.6592517461077008e-86,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.06174999999999999,
+    "5": 0.08675,
+    "6": 0.0585
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.069,
+    0.069,
+    0.069
+   ],
+   "cz_q": [
+    45,
+    45,
+    45
+   ],
+   "cz_b": [
+    82,
+    82,
+    82
+   ],
+   "depth_q": [
+    72,
+    72,
+    72
+   ],
+   "depth_b": [
+    139,
+    139,
+    139
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "family": "Adder-8",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.11491666666666667,
+    "b": 0.01525,
+    "delta": 0.09966666666666667,
+    "ratio": 7.53551912568306,
+    "lo": 0.08458333333333333,
+    "hi": 0.11225000000000002,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.11491666666666667,
+    "b": 0.01525,
+    "delta": 0.09966666666666667,
+    "ratio": 7.53551912568306,
+    "lo": 0.08466666666666667,
+    "hi": 0.11216666666666668,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 2.554395963946171e-215,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.08374999999999999,
+    "5": 0.10975,
+    "6": 0.10550000000000001
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.09966666666666667,
+    0.09966666666666667,
+    0.09966666666666667
+   ],
+   "cz_q": [
+    45,
+    45,
+    45
+   ],
+   "cz_b": [
+    71,
+    71,
+    71
+   ],
+   "depth_q": [
+    72,
+    72,
+    72
+   ],
+   "depth_b": [
+    125,
+    125,
+    125
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "family": "Adder-8",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.08833333333333333,
+    "b": 0.054333333333333324,
+    "delta": 0.03400000000000001,
+    "ratio": 1.6257668711656446,
+    "lo": 0.0012500000000000007,
+    "hi": 0.06533333333333333,
+    "p_boot": 0.02005,
+    "p_boot_less": 0.9803,
+    "B": 20000,
+    "p_two_sided": 0.0401,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.08833333333333333,
+    "b": 0.05433333333333333,
+    "delta": 0.034,
+    "ratio": 1.6257668711656443,
+    "lo": 0.0019979166666666565,
+    "hi": 0.06533333333333333,
+    "p_boot": 0.0185,
+    "p_boot_less": 0.982,
+    "B": 20000,
+    "z_p": 7.09638956761151e-25,
+    "p_two_sided": 0.037,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.06675,
+    "5": 0.03525000000000001,
+    "6": 0.0
+   },
+   "round_wins": 2,
+   "per_seed_delta": [
+    0.034,
+    0.034,
+    0.034
+   ],
+   "cz_q": [
+    45,
+    45,
+    45
+   ],
+   "cz_b": [
+    82,
+    82,
+    82
+   ],
+   "depth_q": [
+    72,
+    72,
+    72
+   ],
+   "depth_b": [
+    139,
+    139,
+    139
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "family": "Adder-8",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.08833333333333333,
+    "b": 0.013833333333333331,
+    "delta": 0.0745,
+    "ratio": 6.3855421686747,
+    "lo": 0.06258333333333334,
+    "hi": 0.08933333333333333,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.08833333333333333,
+    "b": 0.013833333333333333,
+    "delta": 0.0745,
+    "ratio": 6.385542168674699,
+    "lo": 0.06266666666666668,
+    "hi": 0.08925,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 1.0039944434713994e-151,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.09025,
+    "5": 0.065,
+    "6": 0.06825
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.0745,
+    0.0745,
+    0.0745
+   ],
+   "cz_q": [
+    45,
+    45,
+    45
+   ],
+   "cz_b": [
+    71,
+    71,
+    71
+   ],
+   "depth_q": [
+    72,
+    72,
+    72
+   ],
+   "depth_b": [
+    125,
+    125,
+    125
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "family": "QAOA-8",
+   "baseline": "qiskit_O3",
+   "kind": "hellinger",
+   "avg": {
+    "q": 0.7353753223158025,
+    "b": 0.7082608395678917,
+    "delta": 0.02711448274791084,
+    "ratio": 1.0382831878216694,
+    "lo": 0.0105349625557991,
+    "hi": 0.04192418305147748,
+    "p_boot": 0.00025,
+    "p_boot_less": 0.99975,
+    "B": 4000,
+    "p_two_sided": 0.0005,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7594588103698762,
+    "b": 0.7149603187881112,
+    "delta": 0.044498491581765,
+    "ratio": 1.062239106720205,
+    "lo": 0.016856956070662607,
+    "hi": 0.07546883050979664,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.009518358277167294,
+    "5": 0.03373940151681931,
+    "6": 0.039326812982604875
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.044498491581765,
+    0.008751141084905267,
+    0.028093815577062364
+   ],
+   "cz_q": [
+    31,
+    31,
+    37
+   ],
+   "cz_b": [
+    51,
+    51,
+    51
+   ],
+   "depth_q": [
+    38,
+    37,
+    27
+   ],
+   "depth_b": [
+    44,
+    42,
+    42
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "family": "QAOA-8",
+   "baseline": "tket_O2",
+   "kind": "hellinger",
+   "avg": {
+    "q": 0.7353753223158025,
+    "b": 0.5820316098395746,
+    "delta": 0.1533437124762279,
+    "ratio": 1.2634628598925994,
+    "lo": 0.13759627551550563,
+    "hi": 0.16954292360783677,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7594588103698762,
+    "b": 0.5820316098395746,
+    "delta": 0.1774272005303016,
+    "ratio": 1.3048411762021068,
+    "lo": 0.1609922638975659,
+    "hi": 0.19413090343416328,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.16810260124900278,
+    "5": 0.1410909825483806,
+    "6": 0.14684931603858298
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.1774272005303016,
+    0.13509992007022298,
+    0.14750401682815928
+   ],
+   "cz_q": [
+    31,
+    31,
+    37
+   ],
+   "cz_b": [
+    59,
+    59,
+    59
+   ],
+   "depth_q": [
+    38,
+    37,
+    27
+   ],
+   "depth_b": [
+    67,
+    67,
+    67
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "family": "Grover-3",
+   "baseline": "qiskit_O3",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7053333333333334,
+    "b": 0.3397222222222222,
+    "delta": 0.36561111111111116,
+    "ratio": 2.0762060506950126,
+    "lo": 0.3365,
+    "hi": 0.404361111111111,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7053333333333334,
+    "b": 0.33341666666666664,
+    "delta": 0.37191666666666673,
+    "ratio": 2.115471132216946,
+    "lo": 0.3401666666666667,
+    "hi": 0.4111666666666667,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.33916666666666667,
+    "5": 0.35125,
+    "6": 0.4064166666666667
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.37191666666666673,
+    0.35300000000000004,
+    0.37191666666666673
+   ],
+   "cz_q": [
+    9,
+    9,
+    9
+   ],
+   "cz_b": [
+    45,
+    45,
+    45
+   ],
+   "depth_q": [
+    19,
+    19,
+    19
+   ],
+   "depth_b": [
+    84,
+    84,
+    84
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "family": "Grover-3",
+   "baseline": "tket_O2",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7053333333333334,
+    "b": 0.5045833333333334,
+    "delta": 0.20074999999999998,
+    "ratio": 1.397853014037985,
+    "lo": 0.1389999999999999,
+    "hi": 0.30250208333333317,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7053333333333334,
+    "b": 0.5045833333333334,
+    "delta": 0.20074999999999998,
+    "ratio": 1.397853014037985,
+    "lo": 0.13924999999999998,
+    "hi": 0.3026687499999998,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 2.4473897490593965e-222,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.14300000000000002,
+    "5": 0.15400000000000003,
+    "6": 0.3052500000000001
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.20074999999999998,
+    0.20074999999999998,
+    0.20074999999999998
+   ],
+   "cz_q": [
+    9,
+    9,
+    9
+   ],
+   "cz_b": [
+    31,
+    31,
+    31
+   ],
+   "depth_q": [
+    19,
+    19,
+    19
+   ],
+   "depth_b": [
+    62,
+    62,
+    62
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "family": "Grover-3",
+   "baseline": "qiskit_O3",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7620833333333333,
+    "b": 0.35544444444444445,
+    "delta": 0.4066388888888889,
+    "ratio": 2.144029384182557,
+    "lo": 0.3675555555555556,
+    "hi": 0.4402499999999999,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7620833333333333,
+    "b": 0.35008333333333336,
+    "delta": 0.412,
+    "ratio": 2.1768626517495835,
+    "lo": 0.3745,
+    "hi": 0.44425000000000003,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.3657500000000001,
+    "5": 0.41358333333333336,
+    "6": 0.44058333333333327
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.412,
+    0.3959166666666667,
+    0.412
+   ],
+   "cz_q": [
+    9,
+    9,
+    9
+   ],
+   "cz_b": [
+    45,
+    45,
+    45
+   ],
+   "depth_q": [
+    19,
+    19,
+    19
+   ],
+   "depth_b": [
+    84,
+    84,
+    84
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "family": "Grover-3",
+   "baseline": "tket_O2",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7620833333333333,
+    "b": 0.4765,
+    "delta": 0.28558333333333336,
+    "ratio": 1.5993354319692201,
+    "lo": 0.2334166666666666,
+    "hi": 0.3698333333333333,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7620833333333333,
+    "b": 0.4765,
+    "delta": 0.28558333333333336,
+    "ratio": 1.5993354319692201,
+    "lo": 0.2333333333333334,
+    "hi": 0.37066666666666664,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.24075000000000002,
+    "5": 0.24275000000000002,
+    "6": 0.37324999999999997
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.28558333333333336,
+    0.28558333333333336,
+    0.28558333333333336
+   ],
+   "cz_q": [
+    9,
+    9,
+    9
+   ],
+   "cz_b": [
+    31,
+    31,
+    31
+   ],
+   "depth_q": [
+    19,
+    19,
+    19
+   ],
+   "depth_b": [
+    62,
+    62,
+    62
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "family": "Hidden-shift-6",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.3739166666666667,
+    "b": 0.14102777777777778,
+    "delta": 0.2328888888888889,
+    "ratio": 2.651368918652748,
+    "lo": 0.21794375,
+    "hi": 0.2473055555555555,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.3739166666666667,
+    "b": 0.14008333333333334,
+    "delta": 0.23383333333333334,
+    "ratio": 2.669244497323022,
+    "lo": 0.21583125,
+    "hi": 0.254,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.22075000000000003,
+    "5": 0.23400000000000007,
+    "6": 0.24391666666666673
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.23383333333333334,
+    0.23383333333333334,
+    0.231
+   ],
+   "cz_q": [
+    28,
+    28,
+    28
+   ],
+   "cz_b": [
+    42,
+    42,
+    42
+   ],
+   "depth_q": [
+    42,
+    42,
+    42
+   ],
+   "depth_b": [
+    51,
+    51,
+    54
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "family": "Hidden-shift-6",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.3739166666666667,
+    "b": 0.05358333333333334,
+    "delta": 0.32033333333333336,
+    "ratio": 6.978227060653188,
+    "lo": 0.311,
+    "hi": 0.32983333333333337,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.3739166666666667,
+    "b": 0.05358333333333333,
+    "delta": 0.32033333333333336,
+    "ratio": 6.978227060653189,
+    "lo": 0.31074999999999997,
+    "hi": 0.3298333333333333,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.3205,
+    "5": 0.31975000000000003,
+    "6": 0.32075000000000004
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.32033333333333336,
+    0.32033333333333336,
+    0.32033333333333336
+   ],
+   "cz_q": [
+    28,
+    28,
+    28
+   ],
+   "cz_b": [
+    59,
+    59,
+    59
+   ],
+   "depth_q": [
+    42,
+    42,
+    42
+   ],
+   "depth_b": [
+    83,
+    83,
+    83
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "family": "Hidden-shift-6",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.4950833333333333,
+    "b": 0.12836111111111112,
+    "delta": 0.36672222222222217,
+    "ratio": 3.8569573685349487,
+    "lo": 0.3540833333333333,
+    "hi": 0.37886180555555554,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.4950833333333333,
+    "b": 0.13225,
+    "delta": 0.36283333333333334,
+    "ratio": 3.74354127284184,
+    "lo": 0.34491666666666665,
+    "hi": 0.3813333333333333,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.3576666666666667,
+    "5": 0.37249999999999994,
+    "6": 0.37000000000000005
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.36283333333333334,
+    0.36283333333333334,
+    0.3745
+   ],
+   "cz_q": [
+    26,
+    26,
+    26
+   ],
+   "cz_b": [
+    42,
+    42,
+    42
+   ],
+   "depth_q": [
+    39,
+    39,
+    39
+   ],
+   "depth_b": [
+    52,
+    52,
+    55
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "family": "Hidden-shift-6",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.4950833333333333,
+    "b": 0.09425,
+    "delta": 0.4008333333333333,
+    "ratio": 5.25287356321839,
+    "lo": 0.3816666666666667,
+    "hi": 0.42083333333333334,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.4950833333333333,
+    "b": 0.09425,
+    "delta": 0.4008333333333333,
+    "ratio": 5.25287356321839,
+    "lo": 0.38149999999999995,
+    "hi": 0.4210833333333333,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.42025,
+    "5": 0.3837499999999999,
+    "6": 0.3985
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.4008333333333333,
+    0.4008333333333333,
+    0.4008333333333333
+   ],
+   "cz_q": [
+    26,
+    26,
+    26
+   ],
+   "cz_b": [
+    59,
+    59,
+    59
+   ],
+   "depth_q": [
+    39,
+    39,
+    39
+   ],
+   "depth_b": [
+    83,
+    83,
+    83
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "family": "Adder-8",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.04738888888888889,
+    "b": 0.08644444444444445,
+    "delta": -0.03905555555555556,
+    "ratio": 0.5482005141388174,
+    "lo": -0.048749999999999995,
+    "hi": -0.031388888888888876,
+    "p_boot": 1.0,
+    "p_boot_less": 0.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.035666666666666666,
+    "b": 0.10441666666666667,
+    "delta": -0.06875,
+    "ratio": 0.3415802075019952,
+    "lo": -0.09716666666666665,
+    "hi": -0.048666666666666664,
+    "p_boot": 1.0,
+    "p_boot_less": 0.0,
+    "B": 20000,
+    "z_p": 1.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": -0.032916666666666664,
+    "5": -0.035166666666666666,
+    "6": -0.049083333333333326
+   },
+   "round_wins": 0,
+   "per_seed_delta": [
+    -0.06875,
+    -0.05933333333333333,
+    0.010916666666666672
+   ],
+   "cz_q": [
+    43,
+    39,
+    39
+   ],
+   "cz_b": [
+    73,
+    73,
+    76
+   ],
+   "depth_q": [
+    79,
+    73,
+    67
+   ],
+   "depth_b": [
+    121,
+    110,
+    122
+   ],
+   "verdict_avg": "loss",
+   "verdict_seed0": "loss"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "family": "Adder-8",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.04738888888888889,
+    "b": 0.011833333333333333,
+    "delta": 0.035555555555555556,
+    "ratio": 4.004694835680751,
+    "lo": 0.027222222222222224,
+    "hi": 0.04755555555555555,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.035666666666666666,
+    "b": 0.011833333333333333,
+    "delta": 0.02383333333333333,
+    "ratio": 3.0140845070422535,
+    "lo": 0.013416666666666669,
+    "hi": 0.03808333333333334,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 3.937927446260757e-34,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.02883333333333333,
+    "5": 0.02958333333333333,
+    "6": 0.048249999999999994
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.02383333333333333,
+    0.018333333333333333,
+    0.0645
+   ],
+   "cz_q": [
+    43,
+    39,
+    39
+   ],
+   "cz_b": [
+    72,
+    72,
+    72
+   ],
+   "depth_q": [
+    79,
+    73,
+    67
+   ],
+   "depth_b": [
+    114,
+    114,
+    114
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "family": "Adder-8",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.06791666666666667,
+    "b": 0.07711111111111112,
+    "delta": -0.00919444444444445,
+    "ratio": 0.8807636887608069,
+    "lo": -0.017416666666666657,
+    "hi": -0.0018333333333333396,
+    "p_boot": 0.9956,
+    "p_boot_less": 0.00445,
+    "B": 20000,
+    "p_two_sided": 0.008799999999999919,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.07108333333333333,
+    "b": 0.10166666666666667,
+    "delta": -0.030583333333333337,
+    "ratio": 0.6991803278688524,
+    "lo": -0.04291666666666667,
+    "hi": -0.018250000000000002,
+    "p_boot": 1.0,
+    "p_boot_less": 0.0,
+    "B": 20000,
+    "z_p": 1.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": -0.006499999999999992,
+    "5": -0.01791666666666667,
+    "6": -0.003166666666666665
+   },
+   "round_wins": 0,
+   "per_seed_delta": [
+    -0.030583333333333337,
+    -0.025,
+    0.027999999999999997
+   ],
+   "cz_q": [
+    43,
+    40,
+    38
+   ],
+   "cz_b": [
+    73,
+    73,
+    76
+   ],
+   "depth_q": [
+    77,
+    73,
+    66
+   ],
+   "depth_b": [
+    121,
+    110,
+    122
+   ],
+   "verdict_avg": "loss",
+   "verdict_seed0": "loss"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "family": "Adder-8",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.06791666666666667,
+    "b": 0.011916666666666667,
+    "delta": 0.056,
+    "ratio": 5.699300699300699,
+    "lo": 0.04755555555555556,
+    "hi": 0.06527777777777777,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.07108333333333333,
+    "b": 0.011916666666666667,
+    "delta": 0.059166666666666666,
+    "ratio": 5.965034965034964,
+    "lo": 0.04658333333333334,
+    "hi": 0.07666666666666666,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 3.773523230402508e-117,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.05458333333333334,
+    "5": 0.04766666666666666,
+    "6": 0.06575
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.059166666666666666,
+    0.035666666666666666,
+    0.07316666666666666
+   ],
+   "cz_q": [
+    43,
+    40,
+    38
+   ],
+   "cz_b": [
+    72,
+    72,
+    72
+   ],
+   "depth_q": [
+    77,
+    73,
+    66
+   ],
+   "depth_b": [
+    114,
+    114,
+    114
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "family": "QAOA-8",
+   "baseline": "qiskit_O3",
+   "kind": "hellinger",
+   "avg": {
+    "q": 0.8060466918028091,
+    "b": 0.8391851480931122,
+    "delta": -0.0331384562903031,
+    "ratio": 0.9605111501727552,
+    "lo": -0.054073099271733205,
+    "hi": -0.015094097227713845,
+    "p_boot": 1.0,
+    "p_boot_less": 0.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.8860623024252479,
+    "b": 0.8509083617747397,
+    "delta": 0.03515394065050814,
+    "ratio": 1.0413134271911344,
+    "lo": 0.020159879550379796,
+    "hi": 0.05099367859843212,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": -0.014754528922572119,
+    "5": -0.05504999757251405,
+    "6": -0.039070964667724084
+   },
+   "round_wins": 0,
+   "per_seed_delta": [
+    0.03515394065050814,
+    -0.17330776694601324,
+    0.038738457424595474
+   ],
+   "cz_q": [
+    25,
+    24,
+    25
+   ],
+   "cz_b": [
+    34,
+    31,
+    33
+   ],
+   "depth_q": [
+    27,
+    31,
+    21
+   ],
+   "depth_b": [
+    36,
+    34,
+    45
+   ],
+   "verdict_avg": "loss",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "family": "QAOA-8",
+   "baseline": "tket_O2",
+   "kind": "hellinger",
+   "avg": {
+    "q": 0.8060466918028091,
+    "b": 0.7575714640621242,
+    "delta": 0.04847522774068491,
+    "ratio": 1.063987663263818,
+    "lo": 0.03154002135352478,
+    "hi": 0.060586122947171514,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.8860623024252479,
+    "b": 0.7575714640621242,
+    "delta": 0.1284908383631237,
+    "ratio": 1.1696088678870655,
+    "lo": 0.10772234150181735,
+    "hi": 0.14853403113817457,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.0340901730246429,
+    "5": 0.04399490089332292,
+    "6": 0.05530494190447921
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.1284908383631237,
+    -0.07473739621181263,
+    0.09167224107074357
+   ],
+   "cz_q": [
+    25,
+    24,
+    25
+   ],
+   "cz_b": [
+    37,
+    37,
+    37
+   ],
+   "depth_q": [
+    27,
+    31,
+    21
+   ],
+   "depth_b": [
+    41,
+    41,
+    41
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "family": "QAOA-8",
+   "baseline": "qiskit_O3",
+   "kind": "hellinger",
+   "avg": {
+    "q": 0.8400506679505626,
+    "b": 0.8162949994213325,
+    "delta": 0.023755668529230056,
+    "ratio": 1.0291018180266573,
+    "lo": 0.007426046107382448,
+    "hi": 0.047848682629496674,
+    "p_boot": 0.001,
+    "p_boot_less": 0.999,
+    "B": 4000,
+    "p_two_sided": 0.002,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7461544874176096,
+    "b": 0.8164103520558395,
+    "delta": -0.07025586463822986,
+    "ratio": 0.9139454020134417,
+    "lo": -0.10624149957314064,
+    "hi": -0.041931217598010245,
+    "p_boot": 1.0,
+    "p_boot_less": 0.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.04883617130457296,
+    "5": 0.008378404241275228,
+    "6": 0.01825754508546329
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    -0.07025586463822986,
+    0.09125487976719804,
+    0.050267990458721545
+   ],
+   "cz_q": [
+    25,
+    23,
+    25
+   ],
+   "cz_b": [
+    33,
+    33,
+    33
+   ],
+   "depth_q": [
+    30,
+    17,
+    27
+   ],
+   "depth_b": [
+    37,
+    42,
+    42
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "loss"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "family": "QAOA-8",
+   "baseline": "tket_O2",
+   "kind": "hellinger",
+   "avg": {
+    "q": 0.8400506679505626,
+    "b": 0.8261252334990399,
+    "delta": 0.013925434451522722,
+    "ratio": 1.0168563238197454,
+    "lo": -0.001908356177153872,
+    "hi": 0.029300142756255226,
+    "p_boot": 0.05,
+    "p_boot_less": 0.95,
+    "B": 4000,
+    "p_two_sided": 0.1,
+    "bh_two_sided": false
+   },
+   "seed0": {
+    "q": 0.7461544874176096,
+    "b": 0.8261252334990399,
+    "delta": -0.07997074608143029,
+    "ratio": 0.9031977927332936,
+    "lo": -0.11133315075032306,
+    "hi": -0.05309186042967716,
+    "p_boot": 1.0,
+    "p_boot_less": 0.0,
+    "B": 4000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.027777523225166245,
+    "5": 0.014263725619073853,
+    "6": 0.0006768732381767784
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    -0.07997074608143029,
+    0.08136696937223742,
+    0.040380080063760926
+   ],
+   "cz_q": [
+    25,
+    23,
+    25
+   ],
+   "cz_b": [
+    37,
+    37,
+    37
+   ],
+   "depth_q": [
+    30,
+    17,
+    27
+   ],
+   "depth_b": [
+    36,
+    36,
+    36
+   ],
+   "verdict_avg": "tie",
+   "verdict_seed0": "loss"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "family": "Grover-3",
+   "baseline": "qiskit_O3",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7643055555555556,
+    "b": 0.3308333333333333,
+    "delta": 0.43347222222222226,
+    "ratio": 2.3102434928631403,
+    "lo": 0.4254722222222223,
+    "hi": 0.44141736111111113,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7713333333333333,
+    "b": 0.3888333333333333,
+    "delta": 0.3825,
+    "ratio": 1.9837119588512646,
+    "lo": 0.35258333333333336,
+    "hi": 0.4199166666666667,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.4309166666666667,
+    "5": 0.43199999999999994,
+    "6": 0.43749999999999994
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.3825,
+    0.46399999999999997,
+    0.45391666666666663
+   ],
+   "cz_q": [
+    10,
+    10,
+    10
+   ],
+   "cz_b": [
+    45,
+    45,
+    45
+   ],
+   "depth_q": [
+    20,
+    20,
+    20
+   ],
+   "depth_b": [
+    78,
+    84,
+    84
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "family": "Grover-3",
+   "baseline": "tket_O2",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7643055555555556,
+    "b": 0.525,
+    "delta": 0.23930555555555555,
+    "ratio": 1.4558201058201057,
+    "lo": 0.18716597222222225,
+    "hi": 0.28558402777777775,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.7713333333333333,
+    "b": 0.525,
+    "delta": 0.2463333333333333,
+    "ratio": 1.4692063492063492,
+    "lo": 0.19941458333333326,
+    "hi": 0.28641666666666665,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.18533333333333335,
+    "5": 0.2445,
+    "6": 0.28808333333333325
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.2463333333333333,
+    0.22524999999999995,
+    0.2463333333333333
+   ],
+   "cz_q": [
+    10,
+    10,
+    10
+   ],
+   "cz_b": [
+    35,
+    35,
+    35
+   ],
+   "depth_q": [
+    20,
+    20,
+    20
+   ],
+   "depth_b": [
+    65,
+    65,
+    65
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "family": "Grover-3",
+   "baseline": "qiskit_O3",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7487499999999999,
+    "b": 0.2776111111111111,
+    "delta": 0.47113888888888883,
+    "ratio": 2.6971182709625774,
+    "lo": 0.43158333333333326,
+    "hi": 0.4982777777777778,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.73475,
+    "b": 0.30291666666666667,
+    "delta": 0.43183333333333335,
+    "ratio": 2.425584594222834,
+    "lo": 0.4071666666666666,
+    "hi": 0.4615833333333334,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.487,
+    "5": 0.42983333333333323,
+    "6": 0.4965833333333333
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.43183333333333335,
+    0.5317500000000001,
+    0.44983333333333336
+   ],
+   "cz_q": [
+    9,
+    9,
+    9
+   ],
+   "cz_b": [
+    45,
+    45,
+    45
+   ],
+   "depth_q": [
+    19,
+    19,
+    19
+   ],
+   "depth_b": [
+    78,
+    84,
+    84
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "family": "Grover-3",
+   "baseline": "tket_O2",
+   "kind": "marked",
+   "avg": {
+    "q": 0.7487499999999999,
+    "b": 0.45858333333333334,
+    "delta": 0.2901666666666666,
+    "ratio": 1.6327457750318006,
+    "lo": 0.2441111111111111,
+    "hi": 0.32355625000000005,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.73475,
+    "b": 0.45858333333333334,
+    "delta": 0.27616666666666667,
+    "ratio": 1.6022169725604216,
+    "lo": 0.22050000000000003,
+    "hi": 0.31699999999999995,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.24208333333333326,
+    "5": 0.3071666666666666,
+    "6": 0.32125
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.27616666666666667,
+    0.3181666666666667,
+    0.27616666666666667
+   ],
+   "cz_q": [
+    9,
+    9,
+    9
+   ],
+   "cz_b": [
+    35,
+    35,
+    35
+   ],
+   "depth_q": [
+    19,
+    19,
+    19
+   ],
+   "depth_b": [
+    65,
+    65,
+    65
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "family": "QFT-adder-6",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.6209166666666667,
+    "b": 0.51575,
+    "delta": 0.10516666666666663,
+    "ratio": 1.2039101631927613,
+    "lo": 0.07386111111111116,
+    "hi": 0.13302777777777774,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.658,
+    "b": 0.5059166666666667,
+    "delta": 0.15208333333333335,
+    "ratio": 1.3006094547850438,
+    "lo": 0.12275000000000003,
+    "hi": 0.17974999999999997,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 2.2623355841158155e-126,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.13424999999999998,
+    "5": 0.10941666666666672,
+    "6": 0.0718333333333333
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.15208333333333335,
+    0.13358333333333328,
+    0.02983333333333338
+   ],
+   "cz_q": [
+    22,
+    22,
+    22
+   ],
+   "cz_b": [
+    33,
+    33,
+    33
+   ],
+   "depth_q": [
+    31,
+    31,
+    31
+   ],
+   "depth_b": [
+    62,
+    60,
+    54
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "family": "QFT-adder-6",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.6209166666666667,
+    "b": 0.27875,
+    "delta": 0.3421666666666667,
+    "ratio": 2.2275037369207773,
+    "lo": 0.30497152777777775,
+    "hi": 0.38508333333333333,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.658,
+    "b": 0.27875,
+    "delta": 0.37925000000000003,
+    "ratio": 2.3605381165919286,
+    "lo": 0.33825000000000005,
+    "hi": 0.4236666666666667,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.30391666666666667,
+    "5": 0.3875833333333334,
+    "6": 0.3350000000000001
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.37925000000000003,
+    0.32149999999999995,
+    0.32575000000000004
+   ],
+   "cz_q": [
+    22,
+    22,
+    22
+   ],
+   "cz_b": [
+    36,
+    36,
+    36
+   ],
+   "depth_q": [
+    31,
+    31,
+    31
+   ],
+   "depth_b": [
+    55,
+    55,
+    55
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "family": "QFT-adder-6",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.5173611111111112,
+    "b": 0.4889444444444444,
+    "delta": 0.028416666666666757,
+    "ratio": 1.0581183956368596,
+    "lo": -0.0015284722222222373,
+    "hi": 0.07358333333333322,
+    "p_boot": 0.0446,
+    "p_boot_less": 0.95565,
+    "B": 20000,
+    "p_two_sided": 0.0892,
+    "bh_two_sided": false
+   },
+   "seed0": {
+    "q": 0.6195,
+    "b": 0.5261666666666667,
+    "delta": 0.09333333333333338,
+    "ratio": 1.1773835920177385,
+    "lo": 0.06674999999999998,
+    "hi": 0.12383333333333324,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 1.1263470976808481e-48,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.07566666666666672,
+    "5": 0.009583333333333333,
+    "6": 0.0
+   },
+   "round_wins": 2,
+   "per_seed_delta": [
+    0.09333333333333338,
+    -0.04375000000000001,
+    0.035666666666666624
+   ],
+   "cz_q": [
+    22,
+    20,
+    22
+   ],
+   "cz_b": [
+    33,
+    33,
+    33
+   ],
+   "depth_q": [
+    31,
+    30,
+    31
+   ],
+   "depth_b": [
+    62,
+    60,
+    54
+   ],
+   "verdict_avg": "tie",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "family": "QFT-adder-6",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.5173611111111112,
+    "b": 0.36333333333333334,
+    "delta": 0.15402777777777782,
+    "ratio": 1.4239296636085628,
+    "lo": 0.13577708333333327,
+    "hi": 0.17524999999999996,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.6195,
+    "b": 0.36333333333333334,
+    "delta": 0.2561666666666667,
+    "ratio": 1.705045871559633,
+    "lo": 0.23675000000000002,
+    "hi": 0.27741666666666664,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 0.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.14091666666666663,
+    "5": 0.14483333333333342,
+    "6": 0.1763333333333333
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.2561666666666667,
+    -0.02250000000000002,
+    0.22841666666666666
+   ],
+   "cz_q": [
+    22,
+    20,
+    22
+   ],
+   "cz_b": [
+    36,
+    36,
+    36
+   ],
+   "depth_q": [
+    31,
+    30,
+    31
+   ],
+   "depth_b": [
+    55,
+    55,
+    55
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "family": "Hidden-shift-6",
+   "baseline": "qiskit_O3",
+   "kind": "support",
+   "avg": {
+    "q": 0.3684444444444444,
+    "b": 0.18575,
+    "delta": 0.1826944444444444,
+    "ratio": 1.9835501719754747,
+    "lo": 0.12377708333333334,
+    "hi": 0.21741666666666662,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "seed0": {
+    "q": 0.149,
+    "b": 0.11275,
+    "delta": 0.03624999999999999,
+    "ratio": 1.3215077605321506,
+    "lo": 0.015916666666666662,
+    "hi": 0.061833333333333323,
+    "p_boot": 0.0,
+    "p_boot_less": 1.0,
+    "B": 20000,
+    "z_p": 4.196066553820157e-17,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": 0.1220833333333333,
+    "5": 0.2113333333333333,
+    "6": 0.21466666666666664
+   },
+   "round_wins": 3,
+   "per_seed_delta": [
+    0.03624999999999999,
+    0.21558333333333335,
+    0.29625
+   ],
+   "cz_q": [
+    22,
+    17,
+    17
+   ],
+   "cz_b": [
+    27,
+    27,
+    30
+   ],
+   "depth_q": [
+    37,
+    30,
+    30
+   ],
+   "depth_b": [
+    44,
+    41,
+    44
+   ],
+   "verdict_avg": "win",
+   "verdict_seed0": "win"
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "family": "Hidden-shift-6",
+   "baseline": "tket_O2",
+   "kind": "support",
+   "avg": {
+    "q": 0.3684444444444444,
+    "b": 0.33983333333333327,
+    "delta": 0.028611111111111143,
+    "ratio": 1.0841915971881642,
+    "lo": -0.07777777777777778,
+    "hi": 0.10072222222222221,
+    "p_boot": 0.2584,
+    "p_boot_less": 0.7416,
+    "B": 20000,
+    "p_two_sided": 0.5168,
+    "bh_two_sided": false
+   },
+   "seed0": {
+    "q": 0.149,
+    "b": 0.3398333333333333,
+    "delta": -0.19083333333333333,
+    "ratio": 0.4384502206964198,
+    "lo": -0.24149999999999996,
+    "hi": -0.15425000000000003,
+    "p_boot": 1.0,
+    "p_boot_less": 0.0,
+    "B": 20000,
+    "z_p": 1.0,
+    "p_two_sided": 0.0,
+    "bh_two_sided": true
+   },
+   "round_delta": {
+    "4": -0.08058333333333334,
+    "5": 0.06299999999999994,
+    "6": 0.10341666666666671
+   },
+   "round_wins": 2,
+   "per_seed_delta": [
+    -0.19083333333333333,
+    0.12075000000000002,
+    0.1559166666666667
+   ],
+   "cz_q": [
+    22,
+    17,
+    17
+   ],
+   "cz_b": [
+    27,
+    27,
+    27
+   ],
+   "depth_q": [
+    37,
+    30,
+    30
+   ],
+   "depth_b": [
+    41,
+    41,
+    41
+   ],
+   "verdict_avg": "tie",
+   "verdict_seed0": "loss"
+  }
+ ],
+ "tally": {
+  "avg|qiskit_O3": {
+   "n": 16,
+   "higher": 13,
+   "win_sig": 12,
+   "loss_sig": 3,
+   "tie": 1,
+   "win_bh": 12,
+   "loss_bh": 3,
+   "bh_two_sided_higher": 12,
+   "bh_two_sided_lower": 3
+  },
+  "avg|tket_O2": {
+   "n": 16,
+   "higher": 16,
+   "win_sig": 14,
+   "loss_sig": 0,
+   "tie": 2,
+   "win_bh": 14,
+   "loss_bh": 0,
+   "bh_two_sided_higher": 14,
+   "bh_two_sided_lower": 0
+  },
+  "avg|all": {
+   "n": 32,
+   "higher": 29,
+   "win_sig": 26,
+   "loss_sig": 3,
+   "tie": 3,
+   "win_bh": 26,
+   "loss_bh": 3,
+   "bh_two_sided_higher": 26,
+   "bh_two_sided_lower": 3
+  },
+  "seed0|qiskit_O3": {
+   "n": 16,
+   "higher": 13,
+   "win_sig": 13,
+   "loss_sig": 3,
+   "tie": 0,
+   "win_bh": 13,
+   "loss_bh": 3,
+   "bh_two_sided_higher": 13,
+   "bh_two_sided_lower": 3
+  },
+  "seed0|tket_O2": {
+   "n": 16,
+   "higher": 14,
+   "win_sig": 14,
+   "loss_sig": 2,
+   "tie": 0,
+   "win_bh": 14,
+   "loss_bh": 2,
+   "bh_two_sided_higher": 14,
+   "bh_two_sided_lower": 2
+  },
+  "seed0|all": {
+   "n": 32,
+   "higher": 27,
+   "win_sig": 27,
+   "loss_sig": 5,
+   "tie": 0,
+   "win_bh": 27,
+   "loss_bh": 5,
+   "bh_two_sided_higher": 27,
+   "bh_two_sided_lower": 5
+  },
+  "round_pairs": {
+   "qiskit_O3": {
+    "n": 48,
+    "quspect_higher": 37
+   },
+   "tket_O2": {
+    "n": 48,
+    "quspect_higher": 47
+   }
+  }
+ },
+ "family_verdicts": {
+  "Adder-8": {
+   "qiskit_O3": [
+    "win",
+    "win",
+    "loss",
+    "loss"
+   ],
+   "tket_O2": [
+    "win",
+    "win",
+    "win",
+    "win"
+   ]
+  },
+  "QAOA-8": {
+   "qiskit_O3": [
+    "win",
+    "loss",
+    "win"
+   ],
+   "tket_O2": [
+    "win",
+    "win",
+    "tie"
+   ]
+  },
+  "Grover-3": {
+   "qiskit_O3": [
+    "win",
+    "win",
+    "win",
+    "win"
+   ],
+   "tket_O2": [
+    "win",
+    "win",
+    "win",
+    "win"
+   ]
+  },
+  "Hidden-shift-6": {
+   "qiskit_O3": [
+    "win",
+    "win",
+    "win"
+   ],
+   "tket_O2": [
+    "win",
+    "win",
+    "tie"
+   ]
+  },
+  "QFT-adder-6": {
+   "qiskit_O3": [
+    "win",
+    "tie"
+   ],
+   "tket_O2": [
+    "win",
+    "win"
+   ]
+  }
+ },
+ "correlation": {
+  "depth": {
+   "pearson": -0.7349782008538316,
+   "spearman": -0.7362256307501747,
+   "within_pearson": -0.5107359294995475,
+   "within_spearman": -0.49396073120971223
+  },
+  "n_cz": {
+   "pearson": -0.773736778285844,
+   "spearman": -0.7768784678524108,
+   "within_pearson": -0.4974089504768762,
+   "within_spearman": -0.4421820951512895
+  },
+  "depth_cz": {
+   "pearson": -0.7089568497341707,
+   "spearman": -0.7335949158241255,
+   "within_pearson": -0.46046233814916393,
+   "within_spearman": -0.4475492887051007
+  },
+  "n_su2": {
+   "pearson": -0.8633067220321752,
+   "spearman": -0.8890729093998949,
+   "within_pearson": -0.6255303888085544,
+   "within_spearman": -0.5995322346527422
+  },
+  "n_points": 69
+ },
+ "seed_stability": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "compiler": "quspect_O3",
+   "distinct": 1,
+   "cz": [
+    45,
+    45,
+    45
+   ],
+   "depth": [
+    72,
+    72,
+    72
+   ],
+   "metric": [
+    0.11491666666666667,
+    0.11491666666666667,
+    0.11491666666666667
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "compiler": "qiskit_O3",
+   "distinct": 1,
+   "cz": [
+    82,
+    82,
+    82
+   ],
+   "depth": [
+    139,
+    139,
+    139
+   ],
+   "metric": [
+    0.04591666666666667,
+    0.04591666666666667,
+    0.04591666666666667
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    71,
+    71,
+    71
+   ],
+   "depth": [
+    125,
+    125,
+    125
+   ],
+   "metric": [
+    0.01525,
+    0.01525,
+    0.01525
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "compiler": "quspect_O3",
+   "distinct": 1,
+   "cz": [
+    45,
+    45,
+    45
+   ],
+   "depth": [
+    72,
+    72,
+    72
+   ],
+   "metric": [
+    0.08833333333333333,
+    0.08833333333333333,
+    0.08833333333333333
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "compiler": "qiskit_O3",
+   "distinct": 1,
+   "cz": [
+    82,
+    82,
+    82
+   ],
+   "depth": [
+    139,
+    139,
+    139
+   ],
+   "metric": [
+    0.05433333333333333,
+    0.05433333333333333,
+    0.05433333333333333
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder8_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    71,
+    71,
+    71
+   ],
+   "depth": [
+    125,
+    125,
+    125
+   ],
+   "metric": [
+    0.013833333333333333,
+    0.013833333333333333,
+    0.013833333333333333
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    31,
+    31,
+    37
+   ],
+   "depth": [
+    38,
+    37,
+    27
+   ],
+   "metric": [
+    0.7594588103698762,
+    0.7171315299097976,
+    0.7295356266677339
+   ],
+   "spread": 0.04232728046007861
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    51,
+    51,
+    51
+   ],
+   "depth": [
+    44,
+    42,
+    42
+   ],
+   "metric": [
+    0.7149603187881112,
+    0.7083803888248923,
+    0.7014418110906715
+   ],
+   "spread": 0.013518507697439675
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "qaoa8_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    59,
+    59,
+    59
+   ],
+   "depth": [
+    67,
+    67,
+    67
+   ],
+   "metric": [
+    0.5820316098395746,
+    0.5820316098395746,
+    0.5820316098395746
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "compiler": "quspect_O3",
+   "distinct": 1,
+   "cz": [
+    9,
+    9,
+    9
+   ],
+   "depth": [
+    19,
+    19,
+    19
+   ],
+   "metric": [
+    0.7053333333333334,
+    0.7053333333333334,
+    0.7053333333333334
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "compiler": "qiskit_O3",
+   "distinct": 2,
+   "cz": [
+    45,
+    45,
+    45
+   ],
+   "depth": [
+    84,
+    84,
+    84
+   ],
+   "metric": [
+    0.33341666666666664,
+    0.35233333333333333,
+    0.33341666666666664
+   ],
+   "spread": 0.018916666666666693
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    31,
+    31,
+    31
+   ],
+   "depth": [
+    62,
+    62,
+    62
+   ],
+   "metric": [
+    0.5045833333333334,
+    0.5045833333333334,
+    0.5045833333333334
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "compiler": "quspect_O3",
+   "distinct": 1,
+   "cz": [
+    9,
+    9,
+    9
+   ],
+   "depth": [
+    19,
+    19,
+    19
+   ],
+   "metric": [
+    0.7620833333333333,
+    0.7620833333333333,
+    0.7620833333333333
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "compiler": "qiskit_O3",
+   "distinct": 2,
+   "cz": [
+    45,
+    45,
+    45
+   ],
+   "depth": [
+    84,
+    84,
+    84
+   ],
+   "metric": [
+    0.35008333333333336,
+    0.36616666666666664,
+    0.35008333333333336
+   ],
+   "spread": 0.016083333333333283
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "grover3_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    31,
+    31,
+    31
+   ],
+   "depth": [
+    62,
+    62,
+    62
+   ],
+   "metric": [
+    0.4765,
+    0.4765,
+    0.4765
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "compiler": "quspect_O3",
+   "distinct": 1,
+   "cz": [
+    28,
+    28,
+    28
+   ],
+   "depth": [
+    42,
+    42,
+    42
+   ],
+   "metric": [
+    0.3739166666666667,
+    0.3739166666666667,
+    0.3739166666666667
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "compiler": "qiskit_O3",
+   "distinct": 2,
+   "cz": [
+    42,
+    42,
+    42
+   ],
+   "depth": [
+    51,
+    51,
+    54
+   ],
+   "metric": [
+    0.14008333333333334,
+    0.14008333333333334,
+    0.14291666666666666
+   ],
+   "spread": 0.0028333333333333266
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    59,
+    59,
+    59
+   ],
+   "depth": [
+    83,
+    83,
+    83
+   ],
+   "metric": [
+    0.05358333333333333,
+    0.05358333333333333,
+    0.05358333333333333
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "compiler": "quspect_O3",
+   "distinct": 1,
+   "cz": [
+    26,
+    26,
+    26
+   ],
+   "depth": [
+    39,
+    39,
+    39
+   ],
+   "metric": [
+    0.4950833333333333,
+    0.4950833333333333,
+    0.4950833333333333
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "compiler": "qiskit_O3",
+   "distinct": 2,
+   "cz": [
+    42,
+    42,
+    42
+   ],
+   "depth": [
+    52,
+    52,
+    55
+   ],
+   "metric": [
+    0.13225,
+    0.13225,
+    0.12058333333333333
+   ],
+   "spread": 0.011666666666666672
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "hshift6_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    59,
+    59,
+    59
+   ],
+   "depth": [
+    83,
+    83,
+    83
+   ],
+   "metric": [
+    0.09425,
+    0.09425,
+    0.09425
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    43,
+    39,
+    39
+   ],
+   "depth": [
+    79,
+    73,
+    67
+   ],
+   "metric": [
+    0.035666666666666666,
+    0.030166666666666668,
+    0.07633333333333334
+   ],
+   "spread": 0.04616666666666667
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    73,
+    73,
+    76
+   ],
+   "depth": [
+    121,
+    110,
+    122
+   ],
+   "metric": [
+    0.10441666666666667,
+    0.0895,
+    0.06541666666666666
+   ],
+   "spread": 0.03900000000000001
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    72,
+    72,
+    72
+   ],
+   "depth": [
+    114,
+    114,
+    114
+   ],
+   "metric": [
+    0.011833333333333333,
+    0.011833333333333333,
+    0.011833333333333333
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    43,
+    40,
+    38
+   ],
+   "depth": [
+    77,
+    73,
+    66
+   ],
+   "metric": [
+    0.07108333333333333,
+    0.04758333333333333,
+    0.08508333333333333
+   ],
+   "spread": 0.0375
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    73,
+    73,
+    76
+   ],
+   "depth": [
+    121,
+    110,
+    122
+   ],
+   "metric": [
+    0.10166666666666667,
+    0.07258333333333333,
+    0.05708333333333333
+   ],
+   "spread": 0.044583333333333336
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder8_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    72,
+    72,
+    72
+   ],
+   "depth": [
+    114,
+    114,
+    114
+   ],
+   "metric": [
+    0.011916666666666667,
+    0.011916666666666667,
+    0.011916666666666667
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    25,
+    24,
+    25
+   ],
+   "depth": [
+    27,
+    31,
+    21
+   ],
+   "metric": [
+    0.8860623024252479,
+    0.6828340678503115,
+    0.8492437051328677
+   ],
+   "spread": 0.20322823457493633
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    34,
+    31,
+    33
+   ],
+   "depth": [
+    36,
+    34,
+    45
+   ],
+   "metric": [
+    0.8509083617747397,
+    0.8561418347963248,
+    0.8105052477082723
+   ],
+   "spread": 0.045636587088052516
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    37,
+    37,
+    37
+   ],
+   "depth": [
+    41,
+    41,
+    41
+   ],
+   "metric": [
+    0.7575714640621242,
+    0.7575714640621242,
+    0.7575714640621242
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    25,
+    23,
+    25
+   ],
+   "depth": [
+    30,
+    17,
+    27
+   ],
+   "metric": [
+    0.7461544874176096,
+    0.9074922028712773,
+    0.8665053135628008
+   ],
+   "spread": 0.1613377154536677
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "qiskit_O3",
+   "distinct": 2,
+   "cz": [
+    33,
+    33,
+    33
+   ],
+   "depth": [
+    37,
+    42,
+    42
+   ],
+   "metric": [
+    0.8164103520558395,
+    0.8162373231040793,
+    0.8162373231040793
+   ],
+   "spread": 0.00017302895176019017
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "qaoa8_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    37,
+    37,
+    37
+   ],
+   "depth": [
+    36,
+    36,
+    36
+   ],
+   "metric": [
+    0.8261252334990399,
+    0.8261252334990399,
+    0.8261252334990399
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "quspect_O3",
+   "distinct": 2,
+   "cz": [
+    10,
+    10,
+    10
+   ],
+   "depth": [
+    20,
+    20,
+    20
+   ],
+   "metric": [
+    0.7713333333333333,
+    0.75025,
+    0.7713333333333333
+   ],
+   "spread": 0.021083333333333343
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    45,
+    45,
+    45
+   ],
+   "depth": [
+    78,
+    84,
+    84
+   ],
+   "metric": [
+    0.3888333333333333,
+    0.28625,
+    0.3174166666666667
+   ],
+   "spread": 0.1025833333333333
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    35,
+    35,
+    35
+   ],
+   "depth": [
+    65,
+    65,
+    65
+   ],
+   "metric": [
+    0.525,
+    0.525,
+    0.525
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "quspect_O3",
+   "distinct": 2,
+   "cz": [
+    9,
+    9,
+    9
+   ],
+   "depth": [
+    19,
+    19,
+    19
+   ],
+   "metric": [
+    0.73475,
+    0.77675,
+    0.73475
+   ],
+   "spread": 0.04200000000000004
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    45,
+    45,
+    45
+   ],
+   "depth": [
+    78,
+    84,
+    84
+   ],
+   "metric": [
+    0.30291666666666667,
+    0.245,
+    0.28491666666666665
+   ],
+   "spread": 0.05791666666666667
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "grover3_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    35,
+    35,
+    35
+   ],
+   "depth": [
+    65,
+    65,
+    65
+   ],
+   "metric": [
+    0.45858333333333334,
+    0.45858333333333334,
+    0.45858333333333334
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    22,
+    22,
+    22
+   ],
+   "depth": [
+    31,
+    31,
+    31
+   ],
+   "metric": [
+    0.658,
+    0.60025,
+    0.6045
+   ],
+   "spread": 0.05775000000000008
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    33,
+    33,
+    33
+   ],
+   "depth": [
+    62,
+    60,
+    54
+   ],
+   "metric": [
+    0.5059166666666667,
+    0.4666666666666667,
+    0.5746666666666667
+   ],
+   "spread": 0.10799999999999998
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_a",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    36,
+    36,
+    36
+   ],
+   "depth": [
+    55,
+    55,
+    55
+   ],
+   "metric": [
+    0.27875,
+    0.27875,
+    0.27875
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    22,
+    20,
+    22
+   ],
+   "depth": [
+    31,
+    30,
+    31
+   ],
+   "metric": [
+    0.6195,
+    0.3408333333333333,
+    0.59175
+   ],
+   "spread": 0.27866666666666673
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    33,
+    33,
+    33
+   ],
+   "depth": [
+    62,
+    60,
+    54
+   ],
+   "metric": [
+    0.5261666666666667,
+    0.38458333333333333,
+    0.5560833333333334
+   ],
+   "spread": 0.17150000000000004
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "draper6_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    36,
+    36,
+    36
+   ],
+   "depth": [
+    55,
+    55,
+    55
+   ],
+   "metric": [
+    0.36333333333333334,
+    0.36333333333333334,
+    0.36333333333333334
+   ],
+   "spread": 0.0
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "quspect_O3",
+   "distinct": 3,
+   "cz": [
+    22,
+    17,
+    17
+   ],
+   "depth": [
+    37,
+    30,
+    30
+   ],
+   "metric": [
+    0.149,
+    0.46058333333333334,
+    0.49575
+   ],
+   "spread": 0.34675
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "qiskit_O3",
+   "distinct": 3,
+   "cz": [
+    27,
+    27,
+    30
+   ],
+   "depth": [
+    44,
+    41,
+    44
+   ],
+   "metric": [
+    0.11275,
+    0.245,
+    0.1995
+   ],
+   "spread": 0.13224999999999998
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "hshift6_b",
+   "compiler": "tket_O2",
+   "distinct": 1,
+   "cz": [
+    27,
+    27,
+    27
+   ],
+   "depth": [
+    41,
+    41,
+    41
+   ],
+   "metric": [
+    0.3398333333333333,
+    0.3398333333333333,
+    0.3398333333333333
+   ],
+   "spread": 0.0
+  }
+ ],
+ "seed_summary": {
+  "quspect_O3": {
+   "scenarios_seed_dependent": 10,
+   "scenarios_cz_varies": 7,
+   "mean_metric_spread": 0.07730061857220935,
+   "max_metric_spread": 0.34675
+  },
+  "qiskit_O3": {
+   "scenarios_seed_dependent": 14,
+   "scenarios_cz_varies": 4,
+   "mean_metric_spread": 0.04779134106691161,
+   "max_metric_spread": 0.17150000000000004
+  },
+  "tket_O2": {
+   "scenarios_seed_dependent": 0,
+   "scenarios_cz_varies": 0,
+   "mean_metric_spread": 0.0,
+   "max_metric_spread": 0.0
+  }
+ },
+ "per_seed_wins": {
+  "qiskit_O3": [
+   13,
+   12,
+   16
+  ],
+  "tket_O2": [
+   14,
+   14,
+   16
+  ]
+ },
+ "compile_tally": {
+  "distinct_circuits": 89,
+  "scenarios": 16,
+  "qiskit_O3": {
+   "cz_per_seed": {
+    "fewer": 48,
+    "same": 0,
+    "more": 0
+   },
+   "cz_seed_avg": {
+    "fewer": 16,
+    "same": 0,
+    "more": 0
+   },
+   "cz_reduction_mean": 0.47406749030288686,
+   "depth_per_seed_quspect_deeper": 0,
+   "depth_per_seed_max_excess": -3
+  },
+  "tket_O2": {
+   "cz_per_seed": {
+    "fewer": 48,
+    "same": 0,
+    "more": 0
+   },
+   "cz_seed_avg": {
+    "fewer": 16,
+    "same": 0,
+    "more": 0
+   },
+   "cz_reduction_mean": 0.48715996048584503,
+   "depth_per_seed_quspect_deeper": 0,
+   "depth_per_seed_max_excess": -4
+  }
+ },
+ "round_sd_mean": 0.026542129787779072,
+ "round_sd_max": 0.11974217093405316
+}

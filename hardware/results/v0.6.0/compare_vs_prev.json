@@ -1,0 +1,1109 @@
+{
+ "prev": "20261030_previous-main",
+ "new": "v0.6.0",
+ "versions_new": {
+  "quspect_commit": "3b849e14e42baf762f8b89309b4b0ab6036ccc4c",
+  "quspect_describe": "v0.6.0",
+  "qiskit": "2.6.1",
+  "pytket": "2.18.5",
+  "lqcloud": "0.4.2"
+ },
+ "compile": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "same_circuit": false,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    16,
+    16
+   ],
+   "depth_cz": [
+    11,
+    11
+   ],
+   "n_su2": [
+    28,
+    21
+   ],
+   "depth": [
+    22,
+    22
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    30,
+    30
+   ],
+   "depth_cz": [
+    30,
+    30
+   ],
+   "n_su2": [
+    61,
+    61
+   ],
+   "depth": [
+    60,
+    60
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    25,
+    25
+   ],
+   "depth_cz": [
+    24,
+    24
+   ],
+   "n_su2": [
+    38,
+    38
+   ],
+   "depth": [
+    48,
+    48
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "same_circuit": false,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    40,
+    40
+   ],
+   "depth_cz": [
+    25,
+    25
+   ],
+   "n_su2": [
+    68,
+    68
+   ],
+   "depth": [
+    48,
+    48
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    57,
+    57
+   ],
+   "depth_cz": [
+    39,
+    39
+   ],
+   "n_su2": [
+    90,
+    90
+   ],
+   "depth": [
+    69,
+    69
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    45,
+    45
+   ],
+   "depth_cz": [
+    28,
+    28
+   ],
+   "n_su2": [
+    80,
+    80
+   ],
+   "depth": [
+    53,
+    53
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "same_circuit": false,
+   "same_cz_gates": true,
+   "same_cz_order": false,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    65,
+    65
+   ],
+   "depth_cz": [
+    60,
+    59
+   ],
+   "n_su2": [
+    106,
+    105
+   ],
+   "depth": [
+    118,
+    115
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    82,
+    82
+   ],
+   "depth_cz": [
+    75,
+    75
+   ],
+   "n_su2": [
+    123,
+    123
+   ],
+   "depth": [
+    139,
+    139
+   ]
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    71,
+    71
+   ],
+   "depth_cz": [
+    63,
+    63
+   ],
+   "n_su2": [
+    120,
+    120
+   ],
+   "depth": [
+    125,
+    125
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "same_circuit": false,
+   "same_cz_gates": true,
+   "same_cz_order": false,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    13,
+    13
+   ],
+   "depth_cz": [
+    13,
+    13
+   ],
+   "n_su2": [
+    26,
+    27
+   ],
+   "depth": [
+    20,
+    21
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    18,
+    18
+   ],
+   "depth_cz": [
+    18,
+    18
+   ],
+   "n_su2": [
+    37,
+    37
+   ],
+   "depth": [
+    30,
+    30
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    24,
+    24
+   ],
+   "depth_cz": [
+    18,
+    18
+   ],
+   "n_su2": [
+    40,
+    40
+   ],
+   "depth": [
+    31,
+    31
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "same_circuit": false,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    35,
+    35
+   ],
+   "depth_cz": [
+    32,
+    32
+   ],
+   "n_su2": [
+    45,
+    45
+   ],
+   "depth": [
+    49,
+    49
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    45,
+    45
+   ],
+   "depth_cz": [
+    40,
+    40
+   ],
+   "n_su2": [
+    63,
+    63
+   ],
+   "depth": [
+    70,
+    70
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    51,
+    51
+   ],
+   "depth_cz": [
+    47,
+    47
+   ],
+   "n_su2": [
+    72,
+    72
+   ],
+   "depth": [
+    88,
+    88
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "same_circuit": false,
+   "same_cz_gates": true,
+   "same_cz_order": false,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    58,
+    58
+   ],
+   "depth_cz": [
+    51,
+    51
+   ],
+   "n_su2": [
+    90,
+    95
+   ],
+   "depth": [
+    100,
+    103
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    73,
+    73
+   ],
+   "depth_cz": [
+    66,
+    66
+   ],
+   "n_su2": [
+    102,
+    102
+   ],
+   "depth": [
+    121,
+    121
+   ]
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "same_circuit": true,
+   "same_cz_gates": true,
+   "same_cz_order": true,
+   "same_initial_layout": true,
+   "same_final_layout": true,
+   "n_cz": [
+    72,
+    72
+   ],
+   "depth_cz": [
+    59,
+    59
+   ],
+   "n_su2": [
+    113,
+    113
+   ],
+   "depth": [
+    114,
+    114
+   ]
+  }
+ ],
+ "success": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "p_prev": 0.5829166666666666,
+   "p_new": 0.5426666666666666,
+   "delta": -0.04025000000000001,
+   "boot_lo": -0.06391666666666662,
+   "boot_hi": -0.017166666666666663
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "p_prev": 0.0695,
+   "p_new": 0.06125,
+   "delta": -0.008250000000000007,
+   "boot_lo": -0.027750000000000004,
+   "boot_hi": 0.011416666666666672
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "p_prev": 0.23125,
+   "p_new": 0.24891666666666667,
+   "delta": 0.017666666666666664,
+   "boot_lo": -0.01733333333333334,
+   "boot_hi": 0.06975
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "p_prev": 0.363,
+   "p_new": 0.45858333333333334,
+   "delta": 0.09558333333333335,
+   "boot_lo": 0.04841666666666666,
+   "boot_hi": 0.12908333333333333
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "p_prev": 0.21058333333333334,
+   "p_new": 0.21091666666666667,
+   "delta": 0.0003333333333333244,
+   "boot_lo": -0.026249999999999996,
+   "boot_hi": 0.033002083333333154
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "p_prev": 0.36933333333333335,
+   "p_new": 0.394,
+   "delta": 0.02466666666666667,
+   "boot_lo": -0.0027499999999999747,
+   "boot_hi": 0.05199999999999999
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "p_prev": 0.11241666666666666,
+   "p_new": 0.12733333333333333,
+   "delta": 0.014916666666666661,
+   "boot_lo": -0.026249999999999996,
+   "boot_hi": 0.04908333333333334
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "p_prev": 0.09116666666666666,
+   "p_new": 0.09533333333333334,
+   "delta": 0.00416666666666668,
+   "boot_lo": -0.023999999999999994,
+   "boot_hi": 0.024249999999999994
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "p_prev": 0.07975,
+   "p_new": 0.08658333333333333,
+   "delta": 0.00683333333333333,
+   "boot_lo": -0.018250000000000002,
+   "boot_hi": 0.025085416666666496
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "quspect_O3",
+   "p_prev": 0.39408333333333334,
+   "p_new": 0.4171666666666667,
+   "delta": 0.023083333333333345,
+   "boot_lo": -0.025583333333333347,
+   "boot_hi": 0.07341666666666663
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "qiskit_O3",
+   "p_prev": 0.316,
+   "p_new": 0.262,
+   "delta": -0.05399999999999999,
+   "boot_lo": -0.08224999999999999,
+   "boot_hi": -0.021583333333333343
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "compiler": "tket_O2",
+   "p_prev": 0.27258333333333334,
+   "p_new": 0.286,
+   "delta": 0.013416666666666632,
+   "boot_lo": -0.013500000000000012,
+   "boot_hi": 0.04166874999999984
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "quspect_O3",
+   "p_prev": 0.43275,
+   "p_new": 0.3600833333333333,
+   "delta": -0.07266666666666671,
+   "boot_lo": -0.0960833333333333,
+   "boot_hi": -0.044833333333333336
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "qiskit_O3",
+   "p_prev": 0.22525,
+   "p_new": 0.24391666666666667,
+   "delta": 0.018666666666666665,
+   "boot_lo": 0.007000000000000006,
+   "boot_hi": 0.03025
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "compiler": "tket_O2",
+   "p_prev": 0.19483333333333333,
+   "p_new": 0.22091666666666668,
+   "delta": 0.026083333333333347,
+   "boot_lo": 0.0035833333333333273,
+   "boot_hi": 0.05408333333333332
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "quspect_O3",
+   "p_prev": 0.1865,
+   "p_new": 0.11858333333333333,
+   "delta": -0.06791666666666667,
+   "boot_lo": -0.09166666666666667,
+   "boot_hi": -0.04883333333333334
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "qiskit_O3",
+   "p_prev": 0.16816666666666666,
+   "p_new": 0.13116666666666665,
+   "delta": -0.037000000000000005,
+   "boot_lo": -0.05233333333333333,
+   "boot_hi": -0.021999999999999992
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "compiler": "tket_O2",
+   "p_prev": 0.05616666666666666,
+   "p_new": 0.04783333333333333,
+   "delta": -0.008333333333333331,
+   "boot_lo": -0.019250000000000003,
+   "boot_hi": 0.0018333333333333326
+  }
+ ],
+ "advantage": [
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "baseline": "qiskit_O3",
+   "prev": {
+    "device": "QZ01-repetition_code",
+    "workload": "bv_ones_10",
+    "baseline": "qiskit_O3",
+    "delta": 0.5134166666666666,
+    "ratio": 8.387290167865705,
+    "boot_lo": 0.48891666666666667,
+    "boot_hi": 0.5403333333333333,
+    "boot_p": 0.0,
+    "z": 84.82722200016121,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-repetition_code",
+    "workload": "bv_ones_10",
+    "baseline": "qiskit_O3",
+    "delta": 0.4814166666666666,
+    "ratio": 8.859863945578232,
+    "boot_lo": 0.4580833333333333,
+    "boot_hi": 0.50175,
+    "boot_p": 0.0,
+    "z": 81.2236615440317,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "bv_ones_10",
+   "baseline": "tket_O2",
+   "prev": {
+    "device": "QZ01-repetition_code",
+    "workload": "bv_ones_10",
+    "baseline": "tket_O2",
+    "delta": 0.3516666666666666,
+    "ratio": 2.5207207207207203,
+    "boot_lo": 0.3378333333333333,
+    "boot_hi": 0.3656666666666667,
+    "boot_p": 0.0,
+    "z": 55.44575989165998,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-repetition_code",
+    "workload": "bv_ones_10",
+    "baseline": "tket_O2",
+    "delta": 0.29374999999999996,
+    "ratio": 2.1801138265818545,
+    "boot_lo": 0.25158125,
+    "boot_hi": 0.33291666666666664,
+    "boot_p": 0.0,
+    "z": 46.52933247776865,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "baseline": "qiskit_O3",
+   "prev": {
+    "device": "QZ01-repetition_code",
+    "workload": "iqft_6",
+    "baseline": "qiskit_O3",
+    "delta": 0.15241666666666664,
+    "ratio": 1.7237831420656904,
+    "boot_lo": 0.11466666666666664,
+    "boot_hi": 0.203,
+    "boot_p": 0.0,
+    "z": 26.104574352213852,
+    "z_p": 1.617451370972393e-150,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-repetition_code",
+    "workload": "iqft_6",
+    "baseline": "qiskit_O3",
+    "delta": 0.24766666666666667,
+    "ratio": 2.174239431054919,
+    "boot_lo": 0.21825,
+    "boot_hi": 0.27141666666666664,
+    "boot_p": 0.0,
+    "z": 40.6527987247113,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "iqft_6",
+   "baseline": "tket_O2",
+   "prev": {
+    "device": "QZ01-repetition_code",
+    "workload": "iqft_6",
+    "baseline": "tket_O2",
+    "delta": -0.0063333333333333575,
+    "ratio": 0.9828519855595668,
+    "boot_lo": -0.03591666666666665,
+    "boot_hi": 0.030085416666666503,
+    "boot_p": 0.66345,
+    "z": -1.0183123963296972,
+    "z_p": 0.845735240437016,
+    "rep_wins": "1/3",
+    "p_two_sided": 0.6731,
+    "verdict": "n.s.",
+    "bh_two_sided": false
+   },
+   "new": {
+    "device": "QZ01-repetition_code",
+    "workload": "iqft_6",
+    "baseline": "tket_O2",
+    "delta": 0.06458333333333333,
+    "ratio": 1.163917089678511,
+    "boot_lo": 0.03875000000000001,
+    "boot_hi": 0.08675,
+    "boot_p": 0.0,
+    "z": 10.115726553537662,
+    "z_p": 2.3525645428734392e-24,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "baseline": "qiskit_O3",
+   "prev": {
+    "device": "QZ01-repetition_code",
+    "workload": "adder_8",
+    "baseline": "qiskit_O3",
+    "delta": 0.021250000000000005,
+    "ratio": 1.2330895795246801,
+    "boot_lo": -0.0034999999999999892,
+    "boot_hi": 0.05558333333333333,
+    "boot_p": 0.0831,
+    "z": 5.4436463965658675,
+    "z_p": 2.6100397058108683e-08,
+    "rep_wins": "2/3",
+    "p_two_sided": 0.1662,
+    "verdict": "n.s.",
+    "bh_two_sided": false
+   },
+   "new": {
+    "device": "QZ01-repetition_code",
+    "workload": "adder_8",
+    "baseline": "qiskit_O3",
+    "delta": 0.03199999999999999,
+    "ratio": 1.3356643356643354,
+    "boot_lo": 0.0037500000000000033,
+    "boot_hi": 0.055416666666666656,
+    "boot_p": 0.0106,
+    "z": 7.880314535259552,
+    "z_p": 1.632789980273875e-15,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0212,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-repetition_code",
+   "workload": "adder_8",
+   "baseline": "tket_O2",
+   "prev": {
+    "device": "QZ01-repetition_code",
+    "workload": "adder_8",
+    "baseline": "tket_O2",
+    "delta": 0.03266666666666666,
+    "ratio": 1.4096133751306164,
+    "boot_lo": 0.011333333333333334,
+    "boot_hi": 0.06108333333333332,
+    "boot_p": 0.0,
+    "z": 8.586026379997927,
+    "z_p": 4.5014502539585136e-18,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-repetition_code",
+    "workload": "adder_8",
+    "baseline": "tket_O2",
+    "delta": 0.040749999999999995,
+    "ratio": 1.4706448508180943,
+    "boot_lo": 0.015500000000000014,
+    "boot_hi": 0.059833333333333336,
+    "boot_p": 0.0,
+    "z": 10.213158307218743,
+    "z_p": 8.656783414148179e-25,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "baseline": "qiskit_O3",
+   "prev": {
+    "device": "QZ01-surface_code",
+    "workload": "bv_ones_10",
+    "baseline": "qiskit_O3",
+    "delta": 0.07808333333333334,
+    "ratio": 1.2470991561181435,
+    "boot_lo": 0.04466666666666669,
+    "boot_hi": 0.11175000000000002,
+    "boot_p": 0.0,
+    "z": 12.639458810821681,
+    "z_p": 6.396572687257093e-37,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-surface_code",
+    "workload": "bv_ones_10",
+    "baseline": "qiskit_O3",
+    "delta": 0.15516666666666667,
+    "ratio": 1.5922391857506362,
+    "boot_lo": 0.13391666666666668,
+    "boot_hi": 0.17975,
+    "boot_p": 0.0,
+    "z": 25.380014147974403,
+    "z_p": 2.0960971401948993e-142,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "bv_ones_10",
+   "baseline": "tket_O2",
+   "prev": {
+    "device": "QZ01-surface_code",
+    "workload": "bv_ones_10",
+    "baseline": "tket_O2",
+    "delta": 0.1215,
+    "ratio": 1.4457352491592785,
+    "boot_lo": 0.06658125,
+    "boot_hi": 0.18158541666666653,
+    "boot_p": 0.0,
+    "z": 19.964487221063305,
+    "z_p": 5.608657186519221e-89,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-surface_code",
+    "workload": "bv_ones_10",
+    "baseline": "tket_O2",
+    "delta": 0.1311666666666667,
+    "ratio": 1.4586247086247088,
+    "boot_lo": 0.11133124999999995,
+    "boot_hi": 0.15225,
+    "boot_p": 0.0,
+    "z": 21.27932672716343,
+    "z_p": 8.822898837666382e-101,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "baseline": "qiskit_O3",
+   "prev": {
+    "device": "QZ01-surface_code",
+    "workload": "iqft_6",
+    "baseline": "qiskit_O3",
+    "delta": 0.20750000000000002,
+    "ratio": 1.9211986681465039,
+    "boot_lo": 0.18441666666666667,
+    "boot_hi": 0.2300833333333333,
+    "boot_p": 0.0,
+    "z": 34.20853826932767,
+    "z_p": 9.025528978524587e-257,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-surface_code",
+    "workload": "iqft_6",
+    "baseline": "qiskit_O3",
+    "delta": 0.11616666666666664,
+    "ratio": 1.4762555517594806,
+    "boot_lo": 0.09949999999999998,
+    "boot_hi": 0.13241666666666668,
+    "boot_p": 0.0,
+    "z": 19.59864155799426,
+    "z_p": 7.94034748012669e-86,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "iqft_6",
+   "baseline": "tket_O2",
+   "prev": {
+    "device": "QZ01-surface_code",
+    "workload": "iqft_6",
+    "baseline": "tket_O2",
+    "delta": 0.2379166666666667,
+    "ratio": 2.221129170230967,
+    "boot_lo": 0.22491666666666665,
+    "boot_hi": 0.251,
+    "boot_p": 0.0,
+    "z": 39.71474650720312,
+    "z_p": 0.0,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-surface_code",
+    "workload": "iqft_6",
+    "baseline": "tket_O2",
+    "delta": 0.13916666666666663,
+    "ratio": 1.6299509619011692,
+    "boot_lo": 0.1265,
+    "boot_hi": 0.15216666666666667,
+    "boot_p": 0.0,
+    "z": 23.744420896923934,
+    "z_p": 6.273426792204661e-125,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "baseline": "qiskit_O3",
+   "prev": {
+    "device": "QZ01-surface_code",
+    "workload": "adder_8",
+    "baseline": "qiskit_O3",
+    "delta": 0.01833333333333334,
+    "ratio": 1.1090188305252726,
+    "boot_lo": 0.006666666666666682,
+    "boot_hi": 0.02983333333333335,
+    "boot_p": 0.001,
+    "z": 3.718004583757171,
+    "z_p": 0.0001004013138158145,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.002,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-surface_code",
+    "workload": "adder_8",
+    "baseline": "qiskit_O3",
+    "delta": -0.012583333333333321,
+    "ratio": 0.9040660736975858,
+    "boot_lo": -0.028583333333333336,
+    "boot_hi": 0.006999999999999992,
+    "boot_p": 0.9001,
+    "z": -2.9484823371832385,
+    "z_p": 0.9984033080631851,
+    "rep_wins": "1/3",
+    "p_two_sided": 0.19979999999999998,
+    "verdict": "n.s.",
+    "bh_two_sided": false
+   }
+  },
+  {
+   "device": "QZ01-surface_code",
+   "workload": "adder_8",
+   "baseline": "tket_O2",
+   "prev": {
+    "device": "QZ01-surface_code",
+    "workload": "adder_8",
+    "baseline": "tket_O2",
+    "delta": 0.13033333333333333,
+    "ratio": 3.320474777448071,
+    "boot_lo": 0.119,
+    "boot_hi": 0.14108333333333334,
+    "boot_p": 0.0,
+    "z": 30.919252633724906,
+    "z_p": 3.291742057947577e-210,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   },
+   "new": {
+    "device": "QZ01-surface_code",
+    "workload": "adder_8",
+    "baseline": "tket_O2",
+    "delta": 0.07075000000000001,
+    "ratio": 2.4790940766550524,
+    "boot_lo": 0.058333333333333334,
+    "boot_hi": 0.08233333333333333,
+    "boot_p": 0.0,
+    "z": 19.841903324072806,
+    "z_p": 6.473169021965673e-88,
+    "rep_wins": "3/3",
+    "p_two_sided": 0.0,
+    "verdict": "higher",
+    "bh_two_sided": true
+   }
+  }
+ ]
+}

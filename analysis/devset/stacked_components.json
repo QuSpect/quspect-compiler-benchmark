@@ -1,0 +1,34 @@
+{
+ "suite": "devset",
+ "reference": {
+  "compiler": "qiskit_O3",
+  "result_dir": "20261107-155259_devset-previous"
+ },
+ "aggregation": "geometric mean over cases of the ratio of per-case medians over seeds",
+ "rows": [
+  {
+   "components": "previous version",
+   "result_dir": "20261107-155259_devset-previous",
+   "cases": 785,
+   "two_qubit_ratio_to_qiskit_O3": 0.782452784418189
+  },
+  {
+   "components": "+ region resynthesis",
+   "result_dir": "20261107-175444_devset-stacked-a",
+   "cases": 785,
+   "two_qubit_ratio_to_qiskit_O3": 0.7207248524795564
+  },
+  {
+   "components": "+ larger regions with candidate ranking and second start",
+   "result_dir": "20261107-213348_devset-stacked-b",
+   "cases": 785,
+   "two_qubit_ratio_to_qiskit_O3": 0.6657453074973442
+  },
+  {
+   "components": "+ instantiation with the plain-SABRE family and recompilation",
+   "result_dir": "20261108-002246_devset-stacked-c",
+   "cases": 785,
+   "two_qubit_ratio_to_qiskit_O3": 0.6211010609646922
+  }
+ ]
+}

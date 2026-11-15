@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-10-29T23:56:15",
+  "python": "3.13.5",
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "cpu": "Apple M3 Ultra",
+  "cpu_count": 32,
+  "benchmark_commit": "1e06b2c",
+  "packages": {
+    "qiskit": "2.6.1",
+    "pytket": "2.18.5",
+    "pytket-qiskit": "0.79.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "networkx": "3.7"
+  },
+  "argv": [
+    "--suite",
+    "large_std",
+    "--jobs",
+    "24",
+    "--no-report",
+    "--tag",
+    "previous-large"
+  ],
+  "quspect_source": {
+    "source": "git",
+    "commit": "8ec73d8ea411dbb739c51b1526afd5f00b8f1694",
+    "commit_short": "8ec73d8",
+    "subject": "docs: zh_CN for the rollout restart ranking",
+    "date": "2026-10-29T21:38:32-07:00",
+    "branch": "previous-version",
+    "describe": "v0.1.0-77-g8ec73d8",
+    "dirty": false,
+    "remote": "https://github.com/QuSpect/quspect.git"
+  },
+  "basis": "cz",
+  "basis_gates": [
+    "cz",
+    "h",
+    "rz",
+    "s",
+    "sdg",
+    "t",
+    "tdg",
+    "x",
+    "y",
+    "z"
+  ],
+  "num_jobs": 480,
+  "wall_seconds": 965.9
+}

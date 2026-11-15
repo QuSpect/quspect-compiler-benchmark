@@ -1,0 +1,200 @@
+diff --git a/cpp/src/transpiler/beam_routing.cpp b/cpp/src/transpiler/beam_routing.cpp
+--- a/cpp/src/transpiler/beam_routing.cpp
++++ b/cpp/src/transpiler/beam_routing.cpp
+@@ -7,0 +8 @@
++#include <cstdlib>
+@@ -104,0 +106,5 @@
++        no_dedup_ = EnvFlag("QS_BEAM_NO_DEDUP");
++        no_valve_ = EnvFlag("QS_BEAM_NO_VALVE");
++        if (const char* e = std::getenv("QS_BEAM_COMMIT_DEPTH")) {
++            commit_depth_ = std::atoi(e);
++        }
+@@ -112,0 +119,3 @@
++        if (commit_depth_ > 0) {
++            return RouteCommit(start, events, final_l2p);
++        }
+@@ -204 +213 @@
+-                if (!visited.insert(k.hash).second) {
++                if (!no_dedup_ && !visited.insert(k.hash).second) {
+@@ -212,0 +222,3 @@
++                if (no_valve_) {
++                    return -2;  // ablation: stalled with the release valve disabled
++                }
+@@ -237 +249 @@
+-            } else if (++stall > 4 * g_.n) {
++            } else if (++stall > 4 * g_.n && !no_valve_) {
+@@ -254,0 +267,6 @@
++        return Replay(start, swaps, events, final_l2p);
++    }
++
++    std::int64_t Replay(const std::vector<int>& start, const std::vector<std::pair<int, int>>& swaps,
++                        std::vector<std::int64_t>* events, std::vector<int>* final_l2p) const {
++        const int total = static_cast<int>(blocks_.size());
+@@ -272,0 +291,129 @@
++    }
++
++    // Ablation / reference: rolling beam search in the style of Qiu et al. (Entropy 2025). From the current root,
++    // look ahead commit_depth_ steps with beam width `beam` (restarted every round, deduplication optional), take
++    // the cheapest state of the last layer and commit only its first SWAP; if a state inside the lookahead has
++    // executed all blocks, commit its whole path. After 4N root steps without progress the release valve still
++    // fires (guarantees termination).
++    std::int64_t RouteCommit(const std::vector<int>& start, std::vector<std::int64_t>* events,
++                             std::vector<int>* final_l2p) {
++        const int total = static_cast<int>(blocks_.size());
++        State root = Initial(start);
++        Execute(root, active_, nullptr);
++        std::vector<std::pair<int, int>> committed;
++        std::vector<TraceNode> trace;
++        int stall = 0;
++        int best_exec = root.executed;
++        std::size_t order = 0;
++        std::vector<std::pair<int, int>> cands;
++        std::vector<char> seen(g_.n, 0);
++        while (root.executed < total) {
++            // one lookahead round: trace records the paths of this round
++            trace.clear();
++            State r = root;
++            r.node = -1;
++            std::vector<State> beam{r};
++            std::unordered_set<std::uint64_t> visited{Hash(r)};
++            int done = -1;
++            for (int d = 0; d < commit_depth_; ++d) {
++                std::vector<State> kids;
++                for (const State& s : beam) {
++                    Expand(s, &cands, &seen);
++                    for (const auto [x, y] : cands) {
++                        kids.push_back(Child(s, x, y, order++));
++                    }
++                }
++                if (kids.empty()) {
++                    break;
++                }
++                std::sort(kids.begin(), kids.end(), [](const State& a, const State& b) {
++                    return a.score != b.score ? a.score < b.score : a.order < b.order;
++                });
++                std::vector<State> next;
++                for (State& k : kids) {
++                    if (static_cast<int>(next.size()) >= opt_.beam) {
++                        break;
++                    }
++                    if (!no_dedup_ && !visited.insert(k.hash).second) {
++                        continue;
++                    }
++                    trace.push_back({k.node, k.last_x, k.last_y});
++                    k.node = static_cast<int>(trace.size()) - 1;
++                    next.push_back(std::move(k));
++                }
++                if (next.empty()) {
++                    break;
++                }
++                beam.swap(next);
++                for (std::size_t i = 0; i < beam.size(); ++i) {
++                    if (beam[i].executed == total) {
++                        done = static_cast<int>(i);
++                        break;
++                    }
++                }
++                if (done >= 0) {
++                    break;
++                }
++            }
++            if (beam[0].node < 0) {
++                return -2;  // no child state to expand
++            }
++            std::vector<std::pair<int, int>> path;
++            const int leaf = beam[done >= 0 ? done : 0].node;  // the beam is sorted by cost
++            for (int n = leaf; n >= 0; n = trace[n].parent) {
++                path.emplace_back(trace[n].x, trace[n].y);
++            }
++            std::reverse(path.begin(), path.end());
++            if (done < 0) {
++                path.resize(1);
++            }
++            for (const auto [x, y] : path) {
++                root = Child(root, x, y, order++);
++                committed.emplace_back(x, y);
++            }
++            if (opt_.max_swaps > 0 && static_cast<std::int64_t>(committed.size()) > opt_.max_swaps) {
++                return -1;
++            }
++            if (root.executed > best_exec) {
++                best_exec = root.executed;
++                stall = 0;
++            } else if (++stall > 4 * g_.n && !no_valve_) {
++                std::vector<TraceNode> t2;
++                root.node = -1;
++                ReleaseValve(root, &t2);
++                for (const auto& tn : t2) {
++                    committed.emplace_back(tn.x, tn.y);
++                }
++                stall = 0;
++                best_exec = root.executed;
++            }
++        }
++        return Replay(start, committed, events, final_l2p);
++    }
++
++    void Expand(const State& s, std::vector<std::pair<int, int>>* cands, std::vector<char>* seen) const {
++        cands->clear();
++        for (int q : active_) {
++            const int b = Next(s, q);
++            if (b < 0 || !IsFront(s, b)) {
++                continue;
++            }
++            const int p = s.l2p[q];
++            if ((*seen)[p]) {
++                continue;
++            }
++            (*seen)[p] = 1;
++            for (int nb : g_.adj[p]) {
++                const int x = std::min(p, nb);
++                const int y = std::max(p, nb);
++                if (x == s.last_x && y == s.last_y) {
++                    continue;
++                }
++                cands->emplace_back(x, y);
++            }
++        }
++        for (int q : active_) {
++            (*seen)[s.l2p[q]] = 0;
++        }
++        std::sort(cands->begin(), cands->end());
++        cands->erase(std::unique(cands->begin(), cands->end()), cands->end());
+@@ -274,0 +422,29 @@
++    State Child(const State& s, int x, int y, std::size_t order) {
++        State c = s;
++        std::array<int, 2> touched{};
++        const int nt = Swap(c, x, y, &touched);
++        c.last_x = x;
++        c.last_y = y;
++        const int before = c.executed;
++        Execute(c, std::vector<int>(touched.begin(), touched.begin() + nt), nullptr);
++        if (opt_.decay > 0.0) {
++            if (c.executed > before) {
++                std::fill(c.uses.begin(), c.uses.end(), std::uint8_t{0});
++                c.penalty = 0.0;
++            } else {
++                c.penalty += opt_.decay * static_cast<double>(c.uses[x] + c.uses[y]);
++                c.uses[x] = static_cast<std::uint8_t>(std::min(255, c.uses[x] + 1));
++                c.uses[y] = static_cast<std::uint8_t>(std::min(255, c.uses[y] + 1));
++            }
++        }
++        c.score = Cost(c) + c.penalty + 1e-9 * static_cast<double>(rng_() % 1000);
++        c.hash = Hash(c);
++        c.order = order;
++        return c;
++    }
++
++    static bool EnvFlag(const char* name) {
++        const char* e = std::getenv(name);
++        return e != nullptr && e[0] == '1';
++    }
++
+@@ -429,0 +606,3 @@
++    bool no_dedup_ = false;
++    bool no_valve_ = false;
++    int commit_depth_ = 0;
+@@ -469,0 +649,3 @@
++            if (best.swaps < 0) {
++                best.swaps = swaps;  // -1 over the SWAP cap, -2 stalled (ablation)
++            }
